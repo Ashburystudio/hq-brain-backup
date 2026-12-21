@@ -180,7 +180,8 @@
         "mcp(higgsfield/elements_create)",
         "mcp(higgsfield/generate_video)",
         "mcp(higgsfield/generate_image)",
-        "command(py ops/backup_brain.py)"
+        "command(py ops/backup_brain.py)",
+        "command(py ops/github_sync.py --remote https://github.com/Ashburystudio/hq-brain-backup.git)"
       ]
     },
     "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ASK",
