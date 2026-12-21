@@ -1,0 +1,42 @@
+﻿Started 11/21/2026 19:51:47
+Account: Bots   Folder: C:\Users\Bots\Documents\AI Faceless Youtube
+OK       Python: Python 3.12.10
+OK       FFmpeg: error
+OK       Node: v26.13.1
+OK       Git: git version 2.56.1.windows.1
+INSTALL  Pillow
+         [notice] A new release of pip is available: 25.0.1 -> 26.3
+         [notice] To update, run: python.exe -m pip install --upgrade pip
+OK       Pillow installed
+OK       uv: uv 0.13.9 (6b2d39dcc 2026-11-17 x86_64-pc-windows-msvc)
+INSTALL  Remotion packages (npm install, a few minutes)
+         npm warn install-scripts   esbuild@0.28.1 (postinstall: node install.js)
+         npm warn install-scripts
+         npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+OK       Remotion packages installed
+INSTALL  earshot
+          + uvicorn==0.54.0
+         Installed 1 executable: earshot
+OK       earshot installed
+         earshot doctor: error: downloading the listening models needs huggingface_hub, which the base install of earshot leaves out: pip install "torch>=2.6" "transformers>=4.40" "librosa>=0.10" (the listen extra; or: pip install "earshot[listen] @ git+https://github.com/Leonxlnx/earshot")
+INSTALL  Real SFX
+         Cloning into 'C:\Users\Bots\AppData\Local\Temp\clipwing-skills'...
+         config
+           no libraries configured: only uisfx UI cues will be available
+           index    MISSING -> python scripts/build_index.py
+           uisfx    ok
+           taste    empty
+           styles   none
+REGISTER Real SFX library channel-kit
+             raise CalledProcessError(retcode, cmd)
+         subprocess.CalledProcessError: Command '['C:\\Program Files\\Python312\\python.exe', 'C:\\Users\\Bots\\.claude\\skills\\real-sfx\\scripts\\build_index.py']' returned non-zero exit status 1.
+REGISTER Real SFX library openverse
+             raise CalledProcessError(retcode, cmd)
+         subprocess.CalledProcessError: Command '['C:\\Program Files\\Python312\\python.exe', 'C:\\Users\\Bots\\.claude\\skills\\real-sfx\\scripts\\build_index.py']' returned non-zero exit status 1.
+REGISTER Real SFX library openverse-extra
+             raise CalledProcessError(retcode, cmd)
+         subprocess.CalledProcessError: Command '['C:\\Program Files\\Python312\\python.exe', 'C:\\Users\\Bots\\.claude\\skills\\real-sfx\\scripts\\build_index.py']' returned non-zero exit status 1.
+REFRESH  project map
+           warning: 7 code file(s) yielded no symbols (0.02 MB) ù a data file, or source this extractor models no symbols for: .claude/skills/edit-and-finish/remotion/src/index.ts, bible/style-test/_inbox/copy_selected.py, bible/style-test/_inbox/extract_uuids.py, bible/style-test/_inbox/make_contact_sheet2.py, bible/style-test/download_g1.py (+2 more)
+         Done in 6s: 1179 nodes, 1692 edges, 106 communities. Report: graphify-out/GRAPH_REPORT.md (3 KB); index: graphify-out/INDEX.md map + 34 shards (1142 entries)
+Finished 11/21/2026 19:53:07

@@ -1,0 +1,66 @@
+Starting test
+PIL imported OK
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\G\shot-1.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\G\shot-2.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\G\shot-3.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\G\shot-4.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\H\shot-1.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\H\shot-2.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\H\shot-3.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\H\shot-4.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\I\shot-1.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\I\shot-2.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\I\shot-3.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\I\shot-4.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\J\shot-1.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\J\shot-2.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\J\shot-3.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\J\shot-4.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\K\shot-1.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\K\shot-2.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\K\shot-3.png
+Found: C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\K\shot-4.png
+All checks passed, creating contact sheet...
+Sheet size: 1650x1335
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\G\shot-1.png
+Pasted G-1
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\G\shot-2.png
+Pasted G-2
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\G\shot-3.png
+Pasted G-3
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\G\shot-4.png
+Pasted G-4
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\H\shot-1.png
+Pasted H-1
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\H\shot-2.png
+Pasted H-2
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\H\shot-3.png
+Pasted H-3
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\H\shot-4.png
+Pasted H-4
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\I\shot-1.png
+Pasted I-1
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\I\shot-2.png
+Pasted I-2
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\I\shot-3.png
+Pasted I-3
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\I\shot-4.png
+Pasted I-4
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\J\shot-1.png
+Pasted J-1
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\J\shot-2.png
+Pasted J-2
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\J\shot-3.png
+Pasted J-3
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\J\shot-4.png
+Pasted J-4
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\K\shot-1.png
+Pasted K-1
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\K\shot-2.png
+Pasted K-2
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\K\shot-3.png
+Pasted K-3
+Loading C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\K\shot-4.png
+Pasted K-4
+Saved to C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\contact-sheet-2.png
+DONE

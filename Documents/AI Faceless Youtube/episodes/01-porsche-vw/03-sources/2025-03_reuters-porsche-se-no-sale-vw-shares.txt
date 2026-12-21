@@ -1,0 +1,12 @@
+SOURCE: Reuters — "Porsche SE says it is not considering sale of Volkswagen shares"
+URL: https://www.reuters.com/business/autos-transportation/ (article listed as "Porsche SE says it is not considering sale of Volkswagen shares", Reuters, business/autos-transportation)
+Also carried by: Yahoo Finance UK, ET BrandEquity, Investing.com, TradingView, SRN News, MarketScreener (all reproduce the Reuters story)
+Date: reported 2025-03-17 (Bloomberg's Bild story it responded to is dated 2025-03-16)
+Retrieved: 2026-11-19 via Bing/Google search index (Reuters paywall + "page not found" on direct URL; full text NOT retrieved — title and outlet confirmed, content not read)
+
+SOURCE: Bloomberg — "Porsche, Piech Clans Mull Partial Sale of VW Shares, Bild Reports"
+URL: https://www.bloomberg.com/articles/2025-03-16/porsche-piech-clans-mull-partial-sale-of-vw-shares-bild-reports
+Date: 2025-03-16
+Retrieved: 2026-11-19 via Google/Bing search index. Bloomberg served a robot-block page on direct navigation; title and date confirmed from search snippets. Full text NOT retrieved.
+
+NOTE ON 53.3%: The 53.3% figure does NOT appear in the Bloomberg Bild-report headline or in any retrieved text of the March 2025 articles. A Bing result for FourWeekMBA cites "At 31 December 2025, Porsche SE held 53.3% of Volkswagen AG's voting rights" from the Volkswagen Annual Report 2025 (volkswagen-group.com shareholder structure page). So 53.3% is Porsche SE's VW voting-rights stake as of end-2025 per VW's own annual report — a separate, later data point from the March 2025 denial. The two should not be conflated in script wording.

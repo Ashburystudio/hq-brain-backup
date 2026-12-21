@@ -1,0 +1,27 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\previs\\dance_refs\\_tmp_final.mp4",
+  "video_probe": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 23.0,
+    "nb_frames": 552
+  },
+  "sampled_frames": 12,
+  "timestamps_s": [
+    0.0,
+    2.086,
+    4.173,
+    6.259,
+    8.345,
+    10.432,
+    12.518,
+    14.605,
+    16.691,
+    18.777,
+    20.864,
+    22.95
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\previs\\dance_refs\\hs_final_scan\\strip.png"
+}

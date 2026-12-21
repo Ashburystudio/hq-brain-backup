@@ -1,0 +1,220 @@
+{
+  "project_id": "2bf40d71-9f66-4621-b79c-ab0c6747b770",
+  "contest_project_id": "2bf40d71-9f66-4621-ba35-96095453018f",
+  "workspace_id": "db6ac05b-c5d3-4803-ae9b-b639b9550623",
+  "folder_id": "5265b8d2-ce39-4621-b79c-ab0c6747b770",
+  "gate": "Checkpoint 6B (Option A-Lean: +6 Seedance 2.5 480p Hero Drafts)",
+  "credits_spent_cp4": 204,
+  "credits_spent_cp5_polish": 65.25,
+  "live_balance": 7416.19,
+  "videos": [
+    {
+      "index": 1,
+      "shot": "03",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "318da708-c93e-4f05-a459-f7953fe668ad",
+      "post_script": "composite_all_blinkers.py",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\03.mp4"
+    },
+    {
+      "index": 2,
+      "shot": "08",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "e50ad319-3b85-4e0b-b761-b013ee730dc5",
+      "post_script": "composite_all_blinkers.py",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\08.mp4"
+    },
+    {
+      "index": 3,
+      "shot": "10",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "0bc0d5a4-cf9e-44f7-ad3d-6cabd59d0a0b",
+      "post_script": "composite_all_blinkers.py",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\10.mp4"
+    },
+    {
+      "index": 4,
+      "shot": "11a",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "22bb7b71-a331-4e0e-9c45-6cf8d9b1d690",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\11a.mp4"
+    },
+    {
+      "index": 5,
+      "shot": "11b",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "73cbec0b-3687-48ff-8dd3-a7c764c86ec2",
+      "post_script": "composite_all_blinkers.py",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\11b.mp4"
+    },
+    {
+      "index": 6,
+      "shot": "12",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "8878f48b-9bec-46c1-83c1-ec0977116f0b",
+      "post_script": "composite_all_blinkers.py",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\12.mp4"
+    },
+    {
+      "index": 7,
+      "shot": "13",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "d0bbf401-f0fa-45f0-acb2-d412d6920a60",
+      "post_script": "composite_shot13_blinkers.py",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\13.mp4"
+    },
+    {
+      "index": 8,
+      "shot": "17",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "fb65ee75-33b0-40c1-87f3-e374e521b5df",
+      "post_script": "composite_sync_blinkers.py",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\17.mp4"
+    },
+    {
+      "index": 9,
+      "shot": "18",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "24a6ad32-960e-4fcc-9e61-97836f267e61",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\18.mp4"
+    },
+    {
+      "index": 10,
+      "shot": "19a",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "3af2c9af-4fcf-4550-849f-8b8f3923194c",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\19a.mp4"
+    },
+    {
+      "index": 11,
+      "shot": "19b",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "9251edc5-69bd-4d03-abd3-e294711f8c6d",
+      "post_script": "composite_sync_blinkers.py",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\19b.mp4"
+    },
+    {
+      "index": 12,
+      "shot": "20",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "1d923792-10d1-43dd-839e-e6288894f0d6",
+      "post_script": "composite_sync_blinkers.py",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\20.mp4"
+    },
+    {
+      "index": 13,
+      "shot": "21b",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "fe2279b5-8c87-436e-8e6e-5e7be7980820",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\21b.mp4"
+    },
+    {
+      "index": 14,
+      "shot": "22b",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "0915f87b-cebc-4a45-8c0d-2059bc2dc152",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\22b.mp4"
+    },
+    {
+      "index": 15,
+      "shot": "24",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "f98bdafe-ad71-4ce3-9be8-65a784994ba2",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\24.mp4"
+    },
+    {
+      "index": 16,
+      "shot": "25",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "58a663da-494f-4981-ab64-ff4c8d4b42a7",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\25.mp4"
+    },
+    {
+      "index": 17,
+      "shot": "11c_june_cu",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "8be21a59-86d5-4c79-aeee-91f933476166",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\11c_june_cu.mp4"
+    },
+    {
+      "index": 18,
+      "shot": "12_date",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "9bd823ba-e5ca-45de-987c-accf4d4cbd79",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\12_date.mp4",
+      "post_script": "composite_12_date"
+    },
+    {
+      "index": 19,
+      "shot": "17_aging",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "74258eb0-508b-46dd-b9e2-9ec5f693095b",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\17_aging.mp4"
+    },
+    {
+      "index": 20,
+      "shot": "21c_hal_relief",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "7d1c7d39-2a37-46c2-9f9d-9c08887607a9",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\21c_hal_relief.mp4"
+    },
+    {
+      "index": 21,
+      "shot": "21d_june_relief",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "a2e9539d-5bed-4865-b3f0-5b676a7a2a17",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\21d_june_relief.mp4"
+    },
+    {
+      "index": 22,
+      "shot": "24_porch",
+      "model": "seedance_2_5",
+      "resolution": "480p",
+      "duration": 4,
+      "draft_job_id": "631646af-76c7-483c-a1b4-aa65687300ff",
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\24_porch.mp4"
+    }
+  ]
+}

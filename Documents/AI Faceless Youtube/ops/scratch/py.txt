@@ -1,0 +1,7 @@
+C:\Python39\python.exe
+C:\Users\robdl\AppData\Local\Programs\Python\Python313\python.exe
+C:\Users\robdl\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\robdl\AppData\Local\Microsoft\WindowsApps\python3.exe
+C:\Windows\py.exe
+INFO: Could not find ";".
+INFO: Could not find "--version".

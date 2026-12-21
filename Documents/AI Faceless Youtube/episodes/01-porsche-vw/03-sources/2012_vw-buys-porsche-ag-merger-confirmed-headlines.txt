@@ -1,0 +1,8 @@
+SOURCE: Multiple tier-1 outlets, 2012 VW-Porsche merger — titles confirmed via Bing search index, full texts NOT retrieved (paywalls / moved URLs):
+
+- BBC News — "Volkswagen agrees to buy rest of Porsche for $5.6bn" (reported 2012)
+- Financial Times — "VW to buy rest of Porsche for €4.46bn" and "VW-Porsche merger ends years of wrangles"
+- The New York Times — "Volkswagen to Buy Remaining Stake in Porsche" / "Volkswagen to Buy Remaining Shares in Porsche"
+- Christian Science Monitor — "Volkswagen completes Porsche takeover"
+
+Retrieved: 2026-11-19. These confirm the direction of the deal (VW bought Porsche AG; Porsche SE remained VW's holding company) but no figure, date or share-class detail below the headline was read from an original. Any merger number used in the script needs its own source row with a retrieved original.

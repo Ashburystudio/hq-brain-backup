@@ -1,0 +1,13 @@
+## Safety Pre-Check: `shanraisshan/claude-code-best-practice` — Preliminary Grade: **A**
+- **URL:** https://github.com/shanraisshan/claude-code-best-practice · **Retrieved:** 2026-12-20
+- **Stats:** 74,333 stars · 7,202 forks · 79 open issues
+- **Meta:** License `MIT` · Lang `HTML` · Created `2025-10-31` · Pushed `2026-12-20`
+
+### High-Risk Flags
+- None detected
+
+### Medium Warnings
+- None detected
+
+### Notes
+- Scanned 1 file(s) read-only via GitHub API on 2026-12-20

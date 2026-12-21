@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-18",
+  "cinematography": {
+    "current_level": 1,
+    "daily_new_target": 3,
+    "max_due_before_pause_new": 6,
+    "gate_threshold_pct": 85,
+    "items": {},
+    "history": []
+  },
+  "memory": {
+    "phase": "phase0_phonetics",
+    "daily_new_pao": 3,
+    "max_due_before_pause_new": 6,
+    "phonetics_items": {},
+    "pao_items": {},
+    "palaces_mastered": [],
+    "cards_stage": 0,
+    "history": []
+  }
+}

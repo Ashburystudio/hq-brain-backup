@@ -1,0 +1,14 @@
+﻿Ashbury graphify setup
+2026-11-22 12:14:42  Root: C:\Users\Bots\Documents\Ashbury Studios   User: DESKTOP-FP9G23I\Bots
+2026-11-22 12:14:42  graphify found: C:\Users\Bots\.local\bin\graphify.exe
+2026-11-22 12:14:42  Step 2: first graph build
+2026-11-22 12:14:46    Mapping 73 files (code + Markdown)...
+2026-11-22 12:14:46      AST cache: 0/73 files served from cache (0%); 73 to extract
+2026-11-22 12:14:46      warning: 1 code file(s) yielded no symbols (0.00 MB) ù a data file, or source this extractor models no symbols for: .claude/skills/client-delivery/templates/delivery-note.md
+2026-11-22 12:14:46    Done in 4s: 460 nodes, 452 edges, 67 communities. Report: graphify-out/GRAPH_REPORT.md (1 KB); index: graphify-out/INDEX.md map + 21 shards (447 entries)
+2026-11-22 12:14:46  First build exit code: 0
+2026-11-22 12:14:46  Step 3: register weekly task
+2026-11-22 12:14:47  Task registered: Ashbury weekly refresh (Sundays 3:30 AM, StartWhenAvailable, 20 min limit)
+2026-11-22 12:14:47  Step 4: run the task once as a test
+2026-11-22 12:15:32  Last run: 11/22/2026 12:14:47  Last result: 0 (0 = success, 267009 = still running)
+2026-11-22 12:15:32  Done. Refresh log: ops\logs\graphify-refresh-last.txt   Backup log: ops\logs\backup-last.txt

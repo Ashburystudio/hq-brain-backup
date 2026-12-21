@@ -1,0 +1,55 @@
+{
+  "episode": "01-porsche-vw",
+  "stage": "GS",
+  "structure": "dynasty",
+  "type": "evergreen",
+  "hook_type": null,
+  "title": null,
+  "thumbnail_style": null,
+  "url": null,
+  "gates": {
+    "G1": {
+      "result": "APPROVE",
+      "note": "working title + S1; title test vs alternate; thumbnail test S1-S3; cut F006 clause; no closing price; say 'at its intraday peak, by market value'; Production credit estimate for S1-S3 base images, wait for owner yes before generating",
+      "at": "2026-11-19T14:26"
+    }
+  },
+  "loops": {
+    "script": 2,
+    "cut": 0,
+    "shots": {
+      "THUMB-S1": 0,
+      "THUMB-S2": 0,
+      "THUMB-S3": 0
+    }
+  },
+  "credits": {
+    "spent": 6.0,
+    "cap": 800
+  },
+  "kills": [],
+  "created": "2026-11-19T12:41",
+  "history": [
+    "2026-11-19T12:41 init",
+    "2026-11-19T12:41 stage topic -> packaging-concepts",
+    "2026-11-19T13:06 G1 CHANGE T1 rejected (inverts 2008 story). Working title: How Porsche Briefly Made VW the World's Most Valuable Company; alt: How VW Briefly Became the World's Most Valuable Company. Re-pair thumbnail on share-price spike, <=3 words, by 0:60. Researcher fact IDs for 28 Oct 2008 peak. No manipulated/engineered/rigged.",
+    "2026-11-19T14:26 G1 APPROVE working title + S1; title test vs alternate; thumbnail test S1-S3; cut F006 clause; no closing price; say 'at its intraday peak, by market value'; Production credit estimate for S1-S3 base images, wait for owner yes before generating",
+    "2026-11-19T14:47 stage packaging-concepts -> script",
+    "2026-11-19T15:36 loop shot THUMB-S1 -> 1/3",
+    "2026-11-19T15:36 loop shot THUMB-S2 -> 1/3",
+    "2026-11-19T15:36 loop shot THUMB-S3 -> 1/3",
+    "2026-11-19T15:38 credits +6.0 (thumbnail base S1-S3 try 1 (3 x nano_banana_2_1 2k)) total 6.0",
+    "2026-11-19T16:13 loop script -> 1/3",
+    "2026-11-22T15:35 shot THUMB-S1 rewritten by Visual Director, counter reset",
+    "2026-11-22T15:35 shot THUMB-S2 rewritten by Visual Director, counter reset",
+    "2026-11-22T15:35 shot THUMB-S3 rewritten by Visual Director, counter reset",
+    "2026-11-22T18:07 loop script -> 2/3",
+    "2026-11-22T19:08 stage script -> GS",
+    "2026-11-24T08:32 loop script reset to 0 by owner override: owner: v3 not approved, new story-craft rules, bible v1.4; v4 starts fresh 3-round loop",
+    "2026-11-24T08:32 stage GS -> script",
+    "2026-11-24T14:30 loop script -> 1/3",
+    "2026-11-28T11:54 loop script -> 2/3",
+    "2026-11-28T12:07 stage script -> GS"
+  ],
+  "updated": "2026-11-28T12:07"
+}

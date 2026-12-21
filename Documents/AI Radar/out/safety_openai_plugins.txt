@@ -1,0 +1,13 @@
+## Safety Pre-Check: `openai/plugins` — Preliminary Grade: **B**
+- **URL:** https://github.com/openai/plugins · **Retrieved:** 2026-12-20
+- **Stats:** 12,405 stars · 1,456 forks · 114 open issues
+- **Meta:** License `NONE` · Lang `JavaScript` · Created `2026-03-04` · Pushed `2026-12-18`
+
+### High-Risk Flags
+- None detected
+
+### Medium Warnings
+- [WARN] No clear SPDX license detected
+
+### Notes
+- Scanned 1 file(s) read-only via GitHub API on 2026-12-20

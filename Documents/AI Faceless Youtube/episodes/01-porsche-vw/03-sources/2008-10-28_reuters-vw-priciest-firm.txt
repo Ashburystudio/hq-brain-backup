@@ -1,0 +1,16 @@
+SOURCE: Reuters — "Short sellers make VW the world's priciest firm"
+URL: https://www.reuters.com/article/business/short-sellers-make-vw-the-worlds-priciest-firm-idUSTRE49R6WN/
+Publisher: Reuters · Published: October 28, 2008 11:02 AM PDT · Updated October 28, 2008
+By: Sarah Marsh, FRANKFURT
+Retrieved: 2026-11-19 via browser (full text read)
+
+Key passages (verbatim):
+- "Volkswagen briefly became the world's biggest company by market value on Tuesday, as short sellers caught betting on a price drop with borrowed stock scrambled to find shares after a buying spree by Porsche."
+- "Short sellers desperate to close their positions paid as much as 1,005 euros a share during the session following Sunday's news that there was less than 6 percent of VW voting stock still floating in the market."
+- "At that price Volkswagen's voting stock was worth 296 billion euros (237 billion pounds), or more than the $343 billion (220.2 billion pound) market capitalisation of Exxon Mobil."
+- "VW shares later closed trading on Tuesday up 82 percent at 945 euros."
+- "The share price has rocketed since Porsche revealed in a surprise announcement on Sunday that it had effectively gained control of 74 percent of Volkswagen's voting shares."
+- "In March, when Porsche was still sitting on a long-held 31 percent direct stake, it said it was not seeking to increase its holding to 75 percent, bearing in mind that the state of Lower Saxony holds a 20 percent stake in VW."
+- "Porsche's statement on Sunday revealed that it had raised its direct stake to 42.6 percent, held a further 31.5 percent in cash-settled stock options and that it intended to increase its holding in the world's third largest carmaker to 75 percent next year."
+
+Notes: Reuters says "74 percent" (rounded) for Porsche's disclosed voting shares; the exact 74.1% figure is not in this article. The 296 billion euros is described as "Volkswagen's voting stock" worth at the 1,005 euro intraday price — i.e. a notional value across all voting shares, not a standard market capitalisation of listed ordinary shares. The Exxon figure is $343 billion.

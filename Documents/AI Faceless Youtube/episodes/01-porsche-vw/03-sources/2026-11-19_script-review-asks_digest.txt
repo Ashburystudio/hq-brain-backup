@@ -1,0 +1,25 @@
+DIGEST - gathered for Script Critic "Researcher asks" (assignment 5c990f78), retrieved 2026-11-19 PT.
+Not yet entered in 03-factsheet.md (paused by owner). Paraphrase = fetch tool limited verbatim quotes to <=125 chars; re-read page before quoting in a row.
+
+R1 SQUEEZE (already in saved files, no new fetch needed)
+- 2008-10-28_reuters-vw-priciest-firm.txt: "short sellers caught betting on a price drop with borrowed stock scrambled to find shares after a buying spree by Porsche"; "less than 6 percent of VW voting stock still floating".
+- 2008-10-28_cnbc-vw-exxon.txt: "Porsche bought up nearly all the remaining free float - triggered a short squeeze"; 12.9% of shares on loan (Data Explorers via FT, as of Thu 23 Oct).
+- Porsche SE release 29 Oct 2008 (https://www.porsche-se.com/en/media/press-releases/detail/short-sellers-responsible-for-extreme-price-movements-in-volkswagen-ordinary-shares-1): short sellers had to buy VW ordinary shares to meet delivery obligations; "Porsche has not been active in the market during this share price movements." (company statement = party's own claim, label accordingly). Lower Saxony 20% is in F015 (20.1% Oct 2008).
+
+R2 HAERTER ACQUITTAL
+- CNBC 18 Mar 2016, David Reid (https://www.cnbc.com/2016/03/18/former-porsche-bosses-acquitted-over-vw-takeover.html), 9:55 AM EDT: "A court in Stuttgart also rejected the same charges against his ex-colleague and former CFO, Holger Haerter." Judge Frank Maurer: "The board had no secret plan." (CNBC does not credit Reuters in body.)
+- Reuters 18 Mar 2016 (saved) has the same Maurer quote but names only Wiedeking as acquitted.
+- AFP via IndustryWeek 18 Mar 2016: court's written statement "There was no particularly secret plan by the accused and no false denials in their statements." (tier: wire; no direct judge quote).
+- Porsche SE 18 Mar 2016 release: court acquitted Wiedeking and Haerter; prosecutor could still appeal. Porsche SE 28 Jul 2016 release: prosecutor withdrew appeal, acquittal final; court found six indicted statements (10 Mar-26 Oct 2008) not false or misleading and not proven to have influenced VW price (fetch copy truncated; get PDF before quoting).
+  URLs: .../former-members-of-the-porsche-se-executive-board-acquitted-1 ; .../acquittal-in-criminal-proceedings-against-former-members-of-the-porsche-se-executive-board-legally-b-1
+
+R3 VW-GESETZ s.4(3)
+- gesetze-im-internet.de/vwgmbh_g/__4.html, "Gesetz ueber die Ueberfuehrung der Anteilsrechte an der Volkswagenwerk GmbH in private Hand", s.4 "Verfassung der Gesellschaft". Abs.3 (paraphrase): Hauptversammlung resolutions for which the AktG requires at least three quarters of the capital represented at the vote need "mehr als vier Fuenftel des bei der Beschlussfassung vertretenen Grundkapitals". Threshold IS of capital represented, so it is NOT 80% of all shares. Abs.1 blank on the page (repealed after CJEU 2007); Abs.3 stays. Stand: last amended Art.14c G 30.7.2009. Full verbatim Abs.3 still to be copied (fetch tool truncates; use bundestag PDF https://www.bundestag.de/resource/blob/514358/VW-Gesetz.pdf or the page directly).
+- Scope answer: all resolutions that AktG gives a 3/4 capital-majority (e.g. domination agreement s.293, capital changes). Whether 74.1 vs 80 is "explained": 74.1 is of ordinary shares; capital represented differs - ANALYSIS only, needs the AGM-attendance figure; not found.
+
+R4 NYT 2012 (already saved): 2012-07-05_nyt-dealbook-vw-buys-porsche.txt, Mark Scott, NYT DealBook, 5 Jul 2012 6:10 AM ET: "...after the sports car maker made a failed attempt to acquire Volkswagen, a much larger company, in 2008." Ready to enter as F031.
+
+R5 OPTIONS DISCLOSURE: Porsche SE release 26 Oct 2008 "Porsche heads for domination agreement" (https://www.porsche-se.com/en/media/press-releases/detail/porsche-heads-for-domination-agreement-1): 42.6% ordinary + 31.5% cash-settled options = 74.1%; target 75% in 2009; aim to pass 50% Nov/Dec 2008; disclosure so short sellers could settle without rushing; options paid in cash difference. Exact wording needs a re-read before quoting.
+
+R6 QATAR, R7 CIVIL SUITS (beyond F027), R8 EXXON: not researched yet. R8 may be answerable from saved F003/F004 + Reuters/CNBC (no currency arithmetic).
+Porsche SE 18 Mar 2016: civil plaintiffs "lost six times in a row" (Doess quote, company claim). F027 follow-up still open.

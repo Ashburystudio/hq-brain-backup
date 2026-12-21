@@ -1,0 +1,1 @@
+exec bbox x 541 812 y 59 732 alpha coverage 0.0868

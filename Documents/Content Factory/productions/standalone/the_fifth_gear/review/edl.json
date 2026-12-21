@@ -1,0 +1,88 @@
+{
+  "title": "THE FIFTH GEAR (v02 — 480p Chained)",
+  "fps": 24.0,
+  "width": 848,
+  "height": 480,
+  "segments": [
+    {
+      "id": "B1",
+      "scene": "S1",
+      "take": "videos_480p/drafts_v2/B1_S1_dialogue.mp4",
+      "start_frame": 0,
+      "end_frame": 240,
+      "note": "KF_01 -> KF_02: Hook, middle-handle wrench grip, lightstick plant & thumb wipe"
+    },
+    {
+      "id": "B2",
+      "scene": "S1",
+      "take": "videos_480p/drafts_v2/B2_S1_exit_v2.mp4",
+      "start_frame": 0,
+      "end_frame": 192,
+      "note": "KF_03: Haru rhythm line & real walk inside open EXIT door + clang shut (retake v2)"
+    },
+    {
+      "id": "B3",
+      "scene": "S2",
+      "take": "videos_480p/drafts_v2/B3_S2_breach_run.mp4",
+      "start_frame": 0,
+      "end_frame": 216,
+      "note": "KF_04 -> KF_05: 1 lion-sized @mob breaches far right 15m away; Cole sprints to bay"
+    },
+    {
+      "id": "B4",
+      "scene": "S2",
+      "take": "videos_480p/drafts_v2/B4_S2_override_holo.mp4",
+      "start_frame": 0,
+      "end_frame": 216,
+      "note": "KF_06 -> BAY_V3: Override buzz -> neon-lime pad + bodysuit Holo Haru -> crisp 2s Chad beat"
+    },
+    {
+      "id": "B5",
+      "scene": "S3",
+      "take": "videos_480p/drafts_v2/B5_S3_move1_sync.mp4",
+      "start_frame": 0,
+      "end_frame": 192,
+      "note": "BAY_V3 -> KF_07: 1-to-1 hips/arm-wave/cheek finger-heart sync; mech amber ON (42%)"
+    },
+    {
+      "id": "B6",
+      "scene": "S3",
+      "take": "videos_480p/drafts_v2/B6_S3_mech_dance_spin.mp4",
+      "start_frame": 0,
+      "end_frame": 216,
+      "note": "KF_08 -> KF_09: Massive empty-cockpit mech hip-pop dodge -> 360 idol spin backhand"
+    },
+    {
+      "id": "B7",
+      "scene": "S3",
+      "take": "videos_480p/drafts_v2/B7_S3_kiss_slam.mp4",
+      "start_frame": 0,
+      "end_frame": 192,
+      "note": "KF_07 -> KF_10: Shimmy/heart-hands/sealed cracked glass slam + duo blown kiss & wink"
+    },
+    {
+      "id": "B8",
+      "scene": "S3",
+      "take": "videos_480p/drafts_v2/B8_S3_blades_kill.mp4",
+      "start_frame": 0,
+      "end_frame": 178,
+      "note": "KF_11_v2 -> KF_12_v3: Sealed overlook, wrist-mounted dual blades X-slash + purple blood (trimmed F12 snap-back)"
+    },
+    {
+      "id": "B9a",
+      "scene": "S4",
+      "take": "videos_480p/drafts_v2/B9a_S4_haru_returns.mp4",
+      "start_frame": 0,
+      "end_frame": 192,
+      "note": "KF_13 -> KF_14: Open EXIT door L, stunned Haru H16, Cole R, full-scale steaming mech"
+    },
+    {
+      "id": "B9b",
+      "scene": "S4",
+      "take": "videos_480p/drafts_v2/B9b_S4_whisper_uhh_no.mp4",
+      "start_frame": 0,
+      "end_frame": 216,
+      "note": "KF_14 -> KF_15: Zero side-flip, grease-smudged lightstick pull, whisper -> 'Uhh... no.'"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+--- ../../.graphifyignore	2026-11-26 15:34:49.622151900 +0000
++++ files/graphifyignore	2026-12-05 17:14:43.182082900 +0000
+@@ -11,6 +11,7 @@
+ # Working files that change constantly
+ analytics/
+ market/scans/
++market/radar/
+ inbox/
+ outbox/
+ packets/

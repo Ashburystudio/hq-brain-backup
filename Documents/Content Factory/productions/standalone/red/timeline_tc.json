@@ -1,0 +1,228 @@
+{
+  "resolution": "1080p",
+  "total_duration_s": 77.958,
+  "loudnorm": {
+    "input_i": "-23.96",
+    "input_tp": "-7.78",
+    "output_i": "-13.6",
+    "output_tp": "-1.5"
+  },
+  "shots": [
+    {
+      "shot": "01",
+      "source": "salvaged/01.mp4",
+      "start_s": 0.0,
+      "end_s": 2.0,
+      "dur_s": 2.0,
+      "note": "Red light + RED title card (dry desert wind, no car yet)"
+    },
+    {
+      "shot": "02",
+      "source": "draft/02.mp4",
+      "start_s": 2.0,
+      "end_s": 5.3333,
+      "dur_s": 3.333,
+      "note": "Camera A Hal packed Fiat; global 90 BPM TICK begins (80f)"
+    },
+    {
+      "shot": "04",
+      "source": "draft/04.mp4",
+      "start_s": 5.3333,
+      "end_s": 8.0,
+      "dur_s": 2.667,
+      "note": "Night passage of time: Hal asleep, tumbleweed stops (64f)"
+    },
+    {
+      "shot": "06",
+      "source": "draft/06.mp4",
+      "start_s": 8.0,
+      "end_s": 11.3333,
+      "dur_s": 3.333,
+      "note": "Armchair living room by car; M1 enters cleanly (80f)"
+    },
+    {
+      "shot": "08",
+      "source": "draft/08.mp4",
+      "start_s": 11.3333,
+      "end_s": 14.0,
+      "dur_s": 2.667,
+      "note": "Winter snow shovel to stop bar (64f)"
+    },
+    {
+      "shot": "10",
+      "source": "draft/10.mp4",
+      "start_s": 14.0,
+      "end_s": 17.3333,
+      "dur_s": 3.333,
+      "note": "June arrives across intersection; 84 BPM TOCK joins (80f)"
+    },
+    {
+      "shot": "11a",
+      "source": "draft/11a.mp4",
+      "start_s": 17.3333,
+      "end_s": 20.0,
+      "dur_s": 2.667,
+      "note": "Hal eyes drop from red light to June; Hal cabin TICK (64f)"
+    },
+    {
+      "shot": "11c_june_cu",
+      "source": "draft/11c_june_cu.mp4",
+      "start_s": 20.0,
+      "end_s": 24.0,
+      "dur_s": 4.0,
+      "note": "First close-up of young June checking watch + shy wave; cabin TOCK (96f)"
+    },
+    {
+      "shot": "12_date",
+      "source": "draft/12_date.mp4",
+      "start_s": 24.0,
+      "end_s": 28.0,
+      "dur_s": 4.0,
+      "note": "Golden-hour first pizza & soda date beside Hal's car; out-of-sync blinkers (96f)"
+    },
+    {
+      "shot": "13",
+      "source": "draft/13.mp4",
+      "start_s": 28.0,
+      "end_s": 32.0,
+      "dur_s": 4.0,
+      "note": "Night blinkers lock cleanly into 90 BPM unison @ +1.90s (96f)"
+    },
+    {
+      "shot": "14",
+      "source": "draft/14.mp4",
+      "start_s": 32.0,
+      "end_s": 35.7917,
+      "dur_s": 3.792,
+      "note": "Blender-locked wedding under cone arch; M1 swell + wind (no phantom truck) (91f)"
+    },
+    {
+      "shot": "15",
+      "source": "draft/15.mp4",
+      "start_s": 35.7917,
+      "end_s": 39.125,
+      "dur_s": 3.333,
+      "note": "Yellow house built + string bulbs; synced 90 BPM blinkers (80f)"
+    },
+    {
+      "shot": "17_aging",
+      "source": "draft/17_aging.mp4",
+      "start_s": 39.125,
+      "end_s": 43.125,
+      "dur_s": 4.0,
+      "note": "Growing old together: older Hal & June clinking coffee on porch (96f)"
+    },
+    {
+      "shot": "18",
+      "source": "draft/18.mp4",
+      "start_s": 43.125,
+      "end_s": 45.2917,
+      "dur_s": 2.167,
+      "note": "RED -> GREEN arrow snap @ +0.85s + CLUNK + M1 cut dead (52f)"
+    },
+    {
+      "shot": "19a",
+      "source": "draft/19a.mp4",
+      "start_s": 45.2917,
+      "end_s": 46.625,
+      "dur_s": 1.333,
+      "note": "Hal worried looking west down open road (pre-relief trim) (32f)"
+    },
+    {
+      "shot": "19b",
+      "source": "draft/19b.mp4",
+      "start_s": 46.625,
+      "end_s": 49.2917,
+      "dur_s": 2.667,
+      "note": "June looks east; June cabin TOCK leads + faint Hal (64f)"
+    },
+    {
+      "shot": "20",
+      "source": "draft/20.mp4",
+      "start_s": 49.2917,
+      "end_s": 51.9583,
+      "dur_s": 2.667,
+      "note": "Hal OTS green; Hal cabin TICK leads + faint June (64f)"
+    },
+    {
+      "shot": "21a",
+      "source": "salvaged/21a_alt.mp4",
+      "start_s": 51.9583,
+      "end_s": 53.4583,
+      "dur_s": 1.5,
+      "note": "Hal pushes turn-signal stalk off (L click) (36f)"
+    },
+    {
+      "shot": "21b",
+      "source": "draft/21b.mp4",
+      "start_s": 53.4583,
+      "end_s": 55.125,
+      "dur_s": 1.667,
+      "note": "June clicks turn-signal stalk off (R click) -> wind silence (40f)"
+    },
+    {
+      "shot": "21c_hal_relief",
+      "source": "draft/21c_hal_relief.mp4",
+      "start_s": 55.125,
+      "end_s": 57.875,
+      "dur_s": 2.75,
+      "note": "Fresh older Hal soft exhale & warm relieved smile in silence (66f)"
+    },
+    {
+      "shot": "21d_june_relief",
+      "source": "draft/21d_june_relief.mp4",
+      "start_s": 57.875,
+      "end_s": 60.5417,
+      "dur_s": 2.667,
+      "note": "Fresh older June radiant tear-bright smile back at Hal in silence (64f)"
+    },
+    {
+      "shot": "22",
+      "source": "draft/22.mp4",
+      "start_s": 60.5417,
+      "end_s": 63.2083,
+      "dur_s": 2.667,
+      "note": "Charcoal compact pulls up behind empty Fiat & flashes lights (64f)"
+    },
+    {
+      "shot": "22b",
+      "source": "draft/22b.mp4",
+      "start_s": 63.2083,
+      "end_s": 66.5417,
+      "dur_s": 3.333,
+      "note": "Stationary cabin: driver presses center horn twice (HONK-HONK) + watch tap (80f)"
+    },
+    {
+      "shot": "23",
+      "source": "salvaged/23.mp4",
+      "start_s": 66.5417,
+      "end_s": 69.0417,
+      "dur_s": 2.5,
+      "note": "Charcoal car swerves left around Hal into west road (60f)"
+    },
+    {
+      "shot": "24_porch",
+      "source": "draft/24_porch.mp4",
+      "start_s": 68.375,
+      "end_s": 72.125,
+      "dur_s": 3.75,
+      "note": "Parked clean cars behind stop bars; couple arm-in-arm by porch + M2 (90f)"
+    },
+    {
+      "shot": "25",
+      "source": "draft/25.mp4",
+      "start_s": 72.125,
+      "end_s": 75.625,
+      "dur_s": 3.5,
+      "note": "M2 cuts dead; stranger's lone TICK at dusk crossroads (84f)"
+    },
+    {
+      "shot": "black",
+      "source": "black",
+      "start_s": 75.625,
+      "end_s": 77.9583,
+      "dur_s": 2.333,
+      "note": "Instant centered RED title on black + lone tick fade (56f)"
+    }
+  ]
+}

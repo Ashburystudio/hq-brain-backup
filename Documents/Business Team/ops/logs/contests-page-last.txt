@@ -1,0 +1,1 @@
+contests_page: 3 contests -> market\radar\contests.html

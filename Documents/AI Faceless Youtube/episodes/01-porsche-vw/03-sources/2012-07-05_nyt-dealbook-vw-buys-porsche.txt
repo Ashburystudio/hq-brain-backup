@@ -1,0 +1,17 @@
+SOURCE: NYT DealBook (archive.nytimes.com) — "Volkswagen to Buy Remaining Stake in Porsche"
+URL: https://archive.nytimes.com/dealbook.nytimes.com/2012/07/05/volkswagen-to-buy-remaining-stake-in-porsche/
+Publisher: The New York Times · Published: July 5, 2012 6:10 AM ET
+By: Mark Scott
+Retrieved: 2026-11-19 via browser (full text read from archive.nytimes.com)
+
+Key passages (verbatim):
+- "Volkswagen has agreed to take full control of Porsche by buying the 50.1 percent stake it does not already own in a deal that ends a three-year negotiation between the two rival German automakers."
+- "Under the terms of the deal, Volkswagen... will pay 4.46 billion euros ($5.58 billion) in cash, plus one ordinary share in Volkswagen."
+- "The automakers had been in discussions since 2009, when Volkswagen bought a minority stake in Porsche after the sports car maker made a failed attempt to acquire Volkswagen, a much larger company, in 2008. The botched takeover left Porsche with around 10 billion euros of debt."
+- "To avoid the tax bill, Volkswagen will now take control of Porsche's automaking operations, while leaving Porsche SE, a holding company controlled by the Piëch-Porsche family, as a separate entity."
+- "Porsche SE, which still owns 50.7 percent of Volkswagen's common stock, said it would use the proceeds of the sale to pay down 2 billion euros of outstanding debt."
+- "The deal values Volkswagen's existing 49.9 percent stake in Porsche at 3.88 billion euros, according to a company statement."
+- "Volkswagen said the takeover would drain around 7 billion euros from its cash reserves after taking on Porsche's financial liabilities. It said it was looking to extract 320 million euros of cost savings from the takeover."
+- "The deal is expected to close by the beginning of August."
+
+Notes: Tier-1 primary source (NYT DealBook, contemporaneous 2012 reporting). Full text retrieved. Confirms direction: VW bought Porsche AG (not the reverse). Confirms 2008 was a "botched takeover" attempt by Porsche that left it with ~10B EUR debt. Confirms Porsche SE (holding company) remained separate, owning 50.7% of VW common stock post-merger. Confirms price: 4.46B EUR ($5.58B) cash + 1 VW share.

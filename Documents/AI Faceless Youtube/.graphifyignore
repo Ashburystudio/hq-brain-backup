@@ -1,0 +1,53 @@
+# graphify scope for the AI Faceless Youtube bot team
+# Edit this file to change what the graph covers, then rebuild (see GRAPHIFY.md).
+
+# The graph's own instruction files (every bot loads CLAUDE.md / AGENTS.md anyway)
+CLAUDE.md
+AGENTS.md
+GRAPHIFY.md
+GEMINI.md
+
+# Dependencies and build output
+node_modules/
+.remotion/
+__pycache__/
+*.pyc
+
+# Files waiting to be deleted
+_to_delete/
+
+# Raw tool dumps, scratch, logs, checkpoints, config and cost data.
+# Rewritten constantly by the bots, so a graph of them would be stale at once;
+# config files may also hold ids or tokens.
+mcp-results/
+ops/
+
+# Episodes: per-episode working files. Each episode's source pile gets its own
+# graph from the Researcher (original-research skill), kept in 03-sources/graphify-out/.
+episodes/
+
+# YouTube-API-derived data must be purged after 30 days (yt_purge.py). A graph would
+# copy it somewhere the purge script doesn't reach, so keep it out.
+topics/
+analytics/
+
+# ffmpeg-skill internals (~330k words of Python). The bots call it through its SKILL.md and never
+# navigate it, and it would swamp the graph. Its SKILL.md and references/ stay mapped.
+.claude/skills/ffmpeg-skill/scripts/
+
+# Media, fonts and data tables (binary or low structure; media would only cost vision tokens)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.flac
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.csv

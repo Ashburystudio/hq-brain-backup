@@ -1,0 +1,2 @@
+radar_purge jobs: kept 0, removed 0 older than 14 days
+radar_purge contests: kept 3, removed 1 past their deadline, 1 rows with an unreadable deadline kept

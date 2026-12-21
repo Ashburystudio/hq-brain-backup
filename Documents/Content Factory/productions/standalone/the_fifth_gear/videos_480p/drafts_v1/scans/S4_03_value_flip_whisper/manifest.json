@@ -1,0 +1,27 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v1\\S4_03_value_flip_whisper.mp4",
+  "video_probe": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 7.0417,
+    "nb_frames": 169
+  },
+  "sampled_frames": 12,
+  "timestamps_s": [
+    0.0,
+    0.636,
+    1.271,
+    1.907,
+    2.542,
+    3.178,
+    3.814,
+    4.449,
+    5.085,
+    5.72,
+    6.356,
+    6.992
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v1\\scans\\S4_03_value_flip_whisper\\strip.png"
+}

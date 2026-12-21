@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "memoryKeys": {
+    "Faceless Youtube Channel": "team:b458c6f8-2343-4f11-8c59-67f3f0da5890",
+    "Business Team": "team:f4a90b39-f716-48f5-8343-13320bad20ad",
+    "Asbury Studios": "team:57556bb3-b07a-447f-9632-7ab934992a77"
+  },
+  "sections": [
+    "Faceless Youtube Channel",
+    "Business Team",
+    "Asbury Studios"
+  ],
+  "contexts": {}
+}

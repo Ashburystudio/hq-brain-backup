@@ -1,0 +1,7 @@
+--- ../../ops/graphify_weekly.cmd	2026-11-26 15:34:49.636151200 +0000
++++ files/ops/graphify_weekly.cmd	2026-12-05 17:14:43.201083900 +0000
+@@ -14,3 +14,4 @@
+ py ops\backup.py >> ops\logs\backup-last.txt 2>&1
+ echo Exit code %ERRORLEVEL% >> ops\logs\backup-last.txt
+ py ops\token_report.py > ops\logs\token-report-last.txt 2>&1
++py ops\radar_purge.py > ops\logs\radar-purge-last.txt 2>&1

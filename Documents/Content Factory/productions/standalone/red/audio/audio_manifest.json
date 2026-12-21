@@ -1,0 +1,28 @@
+{
+  "generated_by": "ElevenLabs MCP (100% AI per Contest Rule 5.5)",
+  "tracks": {
+    "m1_score": "music__20261212_202443.mp3",
+    "m2_resolved": "music__20261212_202448.mp3",
+    "tick_hal": "sfx_Singl_20261212_202504.mp3",
+    "tock_june": "sfx_Singl_20261212_202505.mp3",
+    "desert_wind": "sfx_Dry_M_20261212_202507.mp3",
+    "night_crickets": "sfx_Quiet_20261212_202510.mp3",
+    "pickup_whoosh": "sfx_Fast__20261212_202512.mp3",
+    "ped_button": "sfx_Hard__20261212_202514.mp3",
+    "scooter_pizza": "sfx_Small_20261212_202515.mp3",
+    "snow_shovel": "sfx_Metal_20261212_202538.mp3",
+    "semi_roar": "sfx_Heavy_20261212_202539.mp3",
+    "signal_clunk": "sfx_Heavy_20261212_202540.mp3",
+    "stalk_click": "sfx_Crisp_20261212_202541.mp3",
+    "car_horn": "sfx_Short_20261212_202542.mp3",
+    "car_passby": "sfx_Compa_20261212_202544.mp3",
+    "vox_hal_huff": "sfx_Short_20261212_202545.mp3",
+    "vox_june_laugh": "sfx_Short_20261212_202546.mp3",
+    "vox_shared_chuckle": "sfx_Two_w_20261212_202548.mp3",
+    "tick_hal_v2": "sfx_Soft__20261212_205457.mp3",
+    "tock_june_v2": "sfx_Soft__20261212_205459.mp3",
+    "vox_hal_sigh_v2": "sfx_Quiet_20261212_205500.mp3",
+    "m1_score_v2": "music__20261212_235050.mp3",
+    "m2_resolved_v2": "music__20261212_235056.mp3"
+  }
+}

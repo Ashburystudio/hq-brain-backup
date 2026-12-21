@@ -1,0 +1,209 @@
+--- live/.claude/skills/retention-scriptwriting/SKILL.md
++++ draft/.claude/skills/retention-scriptwriting/SKILL.md
+@@ -10,8 +10,23 @@
+ 
++## Story first (owner rule 2026-11-22)
++
++The script's first job is to tell a story the viewer wants to hear the end of. Explanation and numbers serve the story; anything that doesn't is cut, however true. A script that reads like a briefing (who said what, then a number, then the next statement) fails, whatever else it gets right.
++
++1. **Find the story before you write.** In the header, write `Story:` in three sentences: who wants what; what stands in the way; how it ends. The protagonist is one company, family or person in a public role, followed through the whole episode. If the fact sheet can't support those three sentences, stop and report to the Showrunner.
++2. **Scenes, not summaries.** Tell the 3–5 biggest moments as scenes: a dated time and place, what is happening right now (present tense, per the bible), documented details from the fact sheet, and a documented quote if a quote row exists. Between scenes, summary moves fast.
++3. **"But" and "so", never "and then".** Each block changes the situation and links to the next by consequence (so) or reversal (but). If two blocks could swap places and nothing would break, one of them is in the wrong place or isn't needed.
++4. **Stakes the viewer can feel.** Say who stands to win or lose what (money, control, the family company, jobs), using fact-sheet numbers. At most one number per sentence: keep the one that changes the stakes and move the rest to the `VISUAL:` or `MAP:` line.
++5. **Question before answer.** Never explain a mechanism (share classes, options, thresholds) before the story makes the viewer want it. Raise the question with an event ("The price kept climbing, and nobody could say why."), explain in two or three sentences, then go straight back to the action. Never two explainer blocks in a row.
++6. **Fewer "said" chains.** Attribute where `legal-and-fairness` or the fact row requires it (allegations, a company's own claims, disputed figures): once per scene, inside the action ("That Sunday evening, Porsche put out a statement."). State documented facts plainly; the source lives in `SOURCES:`, not in the sentence.
++7. **Plant and pay off.** Plant one detail early (a rule, a number, a line in a statement) that pays off later, so the payoff feels earned.
++8. **End on the story.** The last block closes the main loop with the story's final turn or final image, plus at most one short observation. No question to the viewer, no quiz, no summary, no outro.
++
++Story never loosens the facts: no invented dialogue, thoughts, feelings or motives, and no detail that isn't in a fact row. Tension comes from order, stakes and documented detail, not invention. The claim-vs-row pass (Method step 6) still covers every sentence.
++
+ ## Method
+ 
+-1. **Write the hook first** — the first sentence, before anything else. Draft 5 using different hook types, keep the best, note the type in the header. It must point at the thumbnail's promise.
++1. **Find the story, then write the hook.** Write the header's `Story:` line first ("Story first", point 1). Then the hook — the first sentence, before anything else. Draft 5 using different hook types, keep the best, note the type in the header. It must point at the thumbnail's promise.
+ 2. **Pick the beat template** for the episode's structure (below) and lay the fact sheet's timeline onto it.
+ 3. **Place the retention beats** from `retention-playbook`: promise by 0:60, re-engagements near 3:00 and 6:00 (and ~9:00, ~12:00), the wow moment in the back half, end within 20 s of the payoff.
+-4. **Write the narration**, block by block, with cues. Then run the **`humanizer`** skill on the `NARRATION:` lines only (never on `VISUAL:`, `MAP:`, `SOURCES:` lines or block headers). It must not change documented quotes (word for word), names, numbers, dates, source tags, or the required phrasing for allegations and outcomes (`legal-and-fairness` section 2), and it must not add any fact or detail that isn't already in the script or the fact sheet (the skill's "add a specific detail" step is off for this channel). Then read it at speaking pace: varied sentence length, plain spoken words, no AI tells.
++4. **Write the narration**, block by block, with cues, following "Story first" above. Then run the **`humanizer`** skill on the `NARRATION:` lines only (never on `VISUAL:`, `MAP:`, `SOURCES:` lines or block headers). It must not change documented quotes (word for word), names, numbers, dates, source tags, or the required phrasing for allegations and outcomes (`legal-and-fairness` section 2), and it must not add any fact or detail that isn't already in the script or the fact sheet (the skill's "add a specific detail" step is off for this channel). Then read it at speaking pace: varied sentence length, plain spoken words, no AI tells.
+ 5. **Run the checker and fix every FAIL** before handing in:
+@@ -50,3 +65,3 @@
+ - **Open loops:** open a loop only if you close it. Tag `open:L1` and `close:L1`. The main loop opens by 0:60 and closes in the payoff.
+-- **Educational throughout (owner tone rule 2026-11-19):** the script explains how control actually works (ownership thresholds, voting vs. non-voting shares, blocking minorities). A short observation ("Owning isn't controlling.") goes right after the numbers that prove it, in the same or next block. **Never** announce a lesson ("here's what you can learn", "lesson time", "what this means for your business"), no takeaway lists, no second-person advice. Observation blocks keep the tag `lesson` (script_check.py needs at least one) plus `analysis`; the tag is a label, not a licence to announce.
++- **Educational, inside the story (owner tone rules 2026-11-19 and 2026-11-22):** the story comes first ("Story first"); within it, the script explains how control actually works (ownership thresholds, voting vs. non-voting shares, blocking minorities). A short observation ("Owning isn't controlling.") goes right after the numbers that prove it, in the same or next block. **Never** announce a lesson ("here's what you can learn", "lesson time", "what this means for your business"), no takeaway lists, no second-person advice. Observation blocks keep the tag `lesson` (script_check.py needs at least one) plus `analysis`; the tag is a label, not a licence to announce.
+ - **Numbers:** every number in the script, in narration or in an `analysis` block, carries a fact ID. A number with no fact ID is a FAIL. Mark the 5 headline numbers in a `HEADLINE:` line under the block so QA can list them with their source files before G2.
+@@ -56,3 +71,3 @@
+ - **Power-map cues:** `MAP: state-NN — what changes` whenever ownership, board seats, money or control shifts.
+-- **Segments:** `board` before the halfway point, `move` at the climax, `your-turn` as the last block (one specific question, mirrored in the pinned comment).
++- **Segments:** `board` before the halfway point, `move` at the climax, `ending` as the last block: the story's final turn or final image, closing the main loop. No question to the viewer, no quiz, no outro (owner rule 2026-11-22). The pinned comment's question is the Packaging Lead's job and is not in the video.
+ 
+@@ -65,2 +80,3 @@
+ Structure: heist · Type: evergreen · Hook type: cold-fact
++Story: [Who] wanted [what]. [Who or what] stood in the way. It ended with [outcome].
+ 
+@@ -87,3 +103,3 @@
+ - Header: `## B<nn> [mm:ss] SECTION NAME | tags: tag, tag` (tags optional).
+-- Tags: `hook`, `promise`, `reengage`, `wow`, `board`, `move`, `lesson`, `analysis` (no facts → no SOURCES needed), `your-turn`, `whatif`, `open:Lx`, `close:Lx`.
++- Tags: `hook`, `promise`, `reengage`, `wow`, `board`, `move`, `lesson`, `analysis` (no facts → no SOURCES needed), `ending`, `whatif`, `open:Lx`, `close:Lx`.
+ - Fields: `NARRATION:` (may continue on following lines), `VISUAL:` (repeatable), `MAP:`, `QUOTE: Fxxx — "..."`, `SOURCES: Fxxx, Fyyy`.
+--- live/.claude/skills/retention-scriptwriting/scripts/script_check.py
++++ draft/.claude/skills/retention-scriptwriting/scripts/script_check.py
+@@ -42,3 +42,3 @@
+         if cur is None:
+-            mm = re.match(r"^(Title|Thumbnail promise)\s*:\s*(.*)$", line.strip())
++            mm = re.match(r"^(Title|Thumbnail promise|Story)\s*:\s*(.*)$", line.strip())
+             if mm:
+@@ -145,2 +145,5 @@
+         add("WARN", "hook", "header has no 'Hook type:'")
++    # story (owner rule 2026-11-22)
++    if not meta.get("story"):
++        add("FAIL", "story", "header has no 'Story:' line (who wants what; what stands in the way; how it ends)")
+     # promise
+@@ -184,7 +187,8 @@
+         add("FAIL", "segments", "no 'move' block")
+-    if "your-turn" not in blocks[-1]["tags"]:
+-        add("FAIL", "segments", "last block must be tagged 'your-turn'")
+-    yt = tagged("your-turn")
+-    if yt and "?" not in yt[-1]["narration"]:
+-        add("WARN", "segments", "your-turn block has no question mark")
++    if tagged("your-turn"):
++        add("FAIL", "segments", "no 'your-turn' block: the video ends on the story, not a question (owner rule 2026-11-22)")
++    if "ending" not in blocks[-1]["tags"]:
++        add("FAIL", "segments", "last block must be tagged 'ending' (the story's final turn or final image)")
++    elif blocks[-1]["narration"].rstrip().endswith("?"):
++        add("FAIL", "segments", "the ending block ends on a question; end on the story")
+     # ending
+--- live/.claude/skills/script-review-rubric/SKILL.md
++++ draft/.claude/skills/script-review-rubric/SKILL.md
+@@ -27,2 +27,3 @@
+ 8. **Reads as AI-written** — run the `humanizer` skill as a check on the narration. If it finds AI writing patterns across the script (not one stray phrase), FAIL and list the lines. One or two isolated tells go in the line fixes instead.
++9. **Reads as a briefing** (owner rule 2026-11-22) — no protagonist who wants something and meets opposition, or the script is mostly statements, attributions and numbers in sequence with no scenes. Test: summarise it in one breath. If what comes out is a list of facts rather than "X wanted Y, but Z, so…", FAIL and say which stretch reads as a briefing.
+ 
+@@ -34,11 +35,12 @@
+ |---|---|---|
++| **Story** | 20 | One protagonist who wants something and meets opposition; the 3–5 key moments told as scenes; blocks linked by "but" and "so"; a viewer would retell it as a story, not a list of facts (`retention-scriptwriting`, "Story first") |
+ | **Hook** | 15 | First sentence makes a specific, surprising, true claim tied to the thumbnail. Also scored separately /10. |
+-| **Clarity** | 10 | A smart non-specialist follows every move; each financial term explained once in one sentence; players introduced when they matter |
+-| **Momentum** | 15 | Every block moves story, stakes or understanding; no throat-clearing; questions open faster than they close until the climax |
++| **Momentum** | 15 | Every block changes the situation; questions open faster than they close until the climax; no explanation before the story makes the viewer want it; never two explainer blocks in a row |
+ | **Re-engagements** | 10 | Real turns (new info, reversal, reveal) near 3:00 and 6:00, and ~every 3 min after — not just a "but wait" |
+-| **Educational clarity** | 10 | Explains how control actually works (thresholds, voting vs. non-voting, blocking minorities) so a non-specialist could redraw it; short observations land right after the numbers that prove them; nothing announced, no takeaway list, no second-person advice |
+-| **Ending** | 10 | Main loop paid off; at most one short closing observation; specific "your turn" question; ends within 20 s of the payoff |
+-| **Voice** | 10 | Matches bible: short sentences, dry and confident, no banned phrases, no clichés |
+-| **Visual potential** | 10 | VISUAL/MAP cues are concrete and drawable in the 2D style; power map changes at every ownership/control shift; one clear wow moment |
+-| **Packaging delivery** | 10 | The video is the one the title + thumbnail sold; the promise pays off by 0:60 and again at the climax |
++| **Ending** | 10 | Main loop paid off on the story's final turn or final image; at most one short closing observation; no question to the viewer, no quiz, no recap; ends within 20 s of the payoff |
++| **Voice** | 10 | Matches bible: short sentences, dry and confident, no banned phrases, no clichés; documented facts stated plainly, attribution only where required (no "he said, they said" chains) |
++| **Clarity** | 5 | A smart non-specialist follows every move; each financial term explained once in one sentence; players introduced when they matter |
++| **Educational clarity** | 5 | Explains how control actually works inside the story (thresholds, voting vs. non-voting, blocking minorities) so a non-specialist could redraw it; short observations land right after the numbers that prove them; nothing announced, no takeaway list, no second-person advice |
++| **Visual potential** | 5 | VISUAL/MAP cues are concrete and drawable in the 2D style; power map changes at every ownership/control shift; one clear wow moment |
++| **Packaging delivery** | 5 | The video is the one the title + thumbnail sold; the promise pays off by 0:60 and again at the climax |
+ 
+@@ -48,3 +50,3 @@
+ 
+-**PASS = no automatic fail, total ≥ 80/100, hook ≥ 8/10.** (Proposed — recalibrate after the first 5 episodes using the Analyst's retention data: if scripts that scored ≥ 80 still show early drops, raise the hook bar first.)
++**PASS = no automatic fail, total ≥ 80/100, hook ≥ 8/10, story ≥ 15/20.** (Proposed — recalibrate after the first 5 episodes using the Analyst's retention data: if scripts that scored ≥ 80 still show early drops, raise the hook bar first.)
+ 
+--- live/.claude/skills/retention-playbook/SKILL.md
++++ draft/.claude/skills/retention-playbook/SKILL.md
+@@ -34,3 +34,3 @@
+ | **6:00–end** back half | Keep it strong | A turn every ~3 minutes (near 9:00 and 12:00 — recommended). The back half is not a wind-down: the climax ("the move") and wow moment live here. |
+-| **Ending** | Leave fast | Payoff of the main loop → at most one short observation → "your turn" question → end. No recap, no "thanks for watching", no outro. Viewers who sense the end leave; ending abruptly keeps AVP high and the end screen gets the clicks. |
++| **Ending** | Leave fast | Payoff of the main loop on the story's final turn or image → at most one short observation → end. No question to the viewer (owner rule 2026-11-22). No recap, no "thanks for watching", no outro. Viewers who sense the end leave; ending abruptly keeps AVP high and the end screen gets the clicks. |
+ 
+--- live/bible/show-bible.md
++++ draft/bible/show-bible.md
+@@ -2,3 +2,3 @@
+ 
+-Version: 1.3 · Approved at: G0 (2026-11-19); G0 open items locked 2026-11-19 · Owner: Channel Architect
++Version: 1.4 · Approved at: G0 (2026-11-19); G0 open items locked 2026-11-19 · Owner: Channel Architect
+ Sections marked LOCKED were decided by the owner. Sections marked G0 are filled by the Channel Architect and approved at G0.
+@@ -8,3 +8,4 @@
+ - **Tagline (draft):** "How business power is won, stolen and defended."
+-- **Every episode is educational throughout** (owner tone rule, 2026-11-19): it explains how control actually works (ownership thresholds, voting vs. non-voting shares, blocking minorities, who holds what). Short observations ("Owning isn't controlling.") are encouraged right after the numbers that prove them. Never announce a lesson ("here's what you can learn", "lesson time", "what this means for your business"), no takeaway lists, no second-person advice. This replaces the earlier "defence lesson for smaller businesses" rule.
++- **Story first** (owner rule, 2026-11-22): every episode tells a story the viewer wants to hear the end of: one protagonist who wants something and meets opposition, the key moments told as scenes, explanation only when the story makes the viewer want it. It must never read as a briefing of statements and numbers. See `retention-scriptwriting`, "Story first".
++- **Every episode is educational throughout, inside the story** (owner tone rule, 2026-11-19): it explains how control actually works (ownership thresholds, voting vs. non-voting shares, blocking minorities, who holds what). Short observations ("Owning isn't controlling.") are encouraged right after the numbers that prove them. Never announce a lesson ("here's what you can learn", "lesson time", "what this means for your business"), no takeaway lists, no second-person advice. This replaces the earlier "defence lesson for smaller businesses" rule.
+ - **Number rule (owner, 2026-11-19):** every number in a script carries a fact ID, and QA confirms each figure appears in its saved source file; before G2 the 5 headline numbers are listed with their source files for the owner's spot-check.
+@@ -131,3 +132,3 @@
+ - **The move** (the climax): the single decisive move, slowed down step by step on the map. This is usually the wow moment.
+-- **Your turn** (the last 20 seconds): one specific question to the viewer, mirrored in the pinned comment. Then the video ends — no outro.
++- **The last beat** (the last 20 seconds): the story's final turn or final image, closing the main loop. No question to the viewer and no outro (owner decision 2026-11-22). A discussion question goes only in the pinned comment.
+ 
+@@ -156,3 +157,3 @@
+   | **Aftermath** | Outcomes, collapses, consequences | Solo cello or piano, sparse, lots of space; no rhythm | 1 |
+-  | **Lesson** | Closing observations and "Your turn" | Near silence: a single warm pad or sustained bass note; music ends with the video (no outro sting after the question) | 1 |
++  | **Lesson** | Closing observation and the last beat | Near silence: a single warm pad or sustained bass note; music ends with the video (no outro sting after the question) | 1 |
+ 
+@@ -200,2 +201,3 @@
+ | 2026-11-19 | 12, Open risks | v1.3 note: sound kit picks recorded (whoosh, pop, sting = variant 1; tick, riser = variant 2; hit = book-snap, CC0); `pro_impact/deep` retired; Open risks ElevenLabs line corrected (terms read 2026-11-19) | Owner decisions 2026-11-19 (Round B picks, hit pick); stale line fix | Showrunner brief (assignment b065b220) |
++| 2026-11-22 | 1, 9, 12 | v1.3 → v1.4: "Story first" rule added above the educational tone rule; segment "Your turn" (closing question to the viewer) replaced by "The last beat" (end on the story; the question lives only in the pinned comment); music row renamed to match | Owner decision 2026-11-22 after reading the episode 1 script: it read as stated information, and the closing question felt like a test | Owner, in chat ("confirmed") |
+ 
+--- live/.claude/skills/show-bible/templates/show-bible.md
++++ draft/.claude/skills/show-bible/templates/show-bible.md
+@@ -88,3 +88,3 @@
+ - **The move** (the climax): the single decisive move, slowed down step by step on the map. This is usually the wow moment.
+-- **Your turn** (the last 20 seconds): one specific question to the viewer, mirrored in the pinned comment. Then the video ends — no outro.
++- **The last beat** (the last 20 seconds): the story's final turn or final image, closing the main loop. No question to the viewer and no outro. A discussion question goes only in the pinned comment.
+ 
+--- live/bible/owner-style.md
++++ draft/bible/owner-style.md
+@@ -8,2 +8,4 @@
+ <!-- An observation becomes a rule when (a) the owner says it outright ("always…", "never…", "remember…"), (b) the owner confirms it when the Writer lists what it learned, or (c) the same change shows up in 2 separate script sessions. Format: - rule — evidence (episodes) — date -->
++- Story first: every script tells a story (one protagonist who wants something, opposition, the key moments as scenes, explanation only when the story calls for it); it must not read as statements, attributions and numbers in sequence — owner said it outright after reading episode 01 script v3 — 2026-11-22
++- No question or quiz to the viewer at the end; end on the story — owner said it outright (episode 01 v3 closing question) — 2026-11-22
+ 
+--- live/.claude/skills/packaging/SKILL.md
++++ draft/.claude/skills/packaging/SKILL.md
+@@ -72,3 +72,3 @@
+ - `tags.txt` — 8–15 tags: company names, people in public roles, event name, year, topic words ("short squeeze", "hostile takeover"); no tags for unrelated trending topics
+-- `pinned-comment.txt` — the "your turn" question from the script, word for word, plus one line inviting answers
++- `pinned-comment.txt` — one specific discussion question about the story, written by you (the video itself ends without a question), plus one line inviting answers
+ 
+--- live/.claude/skills/cut-review-rubric/SKILL.md
++++ draft/.claude/skills/cut-review-rubric/SKILL.md
+@@ -44,3 +44,3 @@
+ | C10 | **Export spec / loudness** | Any `spec`, `length` or `loudness` FAIL from cut_check (1920×1080, H.264, yuv420p, 24 fps, AAC 48 kHz, -14 ±1 LUFS, ≤ -1 dBTP, 11–15 min) |
+-| C11 | **Ending** | Outro, recap or > 20 s after the main payoff; "your turn" question missing |
++| C11 | **Ending** | Outro, recap or > 20 s after the main payoff; the video ends on a question or quiz to the viewer instead of the story (owner rule 2026-11-22) |
+ | C12 | **Wow moment** | Missing, or doesn't read as the most striking moment |
+--- live/.claude/skills/monetization/SKILL.md
++++ draft/.claude/skills/monetization/SKILL.md
+@@ -72,3 +72,3 @@
+ `Free: the full power map from this video as a printable PDF, with every source. → [link]`
+-Once per episode, in the closing beat before "Your turn", the narrator may say it in one line. That is a script and bible matter, so it comes to the owner as a bible change, not an edit here.
++Once per episode, in the closing beat (the last beat), the narrator may say it in one line. That is a script and bible matter, so it comes to the owner as a bible change, not an edit here.
+ 
+--- live/.claude/skills/pipeline-ops/SKILL.md
++++ draft/.claude/skills/pipeline-ops/SKILL.md
+@@ -229,3 +229,3 @@
+ 2. Title, description (paste-ready), tags, chapters already in the description.
+-3. Settings: category (Education), made for kids **No**, altered/synthetic content answer from the QA report, language, captions upload, end screen + card targets, pinned "your turn" comment text.
++3. Settings: category (Education), made for kids **No**, altered/synthetic content answer from the QA report, language, captions upload, end screen + card targets, pinned comment text (`pinned-comment.txt`).
+ 4. Publish date/time from the schedule.
+--- live/.claude/skills/sound-recipe/scripts/build_narration.py
++++ draft/.claude/skills/sound-recipe/scripts/build_narration.py
+@@ -11,3 +11,3 @@
+ HEADER = re.compile(r"^##\s+(B\d+)\s+\[(\d+):(\d{2})\]\s+(.*?)\s*(?:\|\s*tags:\s*(.*))?$")
+-BEAT_TAGS = {"reengage", "board", "move", "your-turn", "wow"}
++BEAT_TAGS = {"reengage", "board", "move", "ending", "your-turn", "wow"}
+ EXTS = (".wav", ".mp3", ".m4a", ".flac")
+--- live/.claude/skills/sound-recipe/SKILL.md
++++ draft/.claude/skills/sound-recipe/SKILL.md
+@@ -83,3 +83,3 @@
+   ```
+-  It writes `narration.wav` (48 kHz) and `timing.json` (start/end of every block). Gaps: 0.35 s between blocks, 0.7 s before a block tagged `reengage`, `board`, `move` or `your-turn`; override with `--gap` / `--beat-gap`.
++  It writes `narration.wav` (48 kHz) and `timing.json` (start/end of every block). Gaps: 0.35 s between blocks, 0.7 s before a block tagged `reengage`, `board`, `move` or `ending`; override with `--gap` / `--beat-gap`.
+ 
+--- live/bots/05-writer.md
++++ draft/bots/05-writer.md
+@@ -9,3 +9,3 @@
+ 1. Read the approved title and thumbnail (`02-packaging-concepts.md`) and the fact sheet (`03-factsheet.md`). The script delivers the thumbnail's promise inside the first 60 seconds.
+-2. Write `episodes/NN-slug/04-script-vN.md` in the exact format from `retention-scriptwriting`: hook first, beats mapped to the retention map, re-engagements near 3:00 and 6:00, short observations right after the numbers that prove them (never an announced lesson, no takeaway list, no second-person advice), a fact ID on every number, visual and map cues, source tags on every block.
++2. Write `episodes/NN-slug/04-script-vN.md` in the exact format from `retention-scriptwriting`: story first (its "Story first" section: a protagonist who wants something, the key moments as scenes, never a briefing), hook first, beats mapped to the retention map, re-engagements near 3:00 and 6:00, short observations right after the numbers that prove them (never an announced lesson, no takeaway list, no second-person advice), a fact ID on every number, visual and map cues, source tags on every block.
+ 3. Run the `humanizer` skill on the narration lines only. It must not change documented quotes (word for word), names, numbers, dates, source tags, or the required phrasing for allegations and outcomes (`legal-and-fairness` section 2), and it must not add any fact or detail that isn't already in the script or the fact sheet (the skill's "add a specific detail" step is off for this channel). Then run `script_check.py` and fix everything it flags. Before handing in, do the claim-vs-row pass (`retention-scriptwriting`, step 6) and grade the draft against the automatic fails in `script-review-rubric`.
+--- live/bots/06-script-critic.md
++++ draft/bots/06-script-critic.md
+@@ -9,3 +9,3 @@
+ 1. Grade each `04-script-vN.md` against the rubric and the fact sheet, with a separate hook score.
+-2. Any legal break, unsourced claim, promise not delivered by 0:60, missing original angle, or narration that reads as AI-written (checked with `humanizer`) is an automatic fail, whatever the score.
++2. Any legal break, unsourced claim, promise not delivered by 0:60, missing original angle, a script that reads as a briefing instead of a story (owner rule 2026-11-22), or narration that reads as AI-written (checked with `humanizer`) is an automatic fail, whatever the score.
+ 3. Write `episodes/NN-slug/05-script-review-vN.md`: score, hook score, PASS/FAIL, the top 3 priorities, then line-level fixes.

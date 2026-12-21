@@ -1,0 +1,6 @@
+{
+  "name": "reality-check",
+  "displayName": "Film Reality & Logic Auditor",
+  "version": "1.0.0",
+  "description": "Two-stage real-world logic, physics, lighting, and continuity auditor for AI filmmaking: catches script/blocking impossibilities before generation (and flags shots for blender-previs) and scans generated stills, video clips, and cuts via dense timestamped frame strips, cut-pair sheets, and corner-luminance night-leak audits."
+}

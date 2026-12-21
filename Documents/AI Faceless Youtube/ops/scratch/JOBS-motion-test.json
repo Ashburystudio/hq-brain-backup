@@ -1,0 +1,32 @@
+{
+  "publicDir": "C:/Users/robdl/Documents/AI Faceless Youtube/ops/scratch/motion-public",
+  "concurrency": 1,
+  "jobs": [
+    {
+      "id": "motion-test",
+      "composition": "Layered",
+      "props": {
+        "duration": 5,
+        "fps": 30,
+        "width": 1920,
+        "height": 1080,
+        "background": "shot-3-bg.png",
+        "layers": [
+          {
+            "src": "exec-cutout.png",
+            "depth": 0.7,
+            "x": 0.68,
+            "y": 1,
+            "h": 0.7,
+            "enter": "right",
+            "idle": "breathe"
+          }
+        ],
+        "camera": "push-in",
+        "fx": ["smoke", "vignette"],
+        "seed": "style-I-motion-test"
+      },
+      "out": "bible/style-test/lock-test/I/motion-test.mp4"
+    }
+  ]
+}

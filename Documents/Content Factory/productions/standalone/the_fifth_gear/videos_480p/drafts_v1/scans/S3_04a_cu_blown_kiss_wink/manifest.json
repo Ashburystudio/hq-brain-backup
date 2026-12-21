@@ -1,0 +1,27 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v1\\S3_04a_cu_blown_kiss_wink.mp4",
+  "video_probe": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 5.0417,
+    "nb_frames": 121
+  },
+  "sampled_frames": 12,
+  "timestamps_s": [
+    0.0,
+    0.454,
+    0.908,
+    1.361,
+    1.815,
+    2.269,
+    2.723,
+    3.177,
+    3.63,
+    4.084,
+    4.538,
+    4.992
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v1\\scans\\S3_04a_cu_blown_kiss_wink\\strip.png"
+}

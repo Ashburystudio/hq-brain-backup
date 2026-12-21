@@ -1,0 +1,57 @@
+# graphify scope for Ashbury Studios. Edit, then: py ops/graphify_refresh.py (see GRAPHIFY.md).
+CLAUDE.md
+AGENTS.md
+GRAPHIFY.md
+GEMINI.md
+
+# CONFIDENTIAL: never map Robert's likeness and persona
+clone/
+
+# Working files that change constantly
+films/
+content/
+taste/library/
+series/
+ideas/pitches/
+results/inbox/
+results/weekly/
+results/monthly/
+results/fetch-last.txt
+results/fetch-log.csv
+results/ig-media.csv
+lab/briefs/
+lab/dives/
+lab/proposals/
+inbox/
+outbox/
+packets/
+ops/logs/
+ops/backups/
+.claude/agents/
+_trash/
+graphify-out/
+__pycache__/
+*.pyc
+
+# Media, fonts, data tables, archives
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.flac
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.csv
+*.zip
+*.pdf
+*.docx
+
+# On-demand skills (opened by one bot when needed; not loaded at startup)
+ops/extra-skills/

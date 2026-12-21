@@ -1,0 +1,27 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\previs\\dance_refs\\phrase3_hearts_finale.mp4",
+  "video_probe": {
+    "codec": "h264",
+    "width": 420,
+    "height": 580,
+    "fps": 24.0,
+    "duration": 7.5,
+    "nb_frames": 180
+  },
+  "sampled_frames": 12,
+  "timestamps_s": [
+    0.0,
+    0.677,
+    1.355,
+    2.032,
+    2.709,
+    3.386,
+    4.064,
+    4.741,
+    5.418,
+    6.095,
+    6.773,
+    7.45
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\previs\\dance_refs\\phrase3_scan\\strip.png"
+}

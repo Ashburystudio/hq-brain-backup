@@ -1,0 +1,27 @@
+SOURCE: Reuters, "Porsche wins dismissal of U.S. hedge fund lawsuit over VW"
+URL: https://www.reuters.com/article/business/porsche-wins-dismissal-of-us-hedge-fund-lawsuit-over-vw-idUSBRE8BQ0G4/
+Author: Jonathan Stempel
+Date: December 27, 2012 (2:26 PM PST)
+Tier: 1 (Reuters)
+Retrieved: 2026-11-19 via browser (full text read)
+
+Verbatim (key passages):
+- "Porsche Automobil Holding SE on Thursday won the dismissal of a New York lawsuit by 26 hedge funds that accused the German automaker of causing more than $1 billion of losses by cornering the market in Volkswagen AG shares."
+- "A five-justice panel of the New York State appeals court in Manhattan unanimously found that Porsche had met its 'heavy burden' to establish that the state was the wrong place in which to bring the lawsuit."
+- "That panel reversed an August 6 ruling by New York State Supreme Court Justice Charles Ramos that let the case by hedge funds including Glenhill Capital LP, David Einhorn's Greenlight Capital LP and Chase Coleman's Tiger Global LP proceed."
+- "The funds accused Porsche of engineering a 'massive short squeeze' in October 2008 by quietly buying nearly all freely traded ordinary VW shares in a bid to take over the company, despite publicly stating it had no plans to take a 75 percent stake."
+- "When Porsche revealed it had amassed control of roughly three-quarters of VW, shares of VW soared, briefly making the Wolfsburg-based carmaker the world's biggest company by market value. The surge caused losses for hedge funds that had bet on a decline in the stock price."
+- "The appeals court squarely rejected the plaintiffs' attempt to end-run Morrison by suing in a state court... 'The appeals court squarely rejected the plaintiffs' attempt to end-run Morrison by suing in a state court,' Robert Giuffra, a partner at Sullivan & Cromwell representing Porsche, said in a phone interview."
+- "In its unsigned decision, the New York appeals court said the case was more appropriate for Germany, where litigation is also ongoing."
+- "The appeals court said the hedge funds had failed to show that Porsche's actions created a 'substantial nexus' with New York, noting that only links to the state were various phone calls and emails."
+- "It added that most parties in the case are not New York residents, VW stock is traded only on foreign exchanges, and many witnesses and documents are in Germany."
+- "'Porsche met its heavy burden to establish that New York was an inconvenient forum,' the court said."
+- "Several hedge funds in the case, plus others such as Elliott Associates LP, had brought a similar $2 billion lawsuit against Porsche in federal court, but U.S. District Judge Harold Baer in Manhattan dismissed that case in December 2010, citing Morrison. The hedge funds appealed Baer's dismissal to the federal appeals court in New York, which heard oral arguments in February. That court has not yet issued a decision."
+
+Notes for fact sheet (F034):
+- This is the 2012 US dismissal on forum non conveniens (inconvenient forum) grounds — NOT a merits dismissal.
+- 26 hedge funds (Glenhill, Greenlight, Tiger Global, etc.) sued for >$1B losses from short squeeze.
+- NY appeals court unanimously reversed lower court; case belongs in Germany.
+- Parallel federal case dismissed 2010 (Morrison); federal appeal pending as of Dec 2012.
+- The German proceedings (model case) were ongoing at this time — this article says "where litigation is also ongoing."
+- Important distinction: this was a procedural dismissal (wrong forum), not a ruling that Porsche didn't manipulate the market. The 2026 BGH ruling (2026-09-30_porsche-se-bgh-model-case.txt) is the final merits outcome.

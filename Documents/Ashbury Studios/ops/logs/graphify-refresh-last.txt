@@ -1,0 +1,8 @@
+Started Sun 12/20/2026  8:11:52.52 
+Mapping 278 files (code + Markdown)...
+  AST cache: 250/278 files served from cache (89%); 28 to extract
+  AST extraction: 28/28 uncached files (100%)
+  warning: 5 code file(s) yielded no symbols (0.00 MB) — a data file, or source this extractor models no symbols for: .claude/skills/remotion-best-practices/remotion-create/tailwind.md, .claude/skills/remotion-best-practices/remotion-create/video-layout.md, .claude/skills/remotion-best-practices/remotion-markup/sfx.md, .claude/skills/remotion-best-practices/remotion-saas/framework.md, .claude/skills/remotion-best-practices/remotion-saas/player.md
+Done in 13s: 2245 nodes, 2706 edges, 232 communities. Report: graphify-out/GRAPH_REPORT.md (4 KB); index: graphify-out/INDEX.md map + 53 shards (2180 entries)
+Exit code 0 
+Finished Sun 12/20/2026  8:12:06.79 

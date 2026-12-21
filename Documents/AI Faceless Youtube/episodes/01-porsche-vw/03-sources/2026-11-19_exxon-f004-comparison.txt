@@ -1,0 +1,35 @@
+SOURCE: Compilation from saved tier-1 sources (Reuters 28 Oct 2008, CNBC 28 Oct 2008, NYT DealBook 28 Oct 2008)
+Retrieved: 2026-11-19 (from existing 03-sources files)
+Purpose: Document what tier-1 sources state about VW vs Exxon at close on 28 Oct 2008, for F004 / R8.
+
+Verbatim from saved sources:
+
+REUTERS (2008-10-28_reuters-vw-priciest-firm.txt):
+- "At that price Volkswagen's voting stock was worth 296 billion euros (237 billion pounds), or more than the $343 billion (220.2 billion pound) market capitalisation of Exxon Mobil."
+- "VW shares later closed trading on Tuesday up 82 percent at 945 euros."
+- Reuters does NOT state whether VW's close (945) exceeded Exxon's Tuesday close.
+- Reuters describes the intraday peak as "briefly became the world's biggest company by market value".
+
+CNBC (2008-10-28_cnbc-vw-exxon.txt):
+- "VW shares rose almost 150 percent Monday after Porsche announced Sunday it held stock and options equivalent to 74 percent of Volkswagen. Short sellers then scrambled to cover positions."
+- "On Tuesday, the volatile stock skyrocketed more than 90 percent to above 1,000 euros ($1,248) early in the morning and then closed 73.3 percent higher at 901 euros ($1,125), pushing the DAX index 10 percent up."
+- "For a price of 1,000 euros per share, Volkswagen's market capitalization hit $364 billion, making it the most expensive company in the world. Exxon had a market cap of about $343 billion based on Monday's closing price."
+- "But later, the stock pared its gains and was trading 30 percent up, at 680 euros ($850), while the DAX was more than 6 percent higher."
+- CNBC's $364B at 1,000/share is a notional at the intraday price; Exxon $343B is MONDAY close (27 Oct).
+- CNBC does NOT state Exxon's Tuesday close or whether VW's close (901) exceeded it.
+
+NYT DEALBOOK (2008-10-28_nyt-dealbook-vw-peak.txt):
+- "Volkswagen became the world's biggest company by market value after Porsche announced plans to raise its stake in the German carmaker to 75 percent, triggering demand from short-sellers."
+- "Volkswagen rose as much as 485.01 euros, or 93 percent, to 1,005.01 euros and was up 55 percent as of 11:10 a.m. in Frankfurt trading."
+- "at its intraday peak was valued at 296 billion euros, or $370 billion, more than Exxon Mobil's $343 billion market value at Monday's closing price in New York, according to data compiled by Bloomberg."
+- NYT does NOT state the close price or whether VW held the title at close.
+- Exxon figure is explicitly "Monday's closing price" (27 Oct).
+
+Summary for F004 / R8:
+- All three tier-1 sources agree: VW's INTRADAY peak (≈1,005 / 1,000) exceeded Exxon's MONDAY close ($343B).
+- All three sources describe this as "briefly" or give the intraday price.
+- VW close: Reuters 945 (+82%), CNBC 901 (+73.3%). Discrepancy noted in F004/F005.
+- Exxon's TUESDAY close (28 Oct): NOT FOUND in any saved source. No tier-1 source retrieved for Exxon 28 Oct close.
+- Therefore: the claim "VW did not hold the title to the close" (script B02/B18) is NOT SUPPORTED by these sources. The sources only say the peak was brief; they do not compare VW's close to Exxon's Tuesday close.
+- Arithmetic (ANALYSIS, not a source): at Reuters 945 × 295,089,818 ordinary shares ≈ 279B EUR ≈ $348B (at CNBC's implied 1.248 rate), which would still exceed Exxon's Monday $343B — but Exxon's Tuesday close is unknown. At CNBC 901 × 295M ≈ 266B EUR ≈ $332B, which would be below $343B. The discrepancy in VW close makes any conclusion unreliable.
+- FACT ROW: State only what sources state — VW briefly exceeded Exxon intraday; VW close was below peak (945 or 901); Exxon's Tuesday close not found; do not assert VW lost the title at close.

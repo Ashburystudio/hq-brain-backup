@@ -1,0 +1,13 @@
+## Safety Pre-Check: `stablyai/orca` — Preliminary Grade: **B**
+- **URL:** https://github.com/stablyai/orca · **Retrieved:** 2026-12-20
+- **Stats:** 198,480 stars · 12,844 forks · 15,024 open issues
+- **Meta:** License `MIT` · Lang `TypeScript` · Created `2026-03-17` · Pushed `2026-12-20`
+
+### High-Risk Flags
+- None detected
+
+### Medium Warnings
+- [WARN] [package.json] npm postinstall hook present (inspect exact command before installing)
+
+### Notes
+- Scanned 2 file(s) read-only via GitHub API on 2026-12-20

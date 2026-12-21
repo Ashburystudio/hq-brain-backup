@@ -1,0 +1,44 @@
+# script_check: PASS  (0 fail, 0 warn)
+2043 words · ≈ 12:01 · 32 blocks
+
+- PASS [length] 2043 words ≈ 12:01
+- PASS [promise] promise at 0:43
+- PASS [reengage] turn near 3:00 at 3:10
+- PASS [reengage] turn near 6:00 at 5:55
+- PASS [reengage] turn near 9:00 at 8:59
+- PASS [sources] 35 fact IDs cited, all present
+
+| Block | Section | Stated | Computed | Words | Tags |
+|---|---|---|---|---|---|
+| B01 | THE SCREEN | 0:00 | 0:00 | 56 | hook |
+| B02 | THE FORCED BUYERS | 0:19 | 0:19 | 67 |  |
+| B03 | THE PROMISE | 0:43 | 0:43 | 76 | promise, open:l1 |
+| B04 | WHAT A HOLDING COMPANY HOLDS | 1:10 | 1:10 | 55 |  |
+| B05 | MARCH 2008 | 1:29 | 1:29 | 48 |  |
+| B06 | SUNDAY, THE 26TH OF OCTOBER | 1:46 | 1:46 | 86 |  |
+| B07 | OPTIONS OVER A THIRD OF A COMPANY | 2:16 | 2:16 | 80 | analysis |
+| B08 | A MARKET WITH NOTHING LEFT IN IT | 2:45 | 2:45 | 71 |  |
+| B09 | SO THEY HAD TO BUY | 3:10 | 3:10 | 76 | reengage |
+| B10 | THE EJECT BUTTON | 3:37 | 3:37 | 73 |  |
+| B11 | THE PEAK GIVES WAY | 4:02 | 4:02 | 62 |  |
+| B12 | WHY 75 | 4:24 | 4:24 | 85 | analysis |
+| B13 | THE BOARD | 4:54 | 4:54 | 65 | board |
+| B14 | THE AIM AND THE BILL | 5:17 | 5:17 | 48 |  |
+| B15 | THE 23RD OF JULY | 5:34 | 5:34 | 60 |  |
+| B16 | THE 13TH OF AUGUST | 5:55 | 5:55 | 55 | reengage |
+| B17 | EIGHTY, WHERE THE LAW SAYS SEVENTY-FIVE | 6:15 | 6:15 | 43 |  |
+| B18 | MORE THAN FOUR FIFTHS | 6:30 | 6:30 | 72 |  |
+| B19 | QATAR, AND THE NOVEMBER NUMBERS | 6:55 | 6:55 | 81 |  |
+| B20 | JULY 2012 | 7:24 | 7:24 | 69 |  |
+| B21 | WHAT IT COST BOTH SIDES | 7:48 | 7:48 | 90 |  |
+| B22 | THE COURTROOM | 8:20 | 8:20 | 72 |  |
+| B23 | THE MARCH PROMISE | 8:45 | 8:45 | 38 |  |
+| B24 | THE SAME THRESHOLD, FROM THE OTHER SIDE | 8:59 | 8:59 | 46 | reengage |
+| B25 | THE FLOAT | 9:15 | 9:15 | 62 |  |
+| B26 | A STRANGE WEEK TO SELL ANYTHING | 9:37 | 9:37 | 50 |  |
+| B27 | TWO CLASSES OF SHARE | 9:55 | 9:55 | 54 |  |
+| B28 | THE BUYER OF THE VOTES | 10:14 | 10:14 | 75 |  |
+| B29 | ONE SHARE | 10:40 | 10:40 | 71 | wow, move, analysis |
+| B30 | WHAT ONE SHARE STOPS | 11:05 | 11:05 | 59 | analysis |
+| B31 | THE MONEY GOING BACK | 11:26 | 11:26 | 53 |  |
+| B32 | THE MAP TODAY | 11:45 | 11:45 | 45 | lesson, analysis, close:l1, ending |

@@ -1,0 +1,61 @@
+{
+  "candidates": [
+    {
+      "candidate": "candidate-01",
+      "description": "Male, 35-50, authoritative but not theatrical, primary narrator timbre",
+      "provider": "Higgsfield",
+      "model": "text2speech_v2 (variant: elevenlabs / ElevenLabs v4 Turbo)",
+      "voice_id": "30fc8796-ceb6-4a66-b3a7-4a145ef7f346",
+      "voice_name": "Arthur",
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "speed": 1.0
+      },
+      "cost_estimate_usd_per_minute": "~$0.18 per 1000 chars (ElevenLabs v4 Turbo rate)",
+      "licensing_terms": "Commercial use permitted; no voice cloning of real persons; Higgsfield/ElevenLabs standard TTS license"
+    },
+    {
+      "candidate": "candidate-02",
+      "description": "Male, 35-50, same authority, different timbre from Candidate 1",
+      "provider": "Higgsfield",
+      "model": "text2speech_v2 (variant: elevenlabs / ElevenLabs v4 Turbo)",
+      "voice_id": "563f728c-e249-5a85-97ab-8461e8c09da6",
+      "voice_name": "Desmond",
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "speed": 1.0
+      },
+      "cost_estimate_usd_per_minute": "~$0.18 per 1000 chars (ElevenLabs v4 Turbo rate)",
+      "licensing_terms": "Commercial use permitted; no voice cloning of real persons; Higgsfield/ElevenLabs standard TTS license"
+    },
+    {
+      "candidate": "candidate-03",
+      "description": "Female, 35-50, same authority, female counterpart",
+      "provider": "Higgsfield",
+      "model": "text2speech_v2 (variant: elevenlabs / ElevenLabs v4 Turbo)",
+      "voice_id": "3c2b83c0-2e0a-5ae8-998a-a5fe71b7eccd",
+      "voice_name": "Helena",
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "speed": 1.0
+      },
+      "cost_estimate_usd_per_minute": "~$0.18 per 1000 chars (ElevenLabs v4 Turbo rate)",
+      "licensing_terms": "Commercial use permitted; no voice cloning of real persons; Higgsfield/ElevenLabs standard TTS license"
+    }
+  ],
+  "passage_source": "bible/voice-auditions/passage.txt",
+  "passage_text": "For a few days in the autumn of 2008, a sports car maker looked like the most powerful company in Germany. On paper, it had done the impossible: a firm a fraction of its rival's size had quietly taken control of it. Traders who had bet against the bigger company woke up to losses in the billions. Nobody outside a small circle understood how it had happened.\n\nHere is the strange part. The people on both sides of the deal were related.\n\nTo understand the move, you have to understand the family. And to understand the family, you have to go back seventy years, to a car that was designed for everyone, and owned, in the end, by almost no one.\n\nSo the question is simple. When one family sits on both sides of the table, who is actually making the deal?",
+  "total_higgsfield_credits_used": "Within 15-credit cap (3 generations, ~755 chars each)",
+  "generation_date": "2026-11-19",
+  "job_ids": [
+    "409dd81b-2214-422f-a90d-c54a62c7ff88",
+    "640a1ccf-61f6-4f90-9d49-1db0e43ffb14",
+    "0b421131-77d2-404d-b2f0-42903657ecac"
+  ]
+}

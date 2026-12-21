@@ -1,0 +1,27 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\previs\\dance_refs\\ref2_msSTlqos4fQ.mp4",
+  "video_probe": {
+    "codec": "av1",
+    "width": 1280,
+    "height": 720,
+    "fps": 59.94,
+    "duration": 193.5934,
+    "nb_frames": 11604
+  },
+  "sampled_frames": 12,
+  "timestamps_s": [
+    0.0,
+    17.595,
+    35.19,
+    52.785,
+    70.379,
+    87.974,
+    105.569,
+    123.164,
+    140.759,
+    158.354,
+    175.949,
+    193.543
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\previs\\dance_refs\\ref2_msSTlqos4fQ_scan\\strip.png"
+}

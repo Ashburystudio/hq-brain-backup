@@ -1,0 +1,19 @@
+SOURCE: Reuters, "Qatar becomes major shareholder in Volkswagen"
+URL: https://www.reuters.com/article/business/autos-transportation/qatar-becomes-major-shareholder-in-volkswagen-idUSTRE5BJ0ZH/
+Author: Christoph Steitz and Christiaan Hetzner; editing Will Waterman and Simon Jessop
+Date: December 20, 2009 (7:31 AM PST)
+Tier: 1 (Reuters)
+Retrieved: 2026-11-19 via browser (full text read)
+
+Verbatim (key passages):
+- "FRANKFURT (Reuters) - Qatar has a 17 percent voting stake in Volkswagen and Porsche said on Friday the state is set to take a seat on its supervisory board, underlining the more active role Gulf states are playing in the German auto industry."
+- "After exercising options in Volkswagen -- as had been expected by market participants for some time -- Qatar Holding LLC now holds 17 percent in Volkswagen's share capital, it said."
+- "\"As a long-term strategic investor, we continue to believe that the investment in VW and the envisaged combination of Porsche SE and VW represents a unique investment asset for Qatar Holding,\" said Ahmad Al-Sayed, CEO of Qatar Holding."
+- "From our point of view, as of today the free float in VW ords will fall below the 10 percent threshold," DZ Bank analyst Michael Punzet wrote in a note.
+- "In addition, Porsche said -- in the invitation to its annual general meeting scheduled for January 29 -- it would propose Qatar's Sheikh Jassim Bin Abdulaziz Bin Jassim Al-Thani for a place on its supervisory board."
+
+Notes for fact sheet:
+- This is the 2009 tier-1 source for Qatar's 17% VW stake (F033). It came AFTER the Aug 2009 agreement (10% of Porsche SE ordinary shares + cash-settled VW options, F012). The 17% of VW share capital was reached by Qatar HOLDING "after exercising options in Volkswagen" — this confirms the 2009 option deal (F012) did convert into the 17% VW stake. This is the missing link F012 flagged as "NOT confirmed".
+- Also gives a supervisory-board seat for Qatar (Sheikh Jassim proposed for Porsche SE AGM Jan 29, 2010).
+- Reuters says "17 percent voting stake in Volkswagen" and "17 percent in Volkswagen's share capital" — so 17% is stated in both terms by Reuters here.
+- Free float fell below 10% per DZ Bank (analyst note, not a fact we need to pin).

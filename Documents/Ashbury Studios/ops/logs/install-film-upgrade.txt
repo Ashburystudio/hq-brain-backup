@@ -1,0 +1,49 @@
+Film upgrade Thu 12/03/2026 12:18:00.37 
+-- Skills 
+OK skill lean-short 
+OK skill taste-loop 
+OK skill creative-pipeline 
+OK skill creative-critique 
+OK skill sound-design 
+OK skill finish-and-deliver 
+OK skill generation-runs 
+OK skill technique-scouting 
+-- Earshot (about 1.3 GB of downloads the first time; outside the project folders) 
+FAIL uv not found. Install uv, then run this again. 
+-- Checks 
+check_setup [studio]: PASS (12 bots, 24 skills, 0 fail, 0 warn)
+Always loaded for every bot: AGENTS.md 1991 + skill descriptions 896
+bot                           TEAM   bot  startup   its skills, if all opened
+05-scriptwriter                699   639     4225   +3652
+06-creative-producer           699   385     3971   +3064
+07-generation-artist           699   566     4152   +3243
+08-sound-designer              699   487     4073   +768
+09-editor-finisher             699   440     4026   +1845
+10-social-producer             699   503     4089   +1542
+13-qa-rights-auditor           699   576     4162   +2474
+14-clone-producer              699   696     4282   +3132
+15-studio-director             699   893     4479   +6921
+16-technique-scout             699   757     4343   +2336
+17-content-analyst             699   603     4189   +1789
+18-critic                      699   630     4216   +1510
+Reference files bots open often: brief 3762 · decisions 2605 · content plan 2138 · taste profile 663 (read by section, not whole)
+Large by design (open one per job, never at startup): cinematic-shorts 10745 · image-prompter-2 4294 · location-prompter 3541 · outfit-designer 2629 · short-drama-idea-bank 18107 · short-drama-screenwriter 13983 · video-prompter-2 3551
+token_report: OK
+wrote .claude/agents/scriptwriter.md
+wrote .claude/agents/creative-producer.md
+wrote .claude/agents/generation-artist.md
+wrote .claude/agents/sound-designer.md
+wrote .claude/agents/editor-finisher.md
+wrote .claude/agents/social-producer.md
+wrote .claude/agents/qa-rights-auditor.md
+wrote .claude/agents/clone-producer.md
+wrote .claude/agents/studio-director.md
+wrote .claude/agents/technique-scout.md
+wrote .claude/agents/content-analyst.md
+wrote .claude/agents/critic.md
+build_claude_agents: 12 agents
+Mapping 141 files (code + Markdown)...
+  AST cache: 92/141 files served from cache (65%); 49 to extract
+  AST extraction: 49/49 uncached files (100%)
+Done in 4s: 1231 nodes, 1358 edges, 132 communities. Report: graphify-out/GRAPH_REPORT.md (3 KB); index: graphify-out/INDEX.md map + 38 shards (1204 entries)
+-- Done 

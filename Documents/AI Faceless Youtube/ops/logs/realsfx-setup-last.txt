@@ -1,0 +1,81 @@
+﻿Started 11/21/2026 20:05:23
+ffmpeg found at: C:\Program Files\WinGet\Links\ffmpeg.exe
+ffmpeg could not run: Program 'ffmpeg.exe' failed to run: No application is associated with the specified file for this operationAt C:\Users\Bots\Documents\AI Faceless Youtube\ops\setup_realsfx.ps1:16 char:61
++ ... "$t found at: " + $c.Source); try { $o = @(& $t -version 2>&1); Say ( ...
++                                                ~~~~~~~~~~~~~~~~~~.
+ffprobe found at: C:\Program Files\WinGet\Links\ffprobe.exe
+ffprobe could not run: Program 'ffprobe.exe' failed to run: No application is associated with the specified file for this operationAt C:\Users\Bots\Documents\AI Faceless Youtube\ops\setup_realsfx.ps1:16 char:61
++ ... "$t found at: " + $c.Source); try { $o = @(& $t -version 2>&1); Say ( ...
++                                                ~~~~~~~~~~~~~~~~~~.
+REGISTER channel-kit -> C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\channel-kit
+   config written: C:\Users\Bots\.claude\skills\real-sfx\config.json  (3 libraries)
+   tools
+     ffmpeg   MISSING  
+     ffprobe  MISSING  
+     node     ok       v26.13.1
+     npm      ok       
+     python   ok       3.12.10
+   config
+     library channel-kit        18 audio files [main, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\channel-kit
+     library openverse          91 audio files [main, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse
+     library openverse-extra    24 audio files [extra, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse-extra
+     index    MISSING -> python scripts/build_index.py
+     uisfx    ok
+     taste    empty
+     styles   none
+REGISTER openverse -> C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse
+   config written: C:\Users\Bots\.claude\skills\real-sfx\config.json  (3 libraries)
+   tools
+     ffmpeg   MISSING  
+     ffprobe  MISSING  
+     node     ok       v26.13.1
+     npm      ok       
+     python   ok       3.12.10
+   config
+     library channel-kit        18 audio files [main, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\channel-kit
+     library openverse          91 audio files [main, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse
+     library openverse-extra    24 audio files [extra, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse-extra
+     index    MISSING -> python scripts/build_index.py
+     uisfx    ok
+     taste    empty
+     styles   none
+REGISTER openverse-extra -> C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse-extra
+   config written: C:\Users\Bots\.claude\skills\real-sfx\config.json  (3 libraries)
+   tools
+     ffmpeg   MISSING  
+     ffprobe  MISSING  
+     node     ok       v26.13.1
+     npm      ok       
+     python   ok       3.12.10
+   config
+     library channel-kit        18 audio files [main, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\channel-kit
+     library openverse          91 audio files [main, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse
+     library openverse-extra    24 audio files [extra, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse-extra
+     index    MISSING -> python scripts/build_index.py
+     uisfx    ok
+     taste    empty
+     styles   none
+BUILD INDEX
+   channel-kit: 18 audio files, tier main, catalog with 18 rows (C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\channel-kit)
+   openverse: 91 audio files, tier main, catalog with 85 rows (C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse)
+   openverse-extra: 24 audio files, tier extra, catalog with 24 rows (C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse-extra)
+   indexed 133 sounds (0 duplicate re-exports dropped) -> C:\Users\Bots\.claude\skills\real-sfx\library_index.json
+   by library: channel-kit=18, openverse=91, openverse-extra=24
+   by primary role: hit=36, paper=17, whoosh=15, camera=12, foley=12, typing=9, ambience=8, coin=8, chime=6, click=4, pop=3, riser=3
+build_index exit code: 0
+CHECK
+   tools
+     ffmpeg   MISSING  
+     ffprobe  MISSING  
+     node     ok       v26.13.1
+     npm      ok       
+     python   ok       3.12.10
+   config
+     library channel-kit        18 audio files [main, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\channel-kit
+     library openverse          91 audio files [main, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse
+     library openverse-extra    24 audio files [extra, catalog]  C:\Users\Bots\Documents\AI Faceless Youtube\library\sfx\openverse-extra
+     index    133 sounds  (library_index.json)
+     uisfx    ok
+     taste    empty
+     styles   none
+Finished 11/21/2026 20:05:25

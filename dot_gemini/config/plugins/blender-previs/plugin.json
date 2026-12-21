@@ -1,0 +1,6 @@
+{
+  "name": "blender-previs",
+  "displayName": "Blender Filmmaking Pre-Vis",
+  "version": "1.0.0",
+  "description": "Headless Blender 5.3+ pre-visualization skill for AI filmmaking: generates crisp outlines, Canny line art, clay lighting guides, depth maps, silhouettes, start/end keyframes, and camera animatics to anchor Higgsfield, Nano Banana, and AI video models."
+}

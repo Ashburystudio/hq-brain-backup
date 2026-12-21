@@ -1,0 +1,23 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\19b.mp4",
+  "video_probe": {
+    "codec": "h264",
+    "width": 854,
+    "height": 480,
+    "fps": 24.0,
+    "duration": 4.0417,
+    "nb_frames": 97
+  },
+  "sampled_frames": 8,
+  "timestamps_s": [
+    0.0,
+    0.57,
+    1.14,
+    1.711,
+    2.281,
+    2.851,
+    3.421,
+    3.992
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\videos_draft\\scan\\19b\\strip.png"
+}

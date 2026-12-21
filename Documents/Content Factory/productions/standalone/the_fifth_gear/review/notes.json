@@ -1,0 +1,241 @@
+{
+  "title": "THE FIFTH GEAR",
+  "cuts": {
+    "v01_raw": {
+      "cut_id": "v01_raw",
+      "created_at": "2026-12-20T19:13:11+00:00",
+      "video": "cut_v01_raw.mp4",
+      "manifest": "cut_v01_raw.manifest.json",
+      "fps": 24.0,
+      "total_frames": 2545,
+      "total_duration_s": 106.0417,
+      "note": "Raw 14-clip EDL concat base (1280x720, native Seedance 2.6 audio)",
+      "unchecked": "Director ear check & music mix pending v01",
+      "verdict": "dislike"
+    },
+    "v02": {
+      "cut_id": "v02",
+      "created_at": "2026-12-20T23:30:40+00:00",
+      "video": "cut_v02.mp4",
+      "manifest": "cut_v02.manifest.json",
+      "fps": 24.0,
+      "total_frames": 2224,
+      "total_duration_s": 92.6867,
+      "note": "Full v02 480p chained rebuild (frame-composer 16-tile storyboard, Kling 4.5 Preview start->end chaining, sealed cracked glass, wrist-mounted dual blades + heavy purple blood, 'Uhh... no.' ending, FULL 132 BPM SUGAR-GEAR OVERDRIVE song synced w/ vacuum drop & slow-to-fast breakdown, fixed top HUD, 2-pass -14 LUFS).",
+      "unchecked": "Director ear check required (ElevenLabs STT key returned 401 missing_permissions): spoken dialogue clarity/emotion/voices in B1, B2, B4, B9a, B9b ('Uhh... no.'), 132 BPM beat sync during B5-B8, 0.4s vacuum drop before X-slash, Scene 4 breakdown swell into smash outro, and continuous playback smoothness.",
+      "verdict": ""
+    }
+  },
+  "comments": [
+    {
+      "id": "c_c5b0df31",
+      "cut_id": "v01_raw",
+      "time_s": 0.561,
+      "timecode": "0:00.6",
+      "frame": 13,
+      "text": "he's not holding the wrench correctly. a person holds a wrench in the middle, not side like that.",
+      "created_at": "2026-12-20T19:33:30+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_794c1baa",
+      "cut_id": "v01_raw",
+      "time_s": 16.686,
+      "timecode": "0:16.7",
+      "frame": 400,
+      "text": "why did she just magically cut to the opposite side she was just standing on?",
+      "created_at": "2026-12-20T19:34:17+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_4edd5451",
+      "cut_id": "v01_raw",
+      "time_s": 25.134,
+      "timecode": "0:25.1",
+      "frame": 603,
+      "text": "lol Haru just magically disappeared/faded away into nothing, it wasn't even an exit, it was metal side wall. make the exit make sense, this shouldn't have passed the logic step.",
+      "created_at": "2026-12-20T19:36:48+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_1f05888e",
+      "cut_id": "v01_raw",
+      "time_s": 34.01,
+      "timecode": "0:34.0",
+      "frame": 816,
+      "text": "why was the monster right next to cole but then randomly left him there for mech? cole shouldn't be near the monster when it enters otherwise the monster should just attack him first (logic again).",
+      "created_at": "2026-12-20T19:38:57+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_168c69f1",
+      "cut_id": "v01_raw",
+      "time_s": 34.665,
+      "timecode": "0:34.7",
+      "frame": 832,
+      "text": "why are there a bunch of the monsters in the background now? its supposed to just be one.",
+      "created_at": "2026-12-20T19:39:31+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_28c972ac",
+      "cut_id": "v01_raw",
+      "time_s": 38.711,
+      "timecode": "0:38.7",
+      "frame": 929,
+      "text": "how did he get to this room? it looked like he teleported. we were supposed to have some kind of scene that makes him realize he needs to use the mech to kill the monster, and then he tries to use it, but the emergency custom sync dance tells him he's going to have to dance and he has his \"oh shit moment\" before he starts dancing.",
+      "created_at": "2026-12-20T19:41:04+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_97d5044b",
+      "cut_id": "v01_raw",
+      "time_s": 43.319,
+      "timecode": "0:43.3",
+      "frame": 1040,
+      "text": "the monster is just kind of randomly shaking in the background? why isn't he trying to destroy stuff? or the mech? maybe have him bouncing around destructively more while coming back to the mech to try to destroy that. not realistic.",
+      "created_at": "2026-12-20T19:42:13+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_21afd094",
+      "cut_id": "v01_raw",
+      "time_s": 43.319,
+      "timecode": "0:43.3",
+      "frame": 1040,
+      "text": "WAAAAAAAY too long of an \"oh shit\" moment. it shouldn't be long at all. where is the music?",
+      "created_at": "2026-12-20T19:42:42+00:00",
+      "resolved": true
+    },
+    {
+      "id": "c_8b83a723",
+      "cut_id": "v01_raw",
+      "time_s": 43.319,
+      "timecode": "0:43.3",
+      "frame": 1040,
+      "text": "there was just a fight scene and it cuts back to the same mech with the same monster on him that he had just kicked far in the last cut? and it was really confusing, was the mech synced with cole in the last cut and he did those kicking/fighting/dodge moves while he was supposed to be dancing? they weren't in sync yet so if it was synced to Cole than it would be dancing the same moves, not fighting.",
+      "created_at": "2026-12-20T19:44:50+00:00",
+      "resolved": true
+    },
+    {
+      "id": "c_0c5ebb66",
+      "cut_id": "v01_raw",
+      "time_s": 67.363,
+      "timecode": "1:07.4",
+      "frame": 1617,
+      "text": "the hologram wouldn't say \"bigger smile mechanic\", the hologram doesn't know who's trying to get in, it's just doing the dance/recording.",
+      "created_at": "2026-12-20T19:46:05+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_eff557f3",
+      "cut_id": "v01_raw",
+      "time_s": 46.655,
+      "timecode": "0:46.7",
+      "frame": 1120,
+      "text": "WAAAAAAAY too long of an \"oh shit\" moment. it shouldn't be long at all. where is the music?",
+      "created_at": "2026-12-20T19:46:33+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_c991a81a",
+      "cut_id": "v01_raw",
+      "time_s": 61.373,
+      "timecode": "1:01.4",
+      "frame": 1473,
+      "text": "why is the monster giant now? it's the same size as the mech now when before it was like the size of its foot. we need to keep it consistent.",
+      "created_at": "2026-12-20T19:47:41+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_f376a0a6",
+      "cut_id": "v01_raw",
+      "time_s": 64.673,
+      "timecode": "1:04.7",
+      "frame": 1552,
+      "text": "there was just a fight scene and it cuts back to the same mech with the same monster on him that he had just kicked far in the last cut? and it was really confusing, was the mech synced with cole in the last cut and he did those kicking/fighting/dodge moves while he was supposed to be dancing? they weren't in sync yet so if it was synced to Cole than it would be dancing the same moves, not fighting.",
+      "created_at": "2026-12-20T19:48:24+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_cfd36dc1",
+      "cut_id": "v01_raw",
+      "time_s": 74.658,
+      "timecode": "1:14.7",
+      "frame": 1792,
+      "text": "why is he randomly doing an uncomfortable kissy face and blowing a kiss? he shouldn't be doing that unless we see haru hologram doing it too. the dance scenes weren't very good too compared with the reference videos i sent which gave plenty of material.",
+      "created_at": "2026-12-20T19:49:40+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_2f9bc8c2",
+      "cut_id": "v01_raw",
+      "time_s": 74.658,
+      "timecode": "1:14.7",
+      "frame": 1792,
+      "text": "is cole acting this out supposedly in the background? it's confusing.",
+      "created_at": "2026-12-20T19:50:16+00:00",
+      "resolved": true
+    },
+    {
+      "id": "c_3a51ff7b",
+      "cut_id": "v01_raw",
+      "time_s": 80.444,
+      "timecode": "1:20.4",
+      "frame": 1931,
+      "text": "is cole acting this out supposedly in the background? it's confusing.",
+      "created_at": "2026-12-20T19:50:39+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_b46f9b5a",
+      "cut_id": "v01_raw",
+      "time_s": 82.247,
+      "timecode": "1:22.2",
+      "frame": 1974,
+      "text": "there's not much of that purple blood like there was in the first episode of zephry. it likely needs more blood.",
+      "created_at": "2026-12-20T19:51:21+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_48f83e45",
+      "cut_id": "v01_raw",
+      "time_s": 87.289,
+      "timecode": "1:27.3",
+      "frame": 2095,
+      "text": "the mech is super small here for some reason when it was way bigger than a person before.",
+      "created_at": "2026-12-20T19:52:04+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_56b0825f",
+      "cut_id": "v01_raw",
+      "time_s": 92.455,
+      "timecode": "1:32.5",
+      "frame": 2219,
+      "text": "why did this cut to a totally different position than the one they were just in, in the last cut?",
+      "created_at": "2026-12-20T19:52:48+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_a11d37e9",
+      "cut_id": "v01_raw",
+      "time_s": 101.121,
+      "timecode": "1:41.1",
+      "frame": 2427,
+      "text": "why did she just teleport to the opposite side of him? you see what i mean by it just looks like the whole thing is just random cuts taped together that don't sync? i thought we were supposed to have fixed that.",
+      "created_at": "2026-12-20T19:53:27+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_d11e55e5",
+      "cut_id": "v01_raw",
+      "time_s": 106.083,
+      "timecode": "1:46.1",
+      "frame": 2546,
+      "text": "we need to end with him saying somethign like, \"*slight chuckle, uhh no\" as if he doesn't want to do that dance again, especially in front of her.",
+      "created_at": "2026-12-20T19:58:43+00:00",
+      "resolved": false
+    }
+  ]
+}

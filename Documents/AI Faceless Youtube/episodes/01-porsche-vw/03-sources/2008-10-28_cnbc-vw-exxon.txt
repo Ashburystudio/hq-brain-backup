@@ -1,0 +1,18 @@
+SOURCE: CNBC — "VW Briefly Rivals Exxon for Biggest Market Cap"
+URL: https://www.cnbc.com/2008/10/28/vw-briefly-rivals-exxon-for-biggest-market-cap.html
+Publisher: CNBC · Published: Tue, Oct 28 2008 12:33 PM EDT · Updated: Thu, Aug 5 2010 1:38 PM EDT
+By: CNBC.com (David Faber, Steve Sedgwick, Reuters contributed)
+Retrieved: 2026-11-19 via browser (full text read)
+
+Key passages (verbatim):
+- "Scarcity of stocks in Volkswagen—after Porsche bought up nearly all the remaining free float—triggered a short squeeze that pushed VW's market capitalization above that of oil major Exxon Mobil at one point Tuesday."
+- "VW shares rose almost 150 percent Monday after Porsche announced Sunday it held stock and options equivalent to 74 percent of Volkswagen. Short sellers then scrambled to cover positions."
+- "On Tuesday, the volatile stock skyrocketed more than 90 percent to above 1,000 euros ($1,248) early in the morning and then closed 73.3 percent higher at 901 euros ($1,125), pushing the DAX index 10 percent up."
+- "For a price of 1,000 euros per share, Volkswagen's market capitalization hit $364 billion, making it the most expensive company in the world. Exxon had a market cap of about $343 billion based on Monday's closing price."
+- "But later, the stock pared its gains and was trading 30 percent up, at 680 euros ($850), while the DAX was more than 6 percent higher."
+- "As of last Thursday, according to consultant company Data Explorers, 12.9 percent of Volkswagen's shares were on loan for investors to go short and bet on them falling -- the highest percentage of any German company, the Financial Times reported."
+- "Volkswagen gained 146.6 percent Monday at the close, lifting the entire DJ Stoxx European autos index 50.5 percent despite double-digit losses in heavily weighted Daimler and heavy declines in every other peer."
+- "If the free float in Volkswagen's ordinary shares were to fall below 5 percent, the Frankfurt Stock Exchange's index revision committee would automatically replace them in the DAX index..."
+- "On Tuesday, Deutsche Boerse said it did not plan any changes in the DAX index."
+
+Notes: Tier-1 source (CNBC, contemporaneous 2008). Confirms intraday >1,000 euros (round number vs NYT's 1,005.01). Gives $364B at 1,000/share vs NYT's $370B at 1,005.01 (Bloomberg). Confirms close at 901 euros (+73.3%) vs Reuters' 945 (+82%) — discrepancy to note. Confirms 74% Porsche holding (rounded). Confirms Exxon $343B at Monday close. Notes 12.9% shares on loan per Data Explorers / FT.

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HQ Command Center — Robert</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --panel: #131823;
+      --panel-2: #1a2130;
+      --border: #263044;
+      --text: #e6edf7;
+      --muted: #8b9bb4;
+      --accent: #60a5fa;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --red: #f87171;
+      --purple: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(11, 14, 20, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand h1 { margin: 0; font-size: 18px; letter-spacing: 0.3px; }
+    .pill {
+      font-size: 12px; padding: 3px 9px; border-radius: 999px;
+      background: var(--panel-2); border: 1px solid var(--border); color: var(--muted);
+    }
+    .pill.ok { color: var(--green); border-color: rgba(52, 211, 153, 0.35); }
+    .pill.warn { color: var(--amber); border-color: rgba(251, 191, 36, 0.35); }
+    .actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    button {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+      padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 12px;
+    }
+    button:hover { border-color: var(--accent); color: #fff; }
+    button.primary { background: rgba(96, 165, 250, 0.16); border-color: rgba(96, 165, 250, 0.5); color: #bfdbfe; }
+    nav.tabs {
+      display: flex; gap: 8px; padding: 12px 24px; border-bottom: 1px solid var(--border);
+      background: var(--panel); overflow-x: auto;
+    }
+    nav.tabs button { padding: 8px 14px; font-weight: 600; font-size: 13px; }
+    nav.tabs button.active { background: var(--accent); color: #08111f; border-color: var(--accent); }
+    main { max-width: 1320px; margin: 0 auto; padding: 22px 24px 60px; }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 22px;
+    }
+    .stat {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+    }
+    .stat .label { font-size: 12px; color: var(--muted); }
+    .stat .val { font-size: 24px; font-weight: 700; margin-top: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 15px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .meta { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+    .progress-bar { height: 7px; background: #1f2937; border-radius: 999px; overflow: hidden; margin: 10px 0; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--green)); }
+    .filter-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .filter-row button.active { border-color: var(--accent); background: rgba(96,165,250,0.18); }
+    pre, code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12px;
+      background: #090c11; border: 1px solid var(--border); border-radius: 8px;
+    }
+    code { padding: 2px 6px; }
+    pre { padding: 12px; overflow-x: auto; white-space: pre-wrap; color: #cbd5e1; margin: 8px 0 0; }
+    .list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+    .list li { background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font-size: 13px; }
+    .hidden { display: none; }
+    input.search {
+      width: 100%; max-width: 380px; padding: 8px 12px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--text); margin-bottom: 14px;
+    }
+    .toast {
+      position: fixed; bottom: 20px; right: 20px; background: #10b981; color: #052e16;
+      padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: 13px; display: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>HQ Command Center</h1>
+      <span class="pill ok" id="refreshBadge">Loading...</span>
+      <span class="pill" id="backupBadge">Backup: —</span>
+    </div>
+    <div class="actions">
+      <button class="primary" onclick="copyText('py C:\\Users\\Bots\\Documents\\HQ\\ops\\hq_digest.py', 'Copied refresh command!')">Copy Refresh Command</button>
+      <button onclick="copyText('py C:\\Users\\Bots\\Documents\\HQ\\ops\\backup_brain.py', 'Copied backup command!')">Copy Backup Command</button>
+      <button onclick="location.reload()">Reload</button>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="active" data-tab="goals">Goals &amp; Post-Mortems</button>
+    <button data-tab="proposals">Proposals Queue</button>
+    <button data-tab="knowledge">Knowledge &amp; Inbox</button>
+    <button data-tab="ventures">Ventures &amp; Handoffs</button>
+    <button data-tab="scouts">Scouts &amp; R&amp;D</button>
+    <button data-tab="skills">Skills Master</button>
+  </nav>
+
+  <main>
+    <section class="stats" id="statsBar"></section>
+
+    <section id="tab-goals" class="tab-panel">
+      <div class="card" style="margin-bottom:16px; border-color: rgba(96, 165, 250, 0.45);">
+        <h3><span>Today's Morning Brief</span><span class="pill ok" id="briefBadge">TODAY.md</span></h3>
+        <pre id="morningBriefPre">No morning brief yet.</pre>
+      </div>
+      <div class="filter-row" id="ventureFilters"></div>
+      <div class="grid" id="goalsGrid"></div>
+      <div class="card" style="margin-top:16px">
+        <h3>Completed Goals &amp; Post-Mortems</h3>
+        <div id="completedAndPM"></div>
+      </div>
+    </section>
+
+    <section id="tab-proposals" class="tab-panel hidden">
+      <div id="proposalsGrid" class="grid"></div>
+    </section>
+
+    <section id="tab-knowledge" class="tab-panel hidden">
+      <input class="search" id="knowledgeSearch" placeholder="Filter lessons &amp; concept cards..." oninput="renderKnowledge()" />
+      <div class="grid">
+        <div class="card">
+          <h3>Inbox Drops (<span id="inboxCount">0</span>)</h3>
+          <ul class="list" id="inboxList"></ul>
+        </div>
+        <div class="card">
+          <h3>Evergreen Concept Cards (<span id="conceptsCount">0</span>)</h3>
+          <ul class="list" id="conceptsList"></ul>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Global Lessons Learned</h3>
+        <ul class="list" id="lessonsList"></ul>
+      </div>
+    </section>
+
+    <section id="tab-ventures" class="tab-panel hidden">
+      <div class="grid" id="venturesGrid"></div>
+      <div class="card" style="margin-top:16px">
+        <h3>Active Project Handoff Batons (HANDOFF.md)</h3>
+        <div class="grid" id="handoffsGrid" style="margin-top:10px"></div>
+      </div>
+    </section>
+
+    <section id="tab-scouts" class="tab-panel hidden">
+      <div class="grid" id="scoutsGrid"></div>
+    </section>
+
+    <section id="tab-skills" class="tab-panel hidden">
+      <div class="card" style="margin-bottom:16px">
+        <h3>1-Master Skills Library</h3>
+        <p class="meta">Edit shared skills only in <code>HQ\04_Skills_Master\</code>, then run <code>py C:\Users\Bots\Documents\HQ\ops\sync_shared_skills.py --apply</code>.</p>
+        <div id="skillsSummary"></div>
+      </div>
+      <div class="grid" id="skillsGrid"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="./dashboard_data.js"></script>
+  <script>
+    const D = window.HQ_DATA || null;
+    let activeVenture = 'All';
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    }
+
+    function copyText(txt, msg) {
+      navigator.clipboard?.writeText(txt);
+      const t = document.getElementById('toast');
+      t.textContent = msg || 'Copied!';
+      t.style.display = 'block';
+      setTimeout(() => t.style.display = 'none', 2200);
+    }
+
+    document.querySelectorAll('nav.tabs button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('nav.tabs button').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.remove('hidden');
+      });
+    });
+
+    function renderStats() {
+      const activeGoals = D.goals.filter(g => (g.status || '').toLowerCase() !== 'completed').length;
+      const doneGoals = D.goals.filter(g => (g.status || '').toLowerCase() === 'completed').length;
+      const totalSkills = (D.skills.shared_count || 0) + (D.skills.global_count || 0);
+      const items = [
+        ['Active Goals', activeGoals],
+        ['Completed Goals', doneGoals],
+        ['Pending Proposals', D.proposals.pending.length],
+        ['Knowledge Inbox', D.knowledge.inbox_count],
+        ['Active Batons', D.handoffs.length],
+        ['Managed Skills', totalSkills],
+      ];
+      document.getElementById('statsBar').innerHTML = items.map(([l, v]) =>
+        `<div class="stat"><div class="label">${esc(l)}</div><div class="val">${esc(v)}</div></div>`
+      ).join('');
+    }
+
+    function renderGoals() {
+      const mb = D.morning_brief || {};
+      const briefText = (mb.today_md || '').trim() || 'Run HQ Morning Goal Advisor to generate today\'s action plan.';
+      document.getElementById('morningBriefPre').textContent = briefText;
+      const histCount = (mb.history || []).length;
+      document.getElementById('briefBadge').textContent = histCount ? `${histCount} archived brief(s)` : 'TODAY.md';
+
+      const ventures = ['All', ...new Set(D.goals.map(g => g.venture))];
+      document.getElementById('ventureFilters').innerHTML = ventures.map(v =>
+        `<button class="${v === activeVenture ? 'active' : ''}" onclick="activeVenture='${esc(v)}';renderGoals()">${esc(v)}</button>`
+      ).join('');
+
+      const active = D.goals.filter(g => (g.status || '').toLowerCase() !== 'completed' && (activeVenture === 'All' || g.venture === activeVenture));
+      document.getElementById('goalsGrid').innerHTML = active.map(g => `
+        <div class="card">
+          <h3><span>${esc(g.id)} · ${esc(g.title)}</span><span class="pill warn">${esc(g.priority)}</span></h3>
+          <div class="meta">${esc(g.venture)} · Due ${esc(g.target_date)} · ${esc(g.progress_pct)}%</div>
+          <div class="progress-bar"><div class="progress-fill" style="width:${Number(g.progress_pct)||0}%"></div></div>
+          <div class="meta"><strong>Metric:</strong> ${esc(g.metric)}</div>
+          <div class="meta">${esc(g.notes)}</div>
+        </div>
+      `).join('') || '<div class="card">No active goals in this filter.</div>';
+
+      const done = D.goals.filter(g => (g.status || '').toLowerCase() === 'completed');
+      const pmHtml = D.post_mortems.length
+        ? D.post_mortems.map(pm => `<li><strong>${esc(pm.name)}</strong><pre>${esc(pm.preview.join('\n'))}</pre></li>`).join('')
+        : '<li>No post-mortems logged yet. Use <code>00_Cockpit/post_mortems/_TEMPLATE.md</code> when closing a goal.</li>';
+      document.getElementById('completedAndPM').innerHTML = `
+        <ul class="list" style="margin-bottom:12px">
+          ${done.map(g => `<li><strong>${esc(g.id)}</strong> (${esc(g.venture)}) — ${esc(g.title)} <span class="pill ok">Completed ${esc(g.target_date)}</span></li>`).join('')}
+        </ul>
+        <ul class="list">${pmHtml}</ul>
+      `;
+    }
+
+    function renderProposals() {
+      const pending = D.proposals.pending;
+      document.getElementById('proposalsGrid').innerHTML = pending.length
+        ? pending.map(p => `
+            <div class="card">
+              <h3><span>${esc(p.id)} — ${esc(p.title)}</span><span class="pill warn">Pending</span></h3>
+              <pre>${esc(p.body)}</pre>
+              <div style="margin-top:10px">
+                <button class="primary" onclick="copyText('Approve ${esc(p.id)}', 'Copied: Approve ${esc(p.id)}')">Copy "Approve ${esc(p.id)}"</button>
+              </div>
+            </div>
+          `).join('')
+        : '<div class="card">No pending proposals in <code>inbox_proposals.md</code>.</div>';
+    }
+
+    function renderKnowledge() {
+      const q = (document.getElementById('knowledgeSearch').value || '').toLowerCase();
+      document.getElementById('inboxCount').textContent = D.knowledge.inbox_count;
+      document.getElementById('conceptsCount').textContent = D.knowledge.concepts_count;
+
+      document.getElementById('inboxList').innerHTML = D.knowledge.inbox.length
+        ? D.knowledge.inbox.map(i => `<li><strong>${esc(i.name)}</strong> <span class="meta">${esc(i.updated)}</span><pre>${esc((i.preview||[]).join('\n'))}</pre></li>`).join('')
+        : '<li>Inbox is empty. Drop YouTube links or course notes into <code>01_Knowledge/00_inbox/</code>.</li>';
+
+      const concepts = D.knowledge.concepts.filter(c => !q || (c.title + c.preview.join(' ')).toLowerCase().includes(q));
+      document.getElementById('conceptsList').innerHTML = concepts.length
+        ? concepts.map(c => `<li><strong>${esc(c.title)}</strong> <span class="meta">(${esc(c.name)})</span><pre>${esc(c.preview.join('\n'))}</pre></li>`).join('')
+        : '<li>No matching concept cards yet.</li>';
+
+      const lessons = D.knowledge.lessons.filter(l => !q || l.toLowerCase().includes(q));
+      document.getElementById('lessonsList').innerHTML = lessons.map(l => `<li>${esc(l)}</li>`).join('');
+    }
+
+    function renderVentures() {
+      document.getElementById('venturesGrid').innerHTML = D.ventures.map(v => `
+        <div class="card">
+          <h3><span>${esc(v.name)}</span><span class="pill">${esc(v.bots)} bots</span></h3>
+          <div class="meta">${esc(v.role)}</div>
+          <div class="meta"><code>${esc(v.path)}</code></div>
+          <pre>${esc((v.status_preview || []).join('\n'))}</pre>
+        </div>
+      `).join('');
+
+      document.getElementById('handoffsGrid').innerHTML = D.handoffs.length
+        ? D.handoffs.map(h => `
+            <div class="card">
+              <h3><span>${esc(h.project)}</span><span class="pill ok">${esc(h.venture)}</span></h3>
+              <div class="meta">${esc(h.updated)} · <code>${esc(h.rel_path)}</code></div>
+              <pre>${esc(h.preview.join('\n'))}</pre>
+            </div>
+          `).join('')
+        : '<div class="card">No active HANDOFF.md files discovered.</div>';
+    }
+
+    function renderScouts() {
+      const blocks = [
+        ['AI Radar — Digests', D.scouts.ai_radar_digests],
+        ['AI Radar — Audits', D.scouts.ai_radar_audits],
+        ['Cinema Lab — Digests', D.scouts.cinema_digests],
+        ['Cinema Lab — Blueprints', D.scouts.cinema_blueprints],
+        ['Viral Lab — Hunts', D.scouts.viral_hunts],
+        ['Viral Lab — Skeletons', D.scouts.viral_skeletons],
+      ];
+      const gt = D.scouts.game_theory;
+      const html = blocks.map(([label, list]) => `
+        <div class="card">
+          <h3><span>${esc(label)}</span><span class="pill">${list.length} recent</span></h3>
+          ${list.length ? list.map(i => `<div style="margin-bottom:10px"><strong>${esc(i.title)}</strong> <span class="meta">(${esc(i.updated)})</span><pre>${esc(i.preview.slice(0,5).join('\n'))}</pre></div>`).join('') : '<div class="meta">No outputs yet.</div>'}
+        </div>
+      `).join('');
+
+      const gtCard = `
+        <div class="card">
+          <h3><span>Game Theory Forecaster</span><span class="pill">${gt.count} predictions</span></h3>
+          <div class="meta">Immutable Brier-scored ledger at <code>Game Theory\\ledger\\predictions.csv</code></div>
+          <pre>${esc(gt.rows.length ? JSON.stringify(gt.rows, null, 2) : 'No predictions logged yet — ready for Prediction #1.')}</pre>
+        </div>
+      `;
+      const ac = D.scouts.ashbury_contests || {};
+      const acCard = `
+        <div class="card">
+          <h3><span>AI Film Contests (Technique Scout #16)</span><span class="pill ok">${esc(ac.updated || 'n/a')}</span></h3>
+          <div class="meta">Tracked in <code>Ashbury Studios\\lab\\opportunities.md</code></div>
+          <pre>${esc((ac.preview || []).join('\n') || 'No opportunities logged yet.')}</pre>
+        </div>
+      `;
+      document.getElementById('scoutsGrid').innerHTML = html + acCard + gtCard;
+    }
+
+    function renderSkills() {
+      document.getElementById('skillsSummary').innerHTML = `
+        <span class="pill ok">${D.skills.shared_count} Shared Multi-Target</span>
+        <span class="pill">${D.skills.global_count} Global Single-Target</span>
+        <span class="pill">${(D.skills.excluded_relay||[]).length} Ashbury Relay-Managed</span>
+        <span class="pill warn">${(D.skills.excluded_collisions||[]).length} Venture-Specific Kept Separate</span>
+      `;
+      document.getElementById('skillsGrid').innerHTML = D.skills.skills.map(s => `
+        <div class="card">
+          <h3><span>${esc(s.name)}</span><span class="pill ${s.master_ready ? 'ok' : 'warn'}">${esc(s.tier)} · ${s.targets_count} target(s)</span></h3>
+          <pre>${esc(s.targets.join('\n'))}</pre>
+        </div>
+      `).join('');
+    }
+
+    if (!D) {
+      document.getElementById('refreshBadge').textContent = 'Run hq_digest.py first';
+      document.getElementById('refreshBadge').classList.replace('ok', 'warn');
+    } else {
+      document.getElementById('refreshBadge').textContent = 'Refreshed ' + D.generated_at;
+      const latestBk = D.backups && D.backups[0];
+      document.getElementById('backupBadge').textContent = latestBk
+        ? `Backup: ${latestBk.name} (${latestBk.size_mb} MB)`
+        : 'Backup: run backup_brain.py';
+      renderStats();
+      renderGoals();
+      renderProposals();
+      renderKnowledge();
+      renderVentures();
+      renderScouts();
+      renderSkills();
+    }
+  </script>
+</body>
+</html>

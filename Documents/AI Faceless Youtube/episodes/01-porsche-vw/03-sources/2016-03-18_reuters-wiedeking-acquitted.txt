@@ -1,0 +1,17 @@
+SOURCE: Reuters — "German court clears former Porsche CEO over VW bid"
+URL: https://www.reuters.com/article/business/german-court-clears-former-porsche-ceo-over-vw-bid-idUSKCN0WK0XK/
+Publisher: Reuters · Published: March 18, 2016 6:55 AM PDT · Updated March 18, 2016
+By: Irene Preisinger
+Retrieved: 2026-11-19 via browser (full text read)
+
+Key passages (verbatim):
+- "A German court has acquitted Wendelin Wiedeking, a former chief executive of Porsche, of alleged market manipulation in the course of one of the auto industry's most controversial takeover battles."
+- "State prosecutors had suspected Wiedeking and his former finance chief Holger Haerter of conducting a secret plan, whereby investors were misled and the share price manipulated."
+- "Stuttgart regional court Judge Frank Maurer on Friday said the court was not convinced. 'The board had no secret plan,' he said, adding that a conviction in the case would not have been 'rationally justifiable'."
+- "Prosecutors had sought a 30-month custodial sentence and a fine of 1 million euros for Wiedeking... Prosecutors have until March 29 to consider an appeal."
+- "Porsche executives had maintained they had not sought as early on in 2008 as had been alleged, to take outright control of VW, which would have required a stake of 75 percent."
+- "'Porsche decided on March 3, 2008, to acquire the majority of voting shares in VW. There was no intention at that time for Porsche to raise its stake to 75 percent of the votes,' Porsche had said in a statement."
+- "Porsche was forced to abandon the takeover campaign in 2009 as the financial crisis caused creditors to close in on its mounting debts, forcing it ultimately to seek a rescue from VW, which subsequently bought Porsche's core carmaking business from the holding company, Porsche SE."
+- "Porsche SE welcomed the court's decision on Friday, saying the ruling backed its position in pending civil suits related to the case."
+
+Notes: Tier-1 primary source (Reuters, contemporaneous 2016 reporting). Full text retrieved. Confirms the criminal market manipulation case against Wiedeking and Haerter was resolved with acquittal in March 2016. Prosecutors had until March 29, 2016 to appeal. The article notes "pending civil suits" but the criminal case is closed. This is the "market manipulation case settled 2016" referenced in 01-topic.md.

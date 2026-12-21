@@ -1,0 +1,45 @@
+# graphify scope for Business Team. Edit, then: py ops/graphify_refresh.py (see GRAPHIFY.md).
+CLAUDE.md
+AGENTS.md
+GRAPHIFY.md
+GEMINI.md
+
+# CONFIDENTIAL: never map client and prospect details
+clients/
+pipeline/
+
+# Working files that change constantly
+analytics/
+market/scans/
+market/radar/
+inbox/
+outbox/
+packets/
+memos/
+ops/logs/
+ops/backups/
+.claude/agents/
+_trash/
+graphify-out/
+__pycache__/
+*.pyc
+
+# Media, fonts, data tables, archives
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.flac
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.csv
+*.zip
+*.pdf
+*.docx

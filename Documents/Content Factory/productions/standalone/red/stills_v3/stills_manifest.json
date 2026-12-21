@@ -1,0 +1,66 @@
+{
+  "project_id": "2bf40d71-9f66-46e1-ba35-96095453018f",
+  "folder_id": "5265b8d2-ce39-4621-b79c-ab0c6747b770",
+  "stills": [
+    {
+      "index": 1,
+      "name": "11c_june_cu",
+      "job_id": "7c9d51bf-0314-492e-ab51-e4e3628b5c17",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v3\\11c_june_cu.png"
+    },
+    {
+      "index": 2,
+      "name": "12_date",
+      "job_id": "37929be4-948b-49b1-999d-e65a1ebd2aad",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v3\\12_date.png"
+    },
+    {
+      "index": 3,
+      "name": "17_aging",
+      "job_id": "f0a2a4ee-6ac9-4643-afd2-73c2290e4314",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v3\\17_aging.png"
+    },
+    {
+      "index": 4,
+      "name": "21c_hal_relief",
+      "job_id": "80f199d6-a927-425f-925c-8ba8fb613b5c",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v3\\21c_hal_relief.png"
+    },
+    {
+      "index": 5,
+      "name": "21d_june_relief",
+      "job_id": "729fe67f-c3e3-4ced-ba6e-4b31d91b8069",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v3\\21d_june_relief.png"
+    },
+    {
+      "index": 6,
+      "name": "24_porch",
+      "job_id": "b8c666a9-44a6-4ee2-887c-3af8a64b3e59",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v3\\24_porch.png"
+    }
+  ]
+}

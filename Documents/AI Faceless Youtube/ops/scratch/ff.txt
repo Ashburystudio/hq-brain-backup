@@ -1,0 +1,3 @@
+C:\Users\robdl\AppData\Local\Microsoft\WinGet\Links\ffmpeg.exe
+INFO: Could not find ";".
+INFO: Could not find "-version".

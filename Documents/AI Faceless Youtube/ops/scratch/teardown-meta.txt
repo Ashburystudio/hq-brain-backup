@@ -1,0 +1,34 @@
+======================================================================
+ID: 1mZCDM2qwG8 | CH: Stalled Giants | PUB: 2026-11-18 | DUR: PT19M43S
+TITLE: Indian Motorcycle Is Losing Everything: The $330 Million Mistake
+VIEWS: 49255 LIKES: 1067 COMMENTS: 138
+TAGS: indian motorcycle, indian motorcycle losing everything, indian motorcycle sold, polaris indian, carolwood, indian vs harley, harley davidson, indian chief, indian scout, mike kennedy, motorcycle industry, american motorcycles, motorcycle news, business documentary, stalled giants
+THUMB: {"url": "https://i.ytimg.com/vi/1mZCDM2qwG8/maxresdefault.jpg", "width": 1280, "height": 720}
+--- DESCRIPTION ---
+In 1913, Indian was the biggest motorcycle company in the world, bigger than Harley-Davidson. In 2025, its owner wrote off about $330 million and sold America's first motorcycle brand to a private equity firm.
+
+So how does a brand older than Harley fall for the third time?
+
+In this video:
+• 1901: the brand that came before Harley-Davidson
+• Board tracks, the Isle of Man and The World's Fastest Indian
+• The first death in 1953 and the second in 2003
+• Polaris, the new Chief and the war against Harley
+• The $330 million write-off and the sale to Carolwood
+• A new boss from Harley: can Indian survive this time?
+
+Subscribe for more stories about the biggest names in the car and motorcycle industry, and what's breaking them.
+
+#IndianMotorcycle #HarleyDavidson #Motorcycles #Polaris #Business #StalledGiants
+======================================================================
+ID: ODzC0j7d3kA | CH: Moconomy | PUB: 2026-10-20 | DUR: PT2H3M12S
+TITLE: Zeitgeist - Addendum | A world without money, property or politics | 4K
+VIEWS: 493343 LIKES: 6681 COMMENTS: 731
+TAGS: documentary, documentaries, best documentary, youtube documentary, full documentaries, free documentaries, economy, finance, business, Zeitgeist, monetary system, John Perkins, economic hitman, Jacque Fresco, Venus Project
+THUMB: {"url": "https://i.ytimg.com/vi/ODzC0j7d3kA/maxresdefault.jpg", "width": 1280, "height": 720}
+--- DESCRIPTION ---
+Traceback (most recent call last):
+  File "<stdin>", line 19, in <module>
+  File "C:\Python39\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2718' in position 2519: character maps to <undefined>

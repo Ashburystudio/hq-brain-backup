@@ -1,0 +1,76 @@
+{
+  "project_id": "2bf40d71-9f66-46e1-ba35-96095453018f",
+  "folder_id": "5265b8d2-ce39-4621-b79c-ab0c6747b770",
+  "stills": [
+    {
+      "index": 1,
+      "name": "08_snow_v3",
+      "job_id": "aef0d746-32e7-428a-be59-651b191d035b",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v4\\08_snow_v3.png"
+    },
+    {
+      "index": 2,
+      "name": "10_june_arrives_v3",
+      "job_id": "5f457652-82ad-42df-988d-b08aa5e89a76",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v4\\10_june_arrives_v3.png"
+    },
+    {
+      "index": 3,
+      "name": "13_night_camA",
+      "job_id": "df1bb782-a029-4a6e-bc9a-a95eec07bda8",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v4\\13_night_camA.png"
+    },
+    {
+      "index": 4,
+      "name": "14_wedding_v2",
+      "job_id": "16bf5ca8-ceba-4597-9801-a9dabcdbf378",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v4\\14_wedding_v2.png"
+    },
+    {
+      "index": 5,
+      "name": "19b_june_cabin_v2",
+      "job_id": "64c88dab-9226-4f40-824f-5d6e2cac86d0",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v4\\19b_june_cabin_v2.png"
+    },
+    {
+      "index": 6,
+      "name": "20_hal_cabin_v2",
+      "job_id": "45d09d8c-ada3-42e3-a632-274fd42e9722",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v4\\20_hal_cabin_v2.png"
+    },
+    {
+      "index": 7,
+      "name": "22_kid_arrives_v2",
+      "job_id": "2fcb0f3a-25a1-4c27-8e41-231d55c2e32d",
+      "size": [
+        2720,
+        1530
+      ],
+      "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills_v4\\22_kid_arrives_v2.png"
+    }
+  ]
+}

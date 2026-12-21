@@ -1,0 +1,20 @@
+SOURCE: Porsche SE press release — "Porsche heads for domination agreement"
+URL: https://www.porsche-se.com/en/media/press-releases/detail/porsche-heads-for-domination-agreement-1
+Publisher: Porsche Automobil Holding SE, Stuttgart · Dated: Stuttgart, 26 October 2008
+Retrieved: 2026-11-19 via Wayback Machine capture (20260207062933) — live page returns 404
+Tier: 1 (company's own statement; party to the events)
+
+Full text of body (verbatim, as captured):
+
+"Stuttgart, 26 October 2008. Due to the dramatic distortions on the financial markets Porsche Automobil Holding SE, Stuttgart, has decided over the weekend to disclose its holdings in shares and hedging positions related to the takeover of Volkswagen AG, Wolfsburg. At the end of last week Porsche SE held 42.6 percent of the Volkswagen ordinary shares and in addition 31.5 percent in so called cash settled options relating to Volkswagen ordinary shares to hedge against price risks, representing a total of 74.1 percent. Upon settlement of these options Porsche will receive in cash the difference between the then actual Volkswagen share price and the underlying strike price in cash. The Volkswagen shares will be bought in each case at market price.
+
+Assuming the economic framework conditions are suitable, the aim is to increase to 75 percent in 2009, paving the way to a domination agreement. The intention to increase the Volkswagen stake to above 50 percent in November/December 2008 remains unchanged.
+
+Porsche has decided to make this announcement after it became clear that there are by far more short positions in the market than expected. The disclosure should give so called short sellers - meaning financial institutions which have betted or are still betting on a falling share price in Volkswagen - the opportunity to settle their relevant positions without rush and without facing major risks."
+
+(Release continues with the EU Commission / VW Act paragraph and the families' backing; those paragraphs are not needed for the fact rows.)
+
+Notes for the fact sheet:
+- This is the primary disclosure document for R5 (options disclosure, 26 Oct 2008). It states the 42.6% + 31.5% = 74.1% composition itself, and it states the options are "cash settled" and that Porsche "will receive in cash the difference" — i.e. the options were NOT a disclosed equity position and carried no voting rights.
+- It is a company statement, so it is labelled as the party's own claim wherever it is used as evidence (per the standing rule on company releases).
+- The release is dated 26 Oct 2008 (a Sunday). Reuters and NYT report the disclosure on 26-28 Oct; the disclosure date is 26 Oct 2008 per the release's own dateline.

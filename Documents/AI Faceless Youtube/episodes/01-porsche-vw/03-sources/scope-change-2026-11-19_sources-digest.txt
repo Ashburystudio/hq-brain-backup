@@ -1,0 +1,52 @@
+SCOPE-CHANGE SOURCE DIGEST (retrieved 2026-11-19). Quotes are short and verbatim from the page/PDF read that day.
+
+[S-A] Volkswagen Group Annual Report 2024 (company filing, tier 1). As-of 31 Dec 2024.
+  https://annualreport2024.volkswagen-group.com/group-management-report/shares-and-bonds/shareholder-structure.html
+  https://annualreport2024.volkswagen-group.com/group-management-report/disclosures-required-under-takeover-law.html
+  - "...295,089,818 ordinary shares was as follows at the reporting date: Porsche Automobil Holding SE, Stuttgart, held 53.3% of the voting rights."
+  - "The second-largest shareholder was the State of Lower Saxony, which held 20.0% of the voting rights."
+  - Qatar Holding LLC 17.0%; free float 9.7% of ordinary shares.
+  - Subscribed capital EUR 1,283,315,873.28 = 295,089,818 ordinary + 206,205,445 preferred shares (preferred generally non-voting).
+  - "the State of Lower Saxony is entitled to appoint two members of the Supervisory Board ... for as long as it directly or indirectly holds at least 15% of Volkswagen AG's ordinary shares."
+  - VW-Gesetz of 21 Jul 1960, as amended 30 Jul 2009: derogations incl. majority voting requirements (section 4(3)).
+  - Articles Art. 25(2): qualified-majority resolutions need "more than four-fifths of the share capital ... represented".
+  - Text gives NO capital % for Porsche SE (pie chart is an image).
+
+[S-B] Volkswagen Group Annual Report 2025 (company filing, tier 1). As-of 31 Dec 2025.
+  https://annualreport2025.volkswagen-group.com/group-management-report/shares-and-bonds/shareholder-structure.html
+  - "Porsche Automobil Holding SE, Stuttgart, held 53.3% of the voting rights." / Lower Saxony "20.0% of the voting rights." / "Qatar Holding LLC was the third-largest shareholder with 17.0%." / "The remaining 9.7% of the ordinary shares were in free float."
+
+[S-C] Porsche SE Annual Report 2025 (company filing, tier 1). As-of 31 Dec 2025. PDF text extracted locally.
+  https://www.porsche-se.com/fileadmin/downloads/investorrelations/mandatorypublications/annualreport-25/PSE-GB_Englisch_2025_.pdf
+  - Core investments (VW AG): "Stake of ordinary shares: 53.3 % / Stake of subscribed capital: 31.9 %"
+  - "Porsche SE share of capital: Volkswagen AG 31.9 %; Porsche AG 12.5 %" (as of 31 December 2025)
+  - Porsche AG: "25 % plus one ordinary share"; subscribed capital 12.5%.
+  NOTE: 31.9% = share of VW's total subscribed capital (ordinary + non-voting preferred); 53.3% = share of ordinary (voting) shares.
+
+[S-D] CJEU Press Release 138/13, 22 Oct 2013, Case C-95/12 Commission v Germany (primary, tier 1).
+  https://curia.europa.eu/jcms/upload/docs/application/pdf/2013-10/cp130138en.pdf
+  - "...the Land of Lower Saxony still retains a shareholding of approximately 20%."
+  - "...a lower blocking minority which enabled a minority holding of only 20% of the share capital to oppose important resolutions of the company, whereas the German law on public limited companies requires 25%." (Paragraph 4(3))
+  - "Following that judgment, Germany repealed the first two provisions [board-appointment right tied to state holding; 20% voting cap], but maintained the provision on the lower blocking minority."
+  - "By today's judgment, the Court dismisses that action." (no penalties; blocking minority stays)
+
+[S-E] VW-Gesetz (VWGmbHUeG) on gesetze-im-internet.de (primary, tier 1). Stand: "Zuletzt geaendert durch Art. 14c G v. 30.7.2009 I 2479".
+  https://www.gesetze-im-internet.de/vwgmbh_g/__4.html
+  - s.4(3): "... beduerfen einer Mehrheit von mehr als vier Fuenftel des bei der Beschlussfassung vertretenen Grundkapitals der Gesellschaft." (four-fifths; the 20% figure is arithmetic here and stated as 20% by S-D)
+  AktG s.293(1) (domination agreement): "mindestens drei Viertel des bei der Beschlussfassung vertretenen Grundkapitals" https://www.gesetze-im-internet.de/aktg/__293.html
+
+[S-F] Porsche SE press releases (company, tier 1):
+  - 13 Aug 2009 "Supervisory board of Porsche SE approves Basic Agreement": https://www.porsche-se.com/en/media/press-releases/detail/supervisory-board-of-porsche-se-approves-basic-agreement-1
+      "Porsche and Volkswagen form integrated car group." / "Joint purpose of a merger of Porsche SE into Volkswagen AG during 2011, if at that time the legal requirements for a merger are met." / "...until 2020, Porsche SE will not enter into a domination and profit and loss transfer agreement with Volkswagen AG." / VW articles to confirm that resolutions "requiring a majority of 75 percent of the capital represented ... require a majority of more than 80 percent." / cash capital increase "up to Euro 3.3 billion"; Porsche AG enterprise value EUR 12.4 billion.
+  - 14 Aug 2009 "Qatar now a shareholder in Porsche": https://www.porsche-se.com/en/media/press-releases/detail/qatar-now-a-shareholder-in-porsche-1  "Qatar will acquire ten percent of the ordinary shares of Porsche SE."
+  - 20 Nov 2009 "...contracts of implementation": "the existing Porsche SE credit line of 10.75 billion euro is replaced by a new credit line"; "planned 49.9 percent participation of Volkswagen in the Porsche AG by the end of 2009."
+  - 12 Nov 2009 FY2008/09: "a loss before tax of 4.4 billion Euro for the fiscal year 2008/09."
+  - Stuttgart 4 Jul 2012 (header 07/05/2012) "Porsche SE and Volkswagen AG create Integrated Automotive Group": https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-and-volkswagen-ag-create-integrated-automotive-group-1  "a cash amount of about 4.46 billion euro from the transaction, as well as one new ordinary Volkswagen AG share." / goal of creating the group "on 1 August 2012." / "Porsche SE will continue to hold a share of 32.2 percent of Volkswagen AG's capital."
+  - 30 Oct 2012 "Porsche SE becomes a financially strong holding company": https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-becomes-a-financially-strong-holding-company-1  "achieved their shared goal of creating the Integrated Automotive Group on 1 August 2012." / "After repaying liabilities to banks in August 2012, Porsche SE is virtually free of debt."
+
+[S-G] July 2009 wires (press, tier 1/2):
+  - IBTimes (Hetzner/Sackmann), published 23 Jul 2009, "Porsche axes CEO, sets stage for VW merger": https://www.ibtimes.com/porsche-axes-ceo-sets-stage-vw-merger-181763 -> "finance chief Holger Haerter would quit the group immediately"; "accumulating more than 10 billion euros in debt through its botched attempt to seize control of VW".
+  - AP via Philstar, 24 Jul 2009: https://philstar.com/business/2009/07/24/489165/porsche-ceo-steps-down-paving-way-vw-merger -> "Wiedeking, 56, and chief financial officer Holger Haerter were leaving with immediate effect".
+  - IBTimes is a syndicated copy; treat debt ">10bn EUR" as corroborated by NYT 2012 ("around 10 billion euros of debt") -> two sources.
+
+NOT FOUND (do not pin): Porsche SE net debt as exact 2009 original-filing figure (~9bn net per secondary outlets); price of VW's 49.9% Porsche AG tranche (NYT 2012: "values VW's existing 49.9 percent stake at 3.88 billion euros" - the only figure); a primary Diess-departure source (see factsheet F016 note).

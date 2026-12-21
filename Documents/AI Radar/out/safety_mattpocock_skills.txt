@@ -1,0 +1,13 @@
+## Safety Pre-Check: `mattpocock/skills` — Preliminary Grade: **A**
+- **URL:** https://github.com/mattpocock/skills · **Retrieved:** 2026-12-20
+- **Stats:** 353,666 stars · 29,974 forks · 231 open issues
+- **Meta:** License `MIT` · Lang `Shell` · Created `2026-02-03` · Pushed `2026-12-19`
+
+### High-Risk Flags
+- None detected
+
+### Medium Warnings
+- None detected
+
+### Notes
+- Scanned 2 file(s) read-only via GitHub API on 2026-12-20

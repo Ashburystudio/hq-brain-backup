@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "obscura": {
+      "command": "C:\\Tools\\obscura\\obscura.exe",
+      "args": [
+        "mcp",
+        "--user-agent",
+        "AshburyStudioResearch/1.0 (+https://ashburystudio.co)"
+      ]
+    }
+  }
+}

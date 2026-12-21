@@ -1,0 +1,133 @@
+{
+ "el-audition/david-documentary.mp3": {
+  "ratio": 0.993,
+  "mismatches": [
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "el-audition/grant-deep-mature-british-narrator.mp3": {
+  "ratio": 0.993,
+  "mismatches": [
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "el-audition/imogen-warm-professional-british-storyteller.mp3": {
+  "ratio": 0.9823,
+  "mismatches": [
+   [
+    "car maker",
+    "carmaker"
+   ],
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "el-audition/morgan-deep-powerful-and-confident.mp3": {
+  "ratio": 0.9823,
+  "mismatches": [
+   [
+    "car maker",
+    "carmaker"
+   ],
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "el-audition/vivie-powerful-and-commanding.mp3": {
+  "ratio": 0.9823,
+  "mismatches": [
+   [
+    "car maker",
+    "carmaker"
+   ],
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "el-audition/zane-calm-suspenseful-storyteller.mp3": {
+  "ratio": 0.993,
+  "mismatches": [
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "hf-audition/ainsley.mp3": {
+  "ratio": 0.9753,
+  "mismatches": [
+   [
+    "rival's",
+    "rival"
+   ],
+   [
+    "here is",
+    "here's"
+   ],
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "hf-audition/arthur.mp3": {
+  "ratio": 0.9823,
+  "mismatches": [
+   [
+    "car maker",
+    "carmaker"
+   ],
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "hf-audition/cillian.mp3": {
+  "ratio": 0.9823,
+  "mismatches": [
+   [
+    "car maker",
+    "carmaker"
+   ],
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "hf-audition/fraser.mp3": {
+  "ratio": 0.9823,
+  "mismatches": [
+   [
+    "here is",
+    "here's"
+   ],
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ "hf-audition/helena.mp3": {
+  "ratio": 0.993,
+  "mismatches": [
+   [
+    "seventy",
+    "70"
+   ]
+  ]
+ }
+}

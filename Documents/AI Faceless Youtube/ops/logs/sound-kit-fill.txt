@@ -1,0 +1,46 @@
+got [cc0] paper/ov_paper-rustle_910aa4c0.mp3
+got [by] paper/ov_papers-rustling_30d3f72b.mp3
+got [by] paper/ov_paper-rustle-and-plop-on-wooden-table_d23cdeef.mp3
+got [by] paper/ov_paper-rustling-moving-96khz-mono-zoomh4n_b111da7d.mp3
+got [by] paper/ov_paper-rustle_2280cf97.mp3
+5 new file(s) for 'paper rustle' in library/sfx\openverse/paper
+got [cc0] paper/ov_page-turn_ae81dc37.mp3
+got [cc0] paper/ov_page-turn-02-wav_82f0a358.mp3
+got [cc0] paper/ov_page-turn-2_960333f8.mp3
+got [cc0] paper/ov_page-turn-04-wav_9837be9e.mp3
+got [cc0] paper/ov_page-turn-1_62466ac3.mp3
+5 new file(s) for 'page turn' in library/sfx\openverse/paper
+got [by] paper/ov_stamp-m4a_9f4859e8.mp3
+1 new file(s) for 'document stamp' in library/sfx\openverse/paper
+got [cc0] typing/ov_typewriter-single-key-type-2-wav_ac715c8d.mp3
+got [cc0] typing/ov_typewriter-bell-carriage-reset_b3b9eac2.mp3
+got [cc0] typing/ov_keyboard5-wav_8966b2e2.mp3
+got [cc0] typing/ov_typewriter-single-key-type-1-wav_fafa91cb.mp3
+4 new file(s) for 'typewriter typing' in library/sfx\openverse/typing
+got [cc0] typing/ov_keyboard-typing-tapping-wav_39e8de14.mp3
+got [cc0] typing/ov_keyboard-typing-001-wav_4e2f59d9.mp3
+2 new file(s) for 'keyboard typing' in library/sfx\openverse/typing
+Traceback (most recent call last):
+  File "C:\Users\robdl\Documents\AI Faceless Youtube\.claude\skills\sound-recipe\scripts\openverse_sfx.py", line 247, in <module>
+    main()
+  File "C:\Users\robdl\Documents\AI Faceless Youtube\.claude\skills\sound-recipe\scripts\openverse_sfx.py", line 238, in main
+    get(q, item["type"], lib, item.get("n", 4), item.get("max_dur", 30.0 if item["type"] == "ambience" else 6.0),
+  File "C:\Users\robdl\Documents\AI Faceless Youtube\.claude\skills\sound-recipe\scripts\openverse_sfx.py", line 114, in get
+    res = [r for r in search(q, licenses, max_dur, min_dur, n * 2) if r["id"] not in have][:n]
+  File "C:\Users\robdl\Documents\AI Faceless Youtube\.claude\skills\sound-recipe\scripts\openverse_sfx.py", line 76, in search
+    d = call({"q": q, "license": lic, "page_size": 20})
+  File "C:\Users\robdl\Documents\AI Faceless Youtube\.claude\skills\sound-recipe\scripts\openverse_sfx.py", line 60, in call
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+  File "C:\Python39\lib\urllib\request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Python39\lib\urllib\request.py", line 523, in open
+    response = meth(req, response)
+  File "C:\Python39\lib\urllib\request.py", line 632, in http_response
+    response = self.parent.error(
+  File "C:\Python39\lib\urllib\request.py", line 561, in error
+    return self._call_chain(*args)
+  File "C:\Python39\lib\urllib\request.py", line 494, in _call_chain
+    result = func(*args)
+  File "C:\Python39\lib\urllib\request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error

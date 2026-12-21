@@ -1,0 +1,27 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v1\\S2_01_breach_blackout_v2.mp4",
+  "video_probe": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 8.0417,
+    "nb_frames": 193
+  },
+  "sampled_frames": 12,
+  "timestamps_s": [
+    0.0,
+    0.727,
+    1.453,
+    2.18,
+    2.906,
+    3.633,
+    4.359,
+    5.086,
+    5.812,
+    6.539,
+    7.265,
+    7.992
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v1\\scans\\S2_01_breach_blackout_v2\\strip.png"
+}

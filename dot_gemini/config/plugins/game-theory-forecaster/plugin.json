@@ -1,0 +1,11 @@
+{
+  "name": "game-theory-forecaster",
+  "displayName": "Game Theory Forecaster",
+  "version": "1.0.0",
+  "description": "Formal game-theory modeling, Psychohistory/Jiang structural analysis, behavioral risk checks, Python Nash solver, and Brier-scored prediction tracking.",
+  "suggestedPrompts": [
+    "Model the incentives and predict the outcome of [current tech or geopolitical conflict] with a Brier-scored deadline",
+    "Solve this 2x2 payoff matrix and check for Nash equilibria and suboptimal traps",
+    "Show our Game Theory prediction scoreboard and review any overdue forecasts"
+  ]
+}

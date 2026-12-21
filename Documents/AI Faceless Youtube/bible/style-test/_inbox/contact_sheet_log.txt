@@ -1,0 +1,29 @@
+Starting contact sheet creation...
+PIL imported successfully
+Loaded A/shot-1.png: (1376, 768)
+Loaded A/shot-2.png: (1376, 768)
+Loaded A/shot-3.png: (1376, 768)
+Loaded A/shot-4.png: (1376, 768)
+Loaded B/shot-1.png: (1376, 768)
+Loaded B/shot-2.png: (1376, 768)
+Loaded B/shot-3.png: (1376, 768)
+Loaded B/shot-4.png: (1376, 768)
+Loaded C/shot-1.png: (1376, 768)
+Loaded C/shot-2.png: (1376, 768)
+Loaded C/shot-3.png: (1376, 768)
+Loaded C/shot-4.png: (1376, 768)
+Loaded D/shot-1.png: (1024, 1024)
+Loaded D/shot-2.png: (1376, 768)
+Loaded D/shot-3.png: (1024, 1024)
+Loaded D/shot-4.png: (1024, 1024)
+Loaded E/shot-1.png: (1024, 1024)
+Loaded E/shot-2.png: (1024, 1024)
+Loaded E/shot-3.png: (1376, 768)
+Loaded E/shot-4.png: (1024, 1024)
+Loaded F/shot-1.png: (1376, 768)
+Loaded F/shot-2.png: (1024, 1024)
+Loaded F/shot-3.png: (1024, 1024)
+Loaded F/shot-4.png: (1024, 1024)
+Sheet size: 1650x1600
+Contact sheet saved to C:\Users\robdl\Documents\AI Faceless Youtube\bible\style-test\contact-sheet.png
+Done!

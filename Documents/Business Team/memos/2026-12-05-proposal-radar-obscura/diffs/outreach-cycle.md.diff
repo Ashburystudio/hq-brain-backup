@@ -1,0 +1,27 @@
+--- ../../workflows/outreach-cycle.md	2026-11-26 15:29:16.141231800 +0000
++++ files/workflows/outreach-cycle.md	2026-12-05 17:14:43.170513300 +0000
+@@ -5,7 +5,7 @@
+ | Step | Owner | Output |
+ |---|---|---|
+ | 1. Pick 10 prospects that fit the ideal customer profile (ICP) | 03 Sales Lead | New rows in `pipeline/crm.csv`, status `researching` |
+-| 2. Dossier for each | 01 Research Analyst | `pipeline/dossiers/<brand-slug>.md` (public sources only) |
++| 2. Dossier for each, with ad evidence (`workflows/web-browsing.md`) | 01 Research Analyst | `pipeline/dossiers/<brand-slug>.md` (public sources only) |
+ | 3. Qualify: score fit 1–5 | 03 Sales Lead | `fit` column; drop anything under 3 |
+ | 4. Match a proof piece | 03 Sales Lead | Which portfolio film to link, or a private real-brand spec idea (AGENTS.md §8) |
+ | 5. Draft first message + 2 follow-ups | 03 Sales Lead | `pipeline/outreach/<brand-slug>.md` |
+@@ -23,6 +23,15 @@
+ - Signal: active on Instagram with product imagery that is clean but static, or recent launches with no film.
+ - Not a fit: mass-market brands, dropshippers, brands whose look depends on bright color or trends.
+ 
++## Where prospects come from (step 1)
++03 asks 01 for a candidate list when the CRM runs low. Sources, best first:
++- Exhibitor lists from trade fairs in Ashbury's verticals (watch, jewelry, fragrance, spirits, design, auto)
++- Award and competition winners (spirits, design, architecture, fragrance)
++- Trade-press coverage of launches and new collections
++- Brands already running ads with static or dated creative (Meta Ad Library, via Obscura)
++- Brands Robert names, and lookalikes of past clients
++Skip anything already in `crm.csv`, and anything `do-not-contact`.
++
+ ## Rules
+ - Personalize from the dossier: one specific, true observation about their product or launch. No flattery.
+ - No prices or turnaround promises until Robert sets them.

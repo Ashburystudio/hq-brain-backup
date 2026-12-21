@@ -1,0 +1,13 @@
+## Safety Pre-Check: `magnitudedev/magnitude` — Preliminary Grade: **D**
+- **URL:** https://github.com/magnitudedev/magnitude · **Retrieved:** 2026-12-20
+- **Stats:** 23,258 stars · 1,955 forks · 145 open issues
+- **Meta:** License `Apache-2.0` · Lang `Rust` · Created `2026-06-12` · Pushed `2026-12-20`
+
+### High-Risk Flags
+- [HIGH] [README] Remote pipe-to-shell installer (curl | sh/bash)
+
+### Medium Warnings
+- None detected
+
+### Notes
+- Scanned 2 file(s) read-only via GitHub API on 2026-12-20

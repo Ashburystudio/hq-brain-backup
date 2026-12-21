@@ -1,0 +1,124 @@
+{
+  "project_id": "2bf40d71-9f66-46e1-ba35-96095453018f",
+  "clips": [
+    {
+      "shot": "08",
+      "final_1080p_job_id": "3292672c-e42b-4e20-9533-89e6e67563af",
+      "width": 1920,
+      "height": 1080,
+      "file": "08.mp4"
+    },
+    {
+      "shot": "10",
+      "final_1080p_job_id": "d2c2ca1a-3f43-470d-adf8-799ec70fb3f6",
+      "width": 1920,
+      "height": 1080,
+      "file": "10.mp4"
+    },
+    {
+      "shot": "11a",
+      "final_1080p_job_id": "5606a63b-fcb9-4058-920a-1ed9ab96b672",
+      "width": 1920,
+      "height": 1080,
+      "file": "11a.mp4"
+    },
+    {
+      "shot": "11c_june_cu",
+      "final_1080p_job_id": "d97fab8d-eb2a-40a3-8f50-3b0dbef7ff0b",
+      "width": 1920,
+      "height": 1080,
+      "file": "11c_june_cu.mp4"
+    },
+    {
+      "shot": "12_date",
+      "final_1080p_job_id": "f223167f-2db5-40fd-9bc8-aaf9d2ceee32",
+      "width": 1920,
+      "height": 1080,
+      "file": "12_date.mp4"
+    },
+    {
+      "shot": "13",
+      "final_1080p_job_id": "2b5dd03b-7760-4802-ade3-96af23f67758",
+      "width": 1920,
+      "height": 1080,
+      "file": "13.mp4"
+    },
+    {
+      "shot": "17_aging",
+      "final_1080p_job_id": "9550358d-0a0a-4e86-ad11-940908579cc6",
+      "width": 1920,
+      "height": 1080,
+      "file": "17_aging.mp4"
+    },
+    {
+      "shot": "18",
+      "final_1080p_job_id": "f1e3efb6-19ca-4bd6-a054-1a499977a3ef",
+      "width": 1920,
+      "height": 1080,
+      "file": "18.mp4"
+    },
+    {
+      "shot": "19a",
+      "final_1080p_job_id": "31b05b15-6cce-4afa-85c7-8d092ba75a52",
+      "width": 1920,
+      "height": 1080,
+      "file": "19a.mp4"
+    },
+    {
+      "shot": "19b",
+      "final_1080p_job_id": "c10b3261-a493-4581-98f9-cdee3bcd4cad",
+      "width": 1920,
+      "height": 1080,
+      "file": "19b.mp4"
+    },
+    {
+      "shot": "20",
+      "final_1080p_job_id": "6ff25ba3-3cbd-4d33-b948-b60c9db2d066",
+      "width": 1920,
+      "height": 1080,
+      "file": "20.mp4"
+    },
+    {
+      "shot": "21b",
+      "final_1080p_job_id": "5018bbbc-30ac-4cbe-9b5a-17ac811c7b75",
+      "width": 1920,
+      "height": 1080,
+      "file": "21b.mp4"
+    },
+    {
+      "shot": "21c_hal_relief",
+      "final_1080p_job_id": "42ca7d3a-8ab6-474e-9a09-f0542e4e3253",
+      "width": 1920,
+      "height": 1080,
+      "file": "21c_hal_relief.mp4"
+    },
+    {
+      "shot": "21d_june_relief",
+      "final_1080p_job_id": "f393f448-d941-4477-aab4-8f5258418b80",
+      "width": 1920,
+      "height": 1080,
+      "file": "21d_june_relief.mp4"
+    },
+    {
+      "shot": "22b",
+      "final_1080p_job_id": "2f947507-0ca8-4c1b-a347-cfb4dca6ba80",
+      "width": 1920,
+      "height": 1080,
+      "file": "22b.mp4"
+    },
+    {
+      "shot": "24_porch",
+      "final_1080p_job_id": "ca903678-f0ce-4f94-8b8b-a626839d8984",
+      "width": 1920,
+      "height": 1080,
+      "file": "24_porch.mp4"
+    },
+    {
+      "shot": "25",
+      "final_1080p_job_id": "55f2f78d-7ab6-4e67-b4b7-ccfd82ea546a",
+      "width": 1920,
+      "height": 1080,
+      "file": "25.mp4"
+    }
+  ]
+}

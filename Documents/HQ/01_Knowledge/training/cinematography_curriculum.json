@@ -1,0 +1,974 @@
+[
+  {
+    "id": 1,
+    "level": 1,
+    "concept": "Rule of thirds — and when to break it",
+    "category": "Composition"
+  },
+  {
+    "id": 2,
+    "level": 1,
+    "concept": "Negative space",
+    "category": "Composition"
+  },
+  {
+    "id": 3,
+    "level": 1,
+    "concept": "Leading lines",
+    "category": "Composition"
+  },
+  {
+    "id": 4,
+    "level": 1,
+    "concept": "Lead room / look room",
+    "category": "Composition"
+  },
+  {
+    "id": 5,
+    "level": 1,
+    "concept": "Headroom",
+    "category": "Composition"
+  },
+  {
+    "id": 6,
+    "level": 1,
+    "concept": "Frame within a frame",
+    "category": "Composition"
+  },
+  {
+    "id": 7,
+    "level": 1,
+    "concept": "Symmetry & centered framing",
+    "category": "Composition"
+  },
+  {
+    "id": 8,
+    "level": 1,
+    "concept": "Depth layering (fore / mid / background)",
+    "category": "Composition"
+  },
+  {
+    "id": 9,
+    "level": 1,
+    "concept": "Scale reference",
+    "category": "Composition"
+  },
+  {
+    "id": 10,
+    "level": 1,
+    "concept": "Silhouette",
+    "category": "Composition"
+  },
+  {
+    "id": 11,
+    "level": 1,
+    "concept": "Shot sizes (EWS → ECU)",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 12,
+    "level": 1,
+    "concept": "Camera height & angle psychology",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 13,
+    "level": 1,
+    "concept": "Dutch angle",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 14,
+    "level": 1,
+    "concept": "180° rule",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 15,
+    "level": 1,
+    "concept": "30° rule",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 16,
+    "level": 1,
+    "concept": "Eyeline match",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 17,
+    "level": 1,
+    "concept": "Inserts & cutaways",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 18,
+    "level": 1,
+    "concept": "Focal length psychology (wide vs. telephoto)",
+    "category": "Lens"
+  },
+  {
+    "id": 19,
+    "level": 1,
+    "concept": "Compression vs. perspective distortion",
+    "category": "Lens"
+  },
+  {
+    "id": 20,
+    "level": 1,
+    "concept": "Aperture, T-stops & depth of field",
+    "category": "Lens"
+  },
+  {
+    "id": 21,
+    "level": 1,
+    "concept": "Spherical vs. anamorphic",
+    "category": "Lens"
+  },
+  {
+    "id": 22,
+    "level": 1,
+    "concept": "Sensor size & field of view",
+    "category": "Lens"
+  },
+  {
+    "id": 23,
+    "level": 1,
+    "concept": "Macro & detail as sensation",
+    "category": "Lens"
+  },
+  {
+    "id": 24,
+    "level": 1,
+    "concept": "Three-point lighting",
+    "category": "Light"
+  },
+  {
+    "id": 25,
+    "level": 1,
+    "concept": "Key-to-fill ratio",
+    "category": "Light"
+  },
+  {
+    "id": 26,
+    "level": 1,
+    "concept": "Hard vs. soft light",
+    "category": "Light"
+  },
+  {
+    "id": 27,
+    "level": 1,
+    "concept": "Rembrandt lighting",
+    "category": "Light"
+  },
+  {
+    "id": 28,
+    "level": 1,
+    "concept": "Motivated light & practicals",
+    "category": "Light"
+  },
+  {
+    "id": 29,
+    "level": 1,
+    "concept": "Color temperature (Kelvin)",
+    "category": "Light"
+  },
+  {
+    "id": 30,
+    "level": 1,
+    "concept": "Backlight / rim & separation",
+    "category": "Light"
+  },
+  {
+    "id": 31,
+    "level": 1,
+    "concept": "Volumetrics & atmosphere",
+    "category": "Light"
+  },
+  {
+    "id": 32,
+    "level": 1,
+    "concept": "Chiaroscuro & tenebrism",
+    "category": "Light"
+  },
+  {
+    "id": 33,
+    "level": 1,
+    "concept": "Low-key vs. high-key",
+    "category": "Light"
+  },
+  {
+    "id": 34,
+    "level": 1,
+    "concept": "Color harmony (complementary, analogous, monochromatic)",
+    "category": "Color"
+  },
+  {
+    "id": 35,
+    "level": 1,
+    "concept": "Color meaning is contextual",
+    "category": "Color"
+  },
+  {
+    "id": 36,
+    "level": 1,
+    "concept": "Value contrast vs. saturation",
+    "category": "Color"
+  },
+  {
+    "id": 37,
+    "level": 1,
+    "concept": "Limited palette & 60-30-10",
+    "category": "Color"
+  },
+  {
+    "id": 38,
+    "level": 1,
+    "concept": "Shutter angle & motion blur",
+    "category": "Motion"
+  },
+  {
+    "id": 39,
+    "level": 1,
+    "concept": "Motivated camera movement (push, pull, track, crane, handheld)",
+    "category": "Motion"
+  },
+  {
+    "id": 40,
+    "level": 1,
+    "concept": "Slow motion as emphasis",
+    "category": "Motion"
+  },
+  {
+    "id": 41,
+    "level": 1,
+    "concept": "Prompt order & specificity",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 42,
+    "level": 1,
+    "concept": "Translating lens & light into prompts",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 43,
+    "level": 1,
+    "concept": "Keyframe-first workflow",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 44,
+    "level": 1,
+    "concept": "One movement per shot",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 45,
+    "level": 1,
+    "concept": "Fighting the 'AI look'",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 46,
+    "level": 1,
+    "concept": "Ambience vs. foley vs. score",
+    "category": "Sound"
+  },
+  {
+    "id": 47,
+    "level": 1,
+    "concept": "Silence as a tool",
+    "category": "Sound"
+  },
+  {
+    "id": 48,
+    "level": 1,
+    "concept": "Show, don't tell",
+    "category": "Story"
+  },
+  {
+    "id": 49,
+    "level": 1,
+    "concept": "Hook – build – payoff",
+    "category": "Story"
+  },
+  {
+    "id": 50,
+    "level": 1,
+    "concept": "The reveal",
+    "category": "Story"
+  },
+  {
+    "id": 51,
+    "level": 2,
+    "concept": "Editing rhythm & pacing",
+    "category": "Editing"
+  },
+  {
+    "id": 52,
+    "level": 2,
+    "concept": "Cut on action",
+    "category": "Editing"
+  },
+  {
+    "id": 53,
+    "level": 2,
+    "concept": "Eye-trace across cuts",
+    "category": "Editing"
+  },
+  {
+    "id": 54,
+    "level": 2,
+    "concept": "Murch's Rule of Six",
+    "category": "Editing"
+  },
+  {
+    "id": 55,
+    "level": 2,
+    "concept": "Kuleshov effect",
+    "category": "Editing"
+  },
+  {
+    "id": 56,
+    "level": 2,
+    "concept": "Match cuts & graphic matches",
+    "category": "Editing"
+  },
+  {
+    "id": 57,
+    "level": 2,
+    "concept": "Cross-cutting / parallel editing",
+    "category": "Editing"
+  },
+  {
+    "id": 58,
+    "level": 2,
+    "concept": "Montage",
+    "category": "Editing"
+  },
+  {
+    "id": 59,
+    "level": 2,
+    "concept": "Shot length = information",
+    "category": "Editing"
+  },
+  {
+    "id": 60,
+    "level": 2,
+    "concept": "Screen direction across a sequence",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 61,
+    "level": 2,
+    "concept": "Continuity (light, props, position)",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 62,
+    "level": 2,
+    "concept": "Establish → detail → payoff sequencing",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 63,
+    "level": 2,
+    "concept": "Color script",
+    "category": "Color"
+  },
+  {
+    "id": 64,
+    "level": 2,
+    "concept": "Color arc",
+    "category": "Color"
+  },
+  {
+    "id": 65,
+    "level": 2,
+    "concept": "Shot matching in Resolve",
+    "category": "Color"
+  },
+  {
+    "id": 66,
+    "level": 2,
+    "concept": "Resolve node structure",
+    "category": "Color"
+  },
+  {
+    "id": 67,
+    "level": 2,
+    "concept": "Film grain & halation as unifiers",
+    "category": "Color"
+  },
+  {
+    "id": 68,
+    "level": 2,
+    "concept": "Skin tone line & vectorscope",
+    "category": "Color"
+  },
+  {
+    "id": 69,
+    "level": 2,
+    "concept": "Sound layering (low / mid / high)",
+    "category": "Sound"
+  },
+  {
+    "id": 70,
+    "level": 2,
+    "concept": "Foley design",
+    "category": "Sound"
+  },
+  {
+    "id": 71,
+    "level": 2,
+    "concept": "Ambience beds",
+    "category": "Sound"
+  },
+  {
+    "id": 72,
+    "level": 2,
+    "concept": "J-cuts & L-cuts",
+    "category": "Sound"
+  },
+  {
+    "id": 73,
+    "level": 2,
+    "concept": "Risers, drops & impacts",
+    "category": "Sound"
+  },
+  {
+    "id": 74,
+    "level": 2,
+    "concept": "Sync to cut",
+    "category": "Sound"
+  },
+  {
+    "id": 75,
+    "level": 2,
+    "concept": "Score with vs. against picture",
+    "category": "Sound"
+  },
+  {
+    "id": 76,
+    "level": 2,
+    "concept": "Sound perspective",
+    "category": "Sound"
+  },
+  {
+    "id": 77,
+    "level": 2,
+    "concept": "Character consistency (references)",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 78,
+    "level": 2,
+    "concept": "Product consistency",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 79,
+    "level": 2,
+    "concept": "Style block prompting",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 80,
+    "level": 2,
+    "concept": "Hiding cuts & AI artifacts",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 81,
+    "level": 2,
+    "concept": "Tension & release mapping",
+    "category": "Story"
+  },
+  {
+    "id": 82,
+    "level": 2,
+    "concept": "Setup & payoff",
+    "category": "Story"
+  },
+  {
+    "id": 83,
+    "level": 2,
+    "concept": "Suspense vs. surprise",
+    "category": "Story"
+  },
+  {
+    "id": 84,
+    "level": 2,
+    "concept": "Beat sheet / emotional arc mapping",
+    "category": "Story"
+  },
+  {
+    "id": 85,
+    "level": 2,
+    "concept": "Speed ramping",
+    "category": "Motion"
+  },
+  {
+    "id": 86,
+    "level": 2,
+    "concept": "Narrow vs. wide shutter",
+    "category": "Motion"
+  },
+  {
+    "id": 87,
+    "level": 2,
+    "concept": "Film stock looks",
+    "category": "Lens"
+  },
+  {
+    "id": 88,
+    "level": 2,
+    "concept": "Lighting continuity across shots",
+    "category": "Light"
+  },
+  {
+    "id": 89,
+    "level": 2,
+    "concept": "Interactive / moving light",
+    "category": "Light"
+  },
+  {
+    "id": 90,
+    "level": 3,
+    "concept": "Horror language (withholding, sound, space)",
+    "category": "Genre"
+  },
+  {
+    "id": 91,
+    "level": 3,
+    "concept": "Comedy timing & framing",
+    "category": "Genre"
+  },
+  {
+    "id": 92,
+    "level": 3,
+    "concept": "Romance visual language",
+    "category": "Genre"
+  },
+  {
+    "id": 93,
+    "level": 3,
+    "concept": "Documentary aesthetic",
+    "category": "Genre"
+  },
+  {
+    "id": 94,
+    "level": 3,
+    "concept": "Sci-fi world-building",
+    "category": "Genre"
+  },
+  {
+    "id": 95,
+    "level": 3,
+    "concept": "Period authenticity",
+    "category": "Genre"
+  },
+  {
+    "id": 96,
+    "level": 3,
+    "concept": "Fashion film language",
+    "category": "Genre"
+  },
+  {
+    "id": 97,
+    "level": 3,
+    "concept": "Action geography & clarity",
+    "category": "Genre"
+  },
+  {
+    "id": 98,
+    "level": 3,
+    "concept": "Nature & wildlife language",
+    "category": "Genre"
+  },
+  {
+    "id": 99,
+    "level": 3,
+    "concept": "Tone control",
+    "category": "Voice"
+  },
+  {
+    "id": 100,
+    "level": 3,
+    "concept": "Contrapuntal sound",
+    "category": "Sound"
+  },
+  {
+    "id": 101,
+    "level": 3,
+    "concept": "Diegetic vs. non-diegetic",
+    "category": "Sound"
+  },
+  {
+    "id": 102,
+    "level": 3,
+    "concept": "Directing voice performance (ElevenLabs)",
+    "category": "Sound"
+  },
+  {
+    "id": 103,
+    "level": 3,
+    "concept": "Music structure vs. edit structure (Suno)",
+    "category": "Sound"
+  },
+  {
+    "id": 104,
+    "level": 3,
+    "concept": "Writing a treatment",
+    "category": "Story"
+  },
+  {
+    "id": 105,
+    "level": 3,
+    "concept": "Mood boards & lookbooks",
+    "category": "Story"
+  },
+  {
+    "id": 106,
+    "level": 3,
+    "concept": "Kishōtenketsu",
+    "category": "Story"
+  },
+  {
+    "id": 107,
+    "level": 3,
+    "concept": "Dramatic irony",
+    "category": "Story"
+  },
+  {
+    "id": 108,
+    "level": 3,
+    "concept": "Point of view control",
+    "category": "Story"
+  },
+  {
+    "id": 109,
+    "level": 3,
+    "concept": "Want vs. need",
+    "category": "Story"
+  },
+  {
+    "id": 110,
+    "level": 3,
+    "concept": "Aspect ratio as storytelling",
+    "category": "Shot Grammar"
+  },
+  {
+    "id": 111,
+    "level": 3,
+    "concept": "Expressionistic light",
+    "category": "Light"
+  },
+  {
+    "id": 112,
+    "level": 3,
+    "concept": "Lens personality (vintage vs. modern)",
+    "category": "Lens"
+  },
+  {
+    "id": 113,
+    "level": 3,
+    "concept": "Dolly zoom & signature moves",
+    "category": "Motion"
+  },
+  {
+    "id": 114,
+    "level": 3,
+    "concept": "Long takes & oners",
+    "category": "Motion"
+  },
+  {
+    "id": 115,
+    "level": 3,
+    "concept": "Directing AI performance (micro-expression)",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 116,
+    "level": 3,
+    "concept": "Pastiche vs. homage vs. voice",
+    "category": "Voice"
+  },
+  {
+    "id": 117,
+    "level": 4,
+    "concept": "Defining your visual signature",
+    "category": "Voice"
+  },
+  {
+    "id": 118,
+    "level": 4,
+    "concept": "Recurring motifs & symbols",
+    "category": "Voice"
+  },
+  {
+    "id": 119,
+    "level": 4,
+    "concept": "Thematic obsession",
+    "category": "Voice"
+  },
+  {
+    "id": 120,
+    "level": 4,
+    "concept": "Personal color language",
+    "category": "Voice"
+  },
+  {
+    "id": 121,
+    "level": 4,
+    "concept": "Sound signature",
+    "category": "Voice"
+  },
+  {
+    "id": 122,
+    "level": 4,
+    "concept": "Restraint & subtraction",
+    "category": "Voice"
+  },
+  {
+    "id": 123,
+    "level": 4,
+    "concept": "Breaking rules with intent",
+    "category": "Voice"
+  },
+  {
+    "id": 124,
+    "level": 4,
+    "concept": "Long-form structure (3–5 min)",
+    "category": "Story"
+  },
+  {
+    "id": 125,
+    "level": 4,
+    "concept": "Set-piece design",
+    "category": "Story"
+  },
+  {
+    "id": 126,
+    "level": 4,
+    "concept": "World-building bible",
+    "category": "Story"
+  },
+  {
+    "id": 127,
+    "level": 4,
+    "concept": "Multi-sensory direction (touch, temperature, weight, scent, taste)",
+    "category": "Craft"
+  },
+  {
+    "id": 128,
+    "level": 4,
+    "concept": "Rhythm as bodily experience",
+    "category": "Craft"
+  },
+  {
+    "id": 129,
+    "level": 4,
+    "concept": "Title design & typography",
+    "category": "Craft"
+  },
+  {
+    "id": 130,
+    "level": 4,
+    "concept": "Studying auteurs (Kubrick, Tarkovsky, Wong Kar-wai, Villeneuve)",
+    "category": "Craft"
+  },
+  {
+    "id": 131,
+    "level": 4,
+    "concept": "Self-critique without a mentor",
+    "category": "Craft"
+  },
+  {
+    "id": 132,
+    "level": 4,
+    "concept": "Contest strategy & judging criteria",
+    "category": "Career"
+  },
+  {
+    "id": 133,
+    "level": 4,
+    "concept": "Audience psychology",
+    "category": "Career"
+  },
+  {
+    "id": 134,
+    "level": 4,
+    "concept": "Building a portfolio reel",
+    "category": "Career"
+  },
+  {
+    "id": 135,
+    "level": 5,
+    "concept": "Inventing new techniques",
+    "category": "Craft"
+  },
+  {
+    "id": 136,
+    "level": 5,
+    "concept": "Hybrid pipelines (3D + AI + practical)",
+    "category": "Craft"
+  },
+  {
+    "id": 137,
+    "level": 5,
+    "concept": "Long-form production pipeline design",
+    "category": "Craft"
+  },
+  {
+    "id": 138,
+    "level": 5,
+    "concept": "Directing collaborators & teams",
+    "category": "Career"
+  },
+  {
+    "id": 139,
+    "level": 5,
+    "concept": "Teaching & articulating your method",
+    "category": "Career"
+  },
+  {
+    "id": 140,
+    "level": 5,
+    "concept": "Original IP development",
+    "category": "Story"
+  },
+  {
+    "id": 141,
+    "level": 5,
+    "concept": "Festival strategy",
+    "category": "Career"
+  },
+  {
+    "id": 142,
+    "level": 5,
+    "concept": "Ethics & authorship in AI film",
+    "category": "Career"
+  },
+  {
+    "id": 143,
+    "level": 5,
+    "concept": "Commercial vs. artistic balance",
+    "category": "Career"
+  },
+  {
+    "id": 144,
+    "level": 5,
+    "concept": "Legacy work",
+    "category": "Voice"
+  },
+  {
+    "id": 145,
+    "level": 1,
+    "concept": "Cuts Per Minute (CPM) & median shot length",
+    "category": "Editing"
+  },
+  {
+    "id": 146,
+    "level": 1,
+    "concept": "Character Visual Shields (beating AI uncanny valley)",
+    "category": "AI Directing"
+  },
+  {
+    "id": 147,
+    "level": 1,
+    "concept": "0–2s hero accent color & mute scroll-stop",
+    "category": "Color"
+  },
+  {
+    "id": 148,
+    "level": 1,
+    "concept": "Dialogue-free vs. AI VO vs. human VO choice",
+    "category": "Sound"
+  },
+  {
+    "id": 149,
+    "level": 2,
+    "concept": "Act-by-act color polarity (story told in light)",
+    "category": "Color"
+  },
+  {
+    "id": 150,
+    "level": 2,
+    "concept": "Six cinema pacing curves (Q1–Q4 CPM shapes)",
+    "category": "Editing"
+  },
+  {
+    "id": 151,
+    "level": 2,
+    "concept": "Dip-and-spike tension valve vs. monotonic ramp",
+    "category": "Editing"
+  },
+  {
+    "id": 152,
+    "level": 2,
+    "concept": "Q4 deceleration for emotional & jury recall",
+    "category": "Editing"
+  },
+  {
+    "id": 153,
+    "level": 2,
+    "concept": "Double-meaning planted dialogue (retroactive twists)",
+    "category": "Story"
+  },
+  {
+    "id": 154,
+    "level": 2,
+    "concept": "Proven-winner 3-of-4 axis remix rule (twist, never clone)",
+    "category": "Story"
+  },
+  {
+    "id": 155,
+    "level": 3,
+    "concept": "The 4-phase combat hit loop (anticipation → hit-stop → impact → reset)",
+    "category": "Fight Craft"
+  },
+  {
+    "id": 156,
+    "level": 3,
+    "concept": "AI fight morph-masking (micro-cuts, shatter frames, wipes & ground inserts)",
+    "category": "Fight Craft"
+  },
+  {
+    "id": 157,
+    "level": 3,
+    "concept": "Warm-vs-cool combat silhouettes & desaturated hit-stop pockets",
+    "category": "Fight Craft"
+  },
+  {
+    "id": 158,
+    "level": 3,
+    "concept": "Genre loudness targets (LUFS / LRA) & 3–6 dB pre-impact audio drops",
+    "category": "Sound"
+  },
+  {
+    "id": 159,
+    "level": 3,
+    "concept": "Stills-first locking, 3D blockouts & 15–20:1 hero selection ratios",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 160,
+    "level": 4,
+    "concept": "Surgical frame-span locking & micro re-renders (Seedance Edit)",
+    "category": "Prompt Control"
+  },
+  {
+    "id": 161,
+    "level": 4,
+    "concept": "Photochemical film emulation finish (Resolve + Dehancer grain/halation)",
+    "category": "Craft"
+  },
+  {
+    "id": 162,
+    "level": 4,
+    "concept": "Contest archetypes & like-to-view organic virality audits",
+    "category": "Career"
+  }
+]

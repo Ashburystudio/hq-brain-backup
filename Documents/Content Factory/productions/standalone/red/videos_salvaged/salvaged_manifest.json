@@ -1,0 +1,22 @@
+{
+  "project_id": "2bf40d71-9f66-46e1-ba35-96095453018f",
+  "source": "Runtime Contest root folder (existing happy_wan clips pulled at 0 credits)",
+  "clips": {
+    "01": {"job_id": "15450a32-a3b9-4d0e-9612-cd114320ac5f", "placement_id": "b1b4916e-75ef-49d1-9c78-d6f1709b034d", "file": "01.mp4"},
+    "02": {"job_id": "33d7caaf-ead3-4c70-86c2-08218e776730", "placement_id": "5910566e-aeda-4fc2-a774-0f335978d736", "file": "02.mp4"},
+    "05": {"job_id": "83b23f43-a9ba-4448-9de4-e3ea52fe0a4f", "placement_id": "de1ee516-77e2-4245-bb76-e6146f520172", "file": "05.mp4"},
+    "06": {"job_id": "74712578-c732-40cc-a8c4-c967c18e28c3", "placement_id": "3867db81-60ac-476f-b7f6-a79206ee3aab", "file": "06.mp4"},
+    "07": {"job_id": "d541eb3e-d2b9-4b42-b353-ca562268e1df", "placement_id": "b63e2523-4b36-4089-b081-d29f2f547737", "file": "07.mp4"},
+    "08": {"job_id": "cf8d539d-add1-47c5-b4e3-d0ddf5ac4b36", "placement_id": "ea4aa9d3-a36b-4771-be84-b6dc3cec9752", "file": "08.mp4"},
+    "10": {"job_id": "6df0a244-d832-46ab-afe9-563be95b370c", "placement_id": "169a0ba8-3ceb-4490-bdf0-7b291d5d7bca", "file": "10.mp4"},
+    "12": {"job_id": "408a14ff-f162-4222-b7ff-f99167392dd5", "placement_id": "16f2b47b-7660-4d4e-8f30-7314d25824f1", "file": "12.mp4"},
+    "14": {"job_id": "50f727d7-2748-4564-afe1-5343a49afce5", "placement_id": "2ecdebe9-ad4f-4597-a280-616ad8196c11", "file": "14.mp4"},
+    "15": {"job_id": "8dd0d86f-28b3-43a1-aa9e-6071761498ed", "placement_id": "deaeaf23-6c63-46b7-becd-c872548ac001", "file": "15.mp4"},
+    "21a": {"job_id": "58381e45-6e95-4d33-9ba1-5281961d413f", "placement_id": "98cde8b3-348d-4a66-b905-29597ebf3c40", "file": "21a.mp4"},
+    "21a_alt": {"job_id": "a32c8270-93ec-47c4-850b-0a6588d95a36", "placement_id": "1f39e10b-fab4-4b51-a6c0-98c57f9fd50b", "file": "21a_alt.mp4"},
+    "22": {"job_id": "6b0bcd88-8727-4948-8449-a27644d7ba28", "placement_id": "3e0b9083-80bd-4de9-8a84-d9922b23cfaf", "file": "22.mp4"},
+    "22b": {"job_id": "756f16d1-72d8-4e27-94d6-8f511376e5c5", "placement_id": "96c03487-6d07-4c7a-b70a-d8310e0544b6", "file": "22b.mp4"},
+    "23": {"job_id": "e2eb0be2-6eca-4225-bb88-e250f8ec88e6", "placement_id": "784d130a-1737-4a8b-ace4-eec60a19514c", "file": "23.mp4"},
+    "24": {"job_id": "93f25d13-a829-4ffa-ac9d-327cb4a4702e", "placement_id": "ea63ad69-d299-4416-833f-86b56358b1ce", "file": "24.mp4"}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\previs\\dance_animatic\\dance_3move_132bpm.mp4",
+  "video_probe": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 7.25,
+    "nb_frames": 174
+  },
+  "sampled_frames": 12,
+  "timestamps_s": [
+    0.0,
+    0.655,
+    1.309,
+    1.964,
+    2.618,
+    3.273,
+    3.927,
+    4.582,
+    5.236,
+    5.891,
+    6.545,
+    7.2
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\previs\\dance_animatic\\scan\\strip.png"
+}

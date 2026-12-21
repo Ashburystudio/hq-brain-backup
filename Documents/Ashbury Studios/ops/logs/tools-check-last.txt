@@ -1,0 +1,18 @@
+﻿Ashbury Studios tool check  2026-11-29 20:19  user Bots
+-- Programs
+OK       Python: Python 3.12.10
+OK       Pillow: 13.0.0
+OK       FFmpeg: ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+OK       ffprobe: ffprobe version 9.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers
+-        earshot not installed (optional)
+-- Key files (existence only; never read)
+MISSING  ElevenLabs key (08, 14): C:\Users\Bots\.elevenlabs\api_key.txt
+MISSING  Instagram token (17): C:\Users\Bots\.ashbury\instagram.json
+-- End-to-end test of the Studio scripts (a 3-second test clip in TEMP)
+OK       FFmpeg made a test clip
+OK       frame_grab (18 Critic)
+OK       contact_sheet (06, 15, 18)
+OK       export_check runs (09, 13; FAIL lines on a test tone are expected)
+-- Set in MausBot, not checkable here: Higgsfield (07, 14), web search (05, 13, 16), Python and FFmpeg allowed for 09, 17, 18
+-- All required tools OK
+Log saved: C:\Users\Bots\Documents\Ashbury Studios\ops\logs\tools-check-last.txt

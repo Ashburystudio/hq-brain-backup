@@ -1,0 +1,14 @@
+# Owner style — how Robert likes the scripts written
+
+Owned by the Writer. Read by the Writer before every draft and by the Script Critic before every review. Learned from what the owner changes in script sessions (`pipeline-ops`, "Script session"). Keep it under ~40 rules: merge duplicates, rewrite rather than append.
+
+**Priority:** `legal-and-fairness` > the bible > **Rules** below > `retention-scriptwriting` defaults. Observations are hints, not rules. If a rule conflicts with a strong lesson in `analytics/lessons-log.md`, the Writer follows the rule and tells the owner about the conflict in the next script session; the owner decides.
+
+## Rules (confirmed)
+<!-- An observation becomes a rule when (a) the owner says it outright ("always…", "never…", "remember…"), (b) the owner confirms it when the Writer lists what it learned, or (c) the same change shows up in 2 separate script sessions. Format: - rule — evidence (episodes) — date -->
+
+## Observations (seen once, not yet rules)
+<!-- - what the owner changed, as a pattern, with one before/after example — episode — date -->
+
+## Retired
+<!-- Rules the owner withdrew, with the date. Never re-learn a retired rule unless the owner states it again. -->

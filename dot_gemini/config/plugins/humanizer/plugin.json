@@ -1,0 +1,6 @@
+{
+  "name": "humanizer",
+  "displayName": "Humanizer",
+  "version": "1.0.0",
+  "description": "Removes robotic AI writing patterns from narration scripts, voiceover lines, and captions."
+}

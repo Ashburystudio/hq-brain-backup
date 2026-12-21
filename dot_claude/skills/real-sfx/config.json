@@ -1,0 +1,27 @@
+{
+  "libraries": [
+    {
+      "name": "channel-kit",
+      "path": "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\library\\sfx\\channel-kit",
+      "tier": "main"
+    },
+    {
+      "name": "openverse",
+      "path": "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\library\\sfx\\openverse",
+      "tier": "main"
+    },
+    {
+      "name": "openverse-extra",
+      "path": "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\library\\sfx\\openverse-extra",
+      "tier": "extra"
+    }
+  ],
+  "uisfx": {
+    "path": "vendor/node_modules/uisfx",
+    "default_pack": "studio"
+  },
+  "skip_dir_names": [
+    "_mister horse previews"
+  ],
+  "index_path": "library_index.json"
+}

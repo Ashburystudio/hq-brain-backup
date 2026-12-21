@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "porsche-vw",
+    "title": "How Porsche Briefly Made VW the World's Most Valuable Company",
+    "story": "In 2008 Porsche revealed control of ~74% of VW, triggering a historic short squeeze, then collapsed under its debt and was absorbed by VW.",
+    "structure": "heist",
+    "type": "evergreen",
+    "filter_pass": true,
+    "banned_topic": false,
+    "outliers": [
+      {
+        "title": "The Greatest Short Squeeze Ever",
+        "channel": "Example Channel",
+        "views": 2400000,
+        "channel_median": 180000,
+        "source": "youtube-api",
+        "retrieved": "2026-11-17"
+      },
+      {
+        "title": "Porsche vs Volkswagen",
+        "channel": "Another Channel",
+        "views": 610000,
+        "channel_median": 95000,
+        "source": "youtube-api",
+        "retrieved": "2026-11-17"
+      }
+    ],
+    "scores": {
+      "unanswered_questions": 10,
+      "search_interest": 6,
+      "timeliness": 0,
+      "structure_fit": 8,
+      "power_map": 8,
+      "visual": 6,
+      "lesson": 8,
+      "recognisability": 8,
+      "packaging_promise": 9,
+      "gap": 5
+    },
+    "angle": "Most videos tell it as a trading story; we show it as a family power struggle (Porsche–Piëch) on the power map."
+  }
+]

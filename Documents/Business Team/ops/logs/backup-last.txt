@@ -1,0 +1,3 @@
+Started Sun 12/20/2026  8:12:01.98 
+backup: 69 files -> ops/backups/weekly-2026-12-20.zip (1 old backups moved to _trash/)
+Exit code 0 

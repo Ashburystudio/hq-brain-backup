@@ -1,0 +1,2 @@
+rendered motion-test-v2-slow -> bible/style-test/lock-test/I/motion-test-v2-slow.mp4
+rendered motion-test-v2-fast -> bible/style-test/lock-test/I/motion-test-v2-fast.mp4

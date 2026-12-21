@@ -1,0 +1,11 @@
+--- ../../bots/README.md	2026-11-26 15:33:52.904382900 +0000
++++ files/bots/README.md	2026-12-05 17:14:43.151509000 +0000
+@@ -6,7 +6,7 @@
+ | # | Bot | Tier | Skills | Tools / keys | Reads `clients/` |
+ |---|---|---|---|---|---|
+ | 00 | Chief of Staff | A | studio-ops, ashbury-brand | — | Yes |
+-| 01 | Research Analyst | B | research-and-sources, competitor-watch | Web search, YouTube API key | No |
++| 01 | Research Analyst | B | research-and-sources, competitor-watch | Web search, YouTube API key, Obscura browser (`.mcp.json`) | No |
+ | 02 | Brand Strategist | B | ashbury-brand, social-content, competitor-watch | Web search | No |
+ | 03 | Sales Lead | A | sales-pipeline, ashbury-brand | Web search | Yes |
+ | 04 | Client Success | A | client-delivery, ashbury-brand | — | Yes |

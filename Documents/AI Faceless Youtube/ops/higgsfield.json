@@ -1,0 +1,7 @@
+{
+  "note": "Every Higgsfield generation for this channel goes into this project. Pass folder_id on every generate_* call. Find results with list_project_assets, never with show_generations.",
+  "workspace_id": "db6ac05b-c5d3-4803-ae9b-b639b9550623",
+  "project_id": "e5a513b2-7d3e-4db6-a1f6-0327ed099c4a",
+  "project_name": "Faceless Channel - Production",
+  "folder_id": "e5a513b2-7d3e-4db6-a1f6-0327ed099c4a"
+}

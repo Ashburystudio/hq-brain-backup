@@ -1,0 +1,19 @@
+SOURCE: German Federal Ministry of Justice / Bundesamt für Justiz — Gesetz über die Überführung der Anteilsrechte an der Volkswagenwerk Gesellschaft mit beschränkter Haftung in private Hand (VW-Gesetz / VWGmbHÜG)
+URL: https://www.gesetze-im-internet.de/vwgmbh_g/__4.html
+Publisher: Official German law database (gesetze-im-internet.de) — primary legislative source
+Retrieved: 2026-11-19 via browser (raw HTML read)
+Tier: 1 (official statute text)
+
+§ 4 Verfassung der Gesellschaft (verbatim from source, section 4 of the VW-Gesetz):
+
+"(1)
+(2) Die Errichtung und die Verlegung von Produktionsstätten bedürfen der Zustimmung des Aufsichtsrats. Der Beschluß bedarf der Mehrheit von zwei Drittel der Mitglieder des Aufsichtsrats.
+(3) Beschlüsse der Hauptversammlung, für die nach dem Aktiengesetz eine Mehrheit erforderlich ist, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt, bedürfen einer Mehrheit von mehr als vier Fünftel des bei der Beschlußfassung vertretenen Grundkapitals der Gesellschaft."
+
+Notes for the fact sheet:
+- Abs. 1 is blank on the page (repealed after CJEU 2007 judgment — the 20% voting cap and the state's right to appoint board members tied to its holding were repealed by law of 8 Dec 2008; see CJEU Press Release 138/13, 22 Oct 2013).
+- Abs. 2 concerns production sites and supervisory board two-thirds majority — still in force.
+- Abs. 3 is the "four-fifths" (80%) rule: it applies to **Hauptversammlung resolutions for which the Aktiengesetz (AktG) requires at least three quarters (75%) of the capital represented at the vote**. The threshold is explicitly "of the capital represented at the vote" ("des bei der Beschlußfassung vertretenen Grundkapitals"), NOT of all shares outstanding.
+- Which resolutions: all resolutions where AktG mandates a 3/4 capital-represented majority. Examples: domination agreement (AktG §293(1)), capital changes (AktG §§179, 182), mergers (AktG §300), etc.
+- Stand: last amended by Art. 14c G v. 30.7.2009 I 2479. The four-fifths provision was MAINTAINED by the CJEU (22 Oct 2013, Case C-95/12) — the Court dismissed the Commission's penalty action and kept this provision in place.
+- This explains the 74.1% vs 80% question: Porsche's 74.1% was of ordinary shares (incl. options); the VW Law's 80% threshold is of capital represented at the vote. If attendance is <100%, the absolute vote threshold is lower than 80% of all shares. The 20% figure cited by CJEU ("a minority holding of only 20% ... could oppose") is arithmetic: 100% - 80% = 20% of capital represented.

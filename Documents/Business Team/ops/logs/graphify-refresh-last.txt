@@ -1,0 +1,7 @@
+Started Sun 12/20/2026  8:11:52.50 
+Mapping 81 files (code + Markdown)...
+  AST cache: 77/81 files served from cache (95%); 4 to extract
+  warning: 1 code file(s) yielded no symbols (0.00 MB) — a data file, or source this extractor models no symbols for: .claude/skills/client-delivery/templates/delivery-note.md
+Done in 8s: 535 nodes, 597 edges, 59 communities. Report: graphify-out/GRAPH_REPORT.md (2 KB); index: graphify-out/INDEX.md map + 17 shards (516 entries)
+Exit code 0 
+Finished Sun 12/20/2026  8:12:01.98 

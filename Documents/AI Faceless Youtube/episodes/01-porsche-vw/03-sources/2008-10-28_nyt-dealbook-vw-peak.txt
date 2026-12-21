@@ -1,0 +1,18 @@
+SOURCE: NYT DealBook (archive.nytimes.com) — "Short-Sellers Pounce on Volkswagen (Now the World's Biggest Company)"
+URL: https://archive.nytimes.com/dealbook.nytimes.com/2008/10/28/volkswagen-shares-jump-and-short-sellers-pounce/
+Publisher: The New York Times · Published: October 28, 2008 7:48 AM ET
+By: DealBook
+Retrieved: 2026-11-19 via browser (full text read from archive.nytimes.com)
+
+Key passages (verbatim):
+- "Volkswagen became the world's biggest company by market value after Porsche announced plans to raise its stake in the German carmaker to 75 percent, triggering demand from short-sellers."
+- "Volkswagen rose as much as 485.01 euros, or 93 percent, to 1,005.01 euros and was up 55 percent as of 11:10 a.m. in Frankfurt trading."
+- "The Wolfsburg, Germany-based Volkswagen has risen more than fivefold this year and at its intraday peak was valued at 296 billion euros, or $370 billion, more than Exxon Mobil's $343 billion market value at Monday's closing price in New York, according to data compiled by Bloomberg."
+- "Porsche, the maker of the 911 sports car, has accumulated Volkswagen shares since 2005 in an effort to protect ties to its biggest supplier. Porsche said Oct. 26 that it aims to increase its holding from 42.6 percent. That prompted some short-sellers to buy from a shrinking pool of stock to end their bets."
+- "The Stuttgart, Germany-based Porsche added to an earlier 35 percent stake and said two days ago that it holds options for another 31.5 percent."
+- "Lower Saxony is Volkswagen's second-biggest owner with a 20.1 percent stake."
+- "BaFin, Germany's financial-market regulator, said Tuesday that that it was monitoring trading in Volkswagen shares following the gains."
+- "Porsche heads for a domination agreement and triggers a short-squeeze," Horst Schneider, HSBC analyst.
+- "Pure cash-settled options do not require disclosure" under German law, said Anja Engelland, BaFin spokeswoman.
+
+Notes: This is a tier-1 primary source (NYT DealBook, contemporaneous 2008 reporting). Confirms owner's figure of EUR 1,005.01 exactly. Provides the 296B EUR / $370B peak valuation citing Bloomberg data. Confirms 74.1% = 42.6% direct + 31.5% options. Confirms Porsche aimed for 75% (domination agreement). Exxon figure is Monday 27 Oct close ($343B), not 28 Oct intraday.

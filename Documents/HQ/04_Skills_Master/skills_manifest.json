@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "master_root": "C:\\Users\\Bots\\OneDrive\\HQ\\04_Skills_Master",
+  "shared_skills": {
+    "blender-previs": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\blender-previs\\skills\\blender-previs",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\blender-previs\\skills\\blender-previs",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\blender-previs",
+        "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\.claude\\skills\\blender-previs",
+        "C:\\Users\\Bots\\.claude\\skills\\blender-previs"
+      ]
+    },
+    "reality-check": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\reality-check\\skills\\reality-check",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\reality-check\\skills\\reality-check",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\reality-check",
+        "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\.claude\\skills\\reality-check",
+        "C:\\Users\\Bots\\.claude\\skills\\reality-check"
+      ]
+    },
+    "remotion-best-practices": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\remotion-skills\\skills\\remotion-best-practices",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\remotion-skills\\skills\\remotion-best-practices",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\remotion-best-practices",
+        "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\.claude\\skills\\remotion-best-practices",
+        "C:\\Users\\Bots\\.claude\\skills\\remotion-best-practices"
+      ]
+    },
+    "humanizer": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\humanizer\\skills\\humanizer",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\humanizer\\skills\\humanizer",
+        "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\.claude\\skills\\humanizer",
+        "C:\\Users\\Bots\\.claude\\skills\\humanizer"
+      ]
+    },
+    "image-prompter-2": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\image-prompter-2",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\image-prompter-2",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\image-prompter-2",
+        "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\.claude\\skills\\image-prompter-2",
+        "C:\\Users\\Bots\\.claude\\skills\\image-prompter-2"
+      ]
+    },
+    "video-prompter-2": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\video-prompter-2",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\video-prompter-2",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\video-prompter-2",
+        "C:\\Users\\Bots\\.claude\\skills\\video-prompter-2"
+      ]
+    },
+    "cinematic-shorts": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\cinematic-shorts",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\cinematic-shorts",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\cinematic-shorts",
+        "C:\\Users\\Bots\\.claude\\skills\\cinematic-shorts"
+      ]
+    },
+    "location-prompter": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\location-prompter",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\location-prompter",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\location-prompter",
+        "C:\\Users\\Bots\\.claude\\skills\\location-prompter"
+      ]
+    },
+    "outfit-designer": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\outfit-designer",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\outfit-designer",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\outfit-designer",
+        "C:\\Users\\Bots\\.claude\\skills\\outfit-designer"
+      ]
+    },
+    "legal-and-fairness": {
+      "seed_source": "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\.claude\\skills\\legal-and-fairness",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\legal-and-fairness",
+        "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\.claude\\skills\\legal-and-fairness",
+        "C:\\Users\\Bots\\.claude\\skills\\legal-and-fairness"
+      ]
+    },
+    "short-drama-idea-bank": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\short-drama-idea-bank",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\short-drama-idea-bank",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\short-drama-idea-bank",
+        "C:\\Users\\Bots\\.claude\\skills\\short-drama-idea-bank"
+      ]
+    },
+    "short-drama-screenwriter": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\short-drama-screenwriter",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\short-drama-screenwriter",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\short-drama-screenwriter",
+        "C:\\Users\\Bots\\.claude\\skills\\short-drama-screenwriter"
+      ]
+    },
+    "ai-film-dissector": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\ai-film-dissector",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\ai-film-dissector",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\ai-film-dissector",
+        "C:\\Users\\Bots\\.claude\\skills\\ai-film-dissector"
+      ]
+    },
+    "remotion-explainer-edit": {
+      "seed_source": "C:\\Users\\Bots\\OneDrive\\HQ\\04_Skills_Master\\remotion-explainer-edit",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\remotion-explainer-edit",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\remotion-explainer-edit",
+        "C:\\Users\\Bots\\Documents\\AI Faceless Youtube\\.claude\\skills\\remotion-explainer-edit",
+        "C:\\Users\\Bots\\.claude\\skills\\remotion-explainer-edit"
+      ]
+    },
+    "song-maker": {
+      "seed_source": "C:\\Users\\Bots\\OneDrive\\HQ\\04_Skills_Master\\song-maker",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\song-maker",
+        "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\song-maker",
+        "C:\\Users\\Bots\\.claude\\skills\\song-maker"
+      ]
+    }
+  },
+  "global_skills": {
+    "ffmpeg-skill": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\dev-and-media-tools\\skills\\ffmpeg-skill",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\dev-and-media-tools\\skills\\ffmpeg-skill",
+        "C:\\Users\\Bots\\.claude\\skills\\ffmpeg-skill"
+      ]
+    },
+    "audio-master": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\audio-master",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\audio-master",
+        "C:\\Users\\Bots\\.claude\\skills\\audio-master"
+      ]
+    },
+    "frame-composer": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\frame-composer",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\frame-composer",
+        "C:\\Users\\Bots\\.claude\\skills\\frame-composer"
+      ]
+    },
+    "jewelry-photoshoot-prompts": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\jewelry-photoshoot-prompts",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\jewelry-photoshoot-prompts",
+        "C:\\Users\\Bots\\.claude\\skills\\jewelry-photoshoot-prompts"
+      ]
+    },
+    "motion-design": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\motion-design",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\motion-design",
+        "C:\\Users\\Bots\\.claude\\skills\\motion-design"
+      ]
+    },
+    "still-design": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\still-design",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\still-design",
+        "C:\\Users\\Bots\\.claude\\skills\\still-design"
+      ]
+    },
+    "writing-assistant": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\writing-assistant",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\writing-assistant",
+        "C:\\Users\\Bots\\.claude\\skills\\writing-assistant"
+      ]
+    },
+    "hallmark": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\dev-and-media-tools\\skills\\hallmark",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\dev-and-media-tools\\skills\\hallmark",
+        "C:\\Users\\Bots\\.claude\\skills\\hallmark"
+      ]
+    },
+    "karpathy-guidelines": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\dev-and-media-tools\\skills\\karpathy-guidelines",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\dev-and-media-tools\\skills\\karpathy-guidelines",
+        "C:\\Users\\Bots\\.claude\\skills\\karpathy-guidelines"
+      ]
+    },
+    "game-theory-forecaster": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\game-theory-forecaster\\skills\\game-theory-forecaster",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\game-theory-forecaster\\skills\\game-theory-forecaster",
+        "C:\\Users\\Bots\\.claude\\skills\\game-theory-forecaster"
+      ]
+    },
+    "skill-maker": {
+      "seed_source": "C:\\Users\\Bots\\.gemini\\config\\plugins\\skill-maker\\skills\\skill-maker",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\skill-maker\\skills\\skill-maker",
+        "C:\\Users\\Bots\\.claude\\skills\\skill-maker"
+      ]
+    }
+  },
+  "excluded_relay_managed": [
+    "ashbury-brand",
+    "research-and-sources",
+    "social-content",
+    "studio-ops"
+  ],
+  "excluded_venture_specific_collisions": [
+    "competitor-watch",
+    "shot-design",
+    "ffmpeg-skill (YouTube root scripts/ layout kept separate from plugin _plugin/ layout)"
+  ],
+  "excluded_media_heavy_skills": [
+    "real-sfx (contains 936 .mp3 audio files at ~/.claude/skills/real-sfx; code/md backed up directly by backup_brain.py)"
+  ]
+}

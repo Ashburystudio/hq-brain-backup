@@ -1,0 +1,13 @@
+## Safety Pre-Check: `BitterSecurity/Decepticon` — Preliminary Grade: **D**
+- **URL:** https://github.com/BitterSecurity/Decepticon · **Retrieved:** 2026-12-20
+- **Stats:** 20,930 stars · 3,516 forks · 86 open issues
+- **Meta:** License `Apache-2.0` · Lang `Python` · Created `2025-06-06` · Pushed `2026-12-20`
+
+### High-Risk Flags
+- [HIGH] [README] Remote pipe-to-shell installer (curl | sh/bash)
+
+### Medium Warnings
+- None detected
+
+### Notes
+- Scanned 4 file(s) read-only via GitHub API on 2026-12-20

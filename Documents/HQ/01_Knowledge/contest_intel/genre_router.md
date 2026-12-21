@@ -1,0 +1,17 @@
+# Genre Router — O(1) Non-Conflicting Craft Lanes (`genre_router.md`)
+
+> **Hard cap:** `<= 45` lines. Indexes **32** study files in `film_studies/` (zero files moved, zero broken links).
+> **Anti-Contradiction Rule:** Lock **ONE** primary lane at Gate 1 *before* writing prompts. Load **ONLY** that lane's playbook + at most `2–3` studies from its row — never blend conflicting pacing or loudness rules across lanes.
+
+| Lane | Genre / Format | Pacing & Audio Target | Do NOT Mix In | Playbooks & Studies (`film_studies/<slug>.md`) |
+|---|---|---|---|---|
+| **1** | **Prestige Sci-Fi / Grimdark / Epic CGI** | `1.8–13.3 cpm`, inverted `Q1` / `Q3` dread valley, constant sub-dominant floor (`Mid−Sub -6` to `-15 dB`), `LRA 12–20 LU`, selective climax sync (`0–18%`), `70–85%` chiaroscuro, `<= 10%` bare faces | Anime `95 cpm` blitz, `-8 LUFS` loudness walls, slapstick cutting | `cinema-ref-astartes-1-5`, `cinema-ref-hd9g2ll-lce`, `cinema-ref-sc2-lotv`, `cinema-ref-sc2-hots`, `cinema-ref-wow-wotlk`, `cinema-ref-diablo4`, `craft-essay-every-frame-perfect` *(7)* |
+| **2** | **High-Speed Action / Anime / CQC** | `46–96 cpm` (`0.34–0.90s` med), 3 combat curves (Monotonic / Dip-and-Spike / Inverted-U), 4-phase hit loop, `-14` to `-17.3 LUFS` clean headroom (`3–6 dB` pre-impact dips) | `20s+` prestige dissolves or `-23 LUFS` whisper mixes | `ai_fight_choreography_playbook.md`; `poke-anime-fight-study`, `power-ranger-anime-fight-study`, `k1009000-ai-anime`, `grandma-vs-wasp`, `cupid` *(5)* |
+| **3** | **Narrative / Absurd / Speculative Contest Short** | `5–24 cpm` (`Q4` deceleration so endings land), Visual Shields (clay/mask/visor/caricature), 8-word mundane pitch or 1-sentence speculative rule, `-14` to `-23 LUFS` by tone | Zero-story spectacle reels or unmotivated grimdark unless the premise demands it | `contest_winning_playbook.md`, `shestak_masterclass.md`; `the-first-honest-day`, `listen-to-meh`, `the-field-agent`, `a-face-only-a-mother-could-love`, `looking-4-perseida`, `candy`, `fukushima`, `sitara`, `tortoise-and-the-hare`, `highest-money-ai-film`, `shestak-100k-higgsfield`, `shestak-channel-notes` *(12)* |
+| **4** | **High-Gravity Viral / Spec Trailer** | `16–42 cpm` (`0.9–1.6s` med), archival `Mid`-only Act I → `+35 dB` sub drop + `>=40%` `±100ms` sync (T1) or `10s / 0-cut` comic valve before `Q4` blitz (T2), cultural/historical concept gravity | Slow `3 cpm` festival openings that lose thumb-scrollers in 2s | `ai-trailer-1-xeto4cmwvza`, `ai-trailer-2-egvo1hzpswi`, `apex`, `reset`, `otto`, `rust-t`, `leviathan`, `the-little-prince-remake` *(8)* |
+| **5** | **Luxury Commercial / DTC Ad** *(Gap Flagged)* | Product hero frame 1, tactile macro physics, brand-safe `P-004` framing, clean `-14 LUFS` social punch, conversion hook testing | Unsolicited competitor scraping, generic AI glow/morphs, slow non-product intros | **`0` dedicated luxury watch/perfume/jewelry ad studies yet** — dissect only when triggered by an active Ashbury client/outreach bottleneck |
+
+## Adding Future Studies (Zero-Clutter Intake)
+1. Tag every new dissection with exactly **1 Lane (`1–5`)** in its header — never mix conflicting targets into a shared summary.
+2. Promote a craft note into `genre_router.md` or a lane playbook **only** if it clears a strict delta check against existing rules.
+3. Track real-world win data separately: our **own shipped films & live client ad ROAS** beat YouTube theory once available.

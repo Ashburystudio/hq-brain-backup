@@ -1,0 +1,56 @@
+# script_check: PASS  (0 fail, 1 warn)
+2188 words · ≈ 12:52 · 43 blocks
+
+- WARN [visuals] B02: 6 VISUAL cue(s) for 89 words (want ≥ 7)
+- PASS [length] 2188 words ≈ 12:52
+- PASS [promise] promise at 0:53
+- PASS [reengage] turn near 3:00 at 2:42
+- PASS [reengage] turn near 6:00 at 5:54
+- PASS [reengage] turn near 9:00 at 8:40
+- PASS [sources] 27 fact IDs cited, all present
+
+| Block | Section | Stated | Computed | Words | Tags |
+|---|---|---|---|---|---|
+| B01 | COLD OPEN | 0:00 | 0:00 | 63 | hook |
+| B02 | WHO WAS BUYING | 0:21 | 0:22 | 89 |  |
+| B03 | THE PROMISE | 0:46 | 0:53 | 73 | promise, open:l1 |
+| B04 | ACT ONE — THE BUYER | 1:12 | 1:19 | 46 |  |
+| B05 | TWO KINDS OF SHARE | 1:28 | 1:35 | 28 |  |
+| B06 | THE STAKE IN TWO PIECES | 1:38 | 1:45 | 34 |  |
+| B07 | WHAT A CASH-SETTLED OPTION IS | 1:52 | 1:57 | 57 | analysis |
+| B08 | THE 26TH OF OCTOBER | 2:12 | 2:17 | 70 |  |
+| B09 | NINE TENTHS OF A POINT | 2:37 | 2:42 | 42 | reengage |
+| B10 | THE DOMINATION AGREEMENT | 2:55 | 2:57 | 77 |  |
+| B11 | TWO STATEMENTS, ONE WEEK | 3:22 | 3:24 | 26 |  |
+| B12 | THE BOARD | 3:31 | 3:33 | 53 | board |
+| B13 | THE VOLKSWAGEN LAW | 3:50 | 3:52 | 86 |  |
+| B14 | NOT A GOLDEN SHARE | 4:11 | 4:22 | 58 |  |
+| B15 | A SHARE COUNT ON ITS OWN | 4:33 | 4:43 | 24 | lesson, analysis |
+| B16 | WHAT WAS LEFT TO BUY | 4:41 | 4:51 | 56 | analysis |
+| B17 | THE SQUEEZE | 5:03 | 5:11 | 69 | reengage |
+| B18 | THE PEAK | 5:21 | 5:35 | 52 |  |
+| B19 | ACT TWO — THE BILL | 5:39 | 5:54 | 61 | reengage |
+| B20 | WHAT TEN BILLION LOOKS LIKE | 6:02 | 6:15 | 48 |  |
+| B21 | THE CASE, AND HOW IT ENDED | 6:22 | 6:32 | 89 |  |
+| B22 | THE INTEGRATED GROUP | 6:54 | 7:03 | 55 |  |
+| B23 | THE BAR IN TWO PLACES | 7:14 | 7:23 | 38 | lesson, analysis |
+| B24 | A NEW NAME IN THE REGISTER | 7:27 | 7:36 | 51 |  |
+| B25 | VOLKSWAGEN BUYS PORSCHE | 7:47 | 7:54 | 47 | reengage |
+| B26 | THE TERMS | 8:03 | 8:11 | 43 |  |
+| B27 | THE BUYER BECAME THE SELLER | 8:19 | 8:26 | 39 | analysis |
+| B28 | ACT THREE — 2022 | 8:34 | 8:40 | 34 | reengage |
+| B29 | ONE LINE ON THE TOP JOB | 8:46 | 8:52 | 41 |  |
+| B30 | TWO CLASSES AGAIN | 9:00 | 9:06 | 30 |  |
+| B31 | WHY SELL THE SILENT HALF | 9:11 | 9:17 | 37 | analysis |
+| B32 | THE OFFERING | 9:26 | 9:30 | 45 |  |
+| B33 | THE CLASS THAT WAS NOT LISTED | 9:42 | 9:46 | 22 |  |
+| B34 | THE SAME ACT AGAIN | 9:51 | 9:54 | 48 | analysis |
+| B35 | THE OTHER HALF OF THE DEAL | 10:11 | 10:10 | 26 | reengage |
+| B36 | THE MOVE | 10:20 | 10:20 | 58 | move, wow |
+| B37 | HOW IT WAS PAID FOR | 10:40 | 10:40 | 80 |  |
+| B38 | WHAT VOLKSWAGEN WAS LEFT WITH | 11:03 | 11:08 | 38 | analysis |
+| B39 | THE MIRROR | 11:17 | 11:22 | 62 | analysis |
+| B40 | THE BOARD TODAY | 11:38 | 11:44 | 38 |  |
+| B41 | THE REST OF THE VOTES | 11:51 | 11:57 | 47 |  |
+| B42 | WHAT 53.3 PERCENT BUYS | 12:07 | 12:14 | 61 | lesson, analysis, close:l1 |
+| B43 | YOUR TURN | 12:28 | 12:35 | 47 | your-turn |

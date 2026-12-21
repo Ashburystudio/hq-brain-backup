@@ -1,0 +1,95 @@
+[
+ {
+  "type": "whoosh",
+  "role": "whoosh.short",
+  "frame": 30,
+  "time": 1.0,
+  "t": 1.0,
+  "g": 0.6,
+  "what": "ownership line FOUNDER->BANK draws on, frames 30-44",
+  "label": "ownership line FOUNDER->BANK draws on, frames 30-44",
+  "len": 0.5
+ },
+ {
+  "type": "pop",
+  "role": "pop",
+  "frame": 90,
+  "time": 3.0,
+  "t": 3.0,
+  "g": 0.5,
+  "what": "node TRUST appears (6-frame pop)",
+  "label": "node TRUST appears (6-frame pop)"
+ },
+ {
+  "type": "tick",
+  "role": "tick",
+  "frame": 135,
+  "time": 4.5,
+  "t": 4.5,
+  "g": 0.4,
+  "what": "year 1927->1928",
+  "label": "year 1927->1928"
+ },
+ {
+  "type": "tick",
+  "role": "tick",
+  "frame": 144,
+  "time": 4.8,
+  "t": 4.8,
+  "g": 0.4,
+  "what": "year 1928->1929",
+  "label": "year 1928->1929"
+ },
+ {
+  "type": "tick",
+  "role": "tick",
+  "frame": 153,
+  "time": 5.1,
+  "t": 5.1,
+  "g": 0.4,
+  "what": "year 1929->1930",
+  "label": "year 1929->1930"
+ },
+ {
+  "type": "riser",
+  "role": "riser",
+  "frame": 210,
+  "time": 7.0,
+  "t": 7.0,
+  "g": 0.7,
+  "what": "2.5 s accelerating push-in on the map, peak at frame 285 (first visible movement ~frame 211)",
+  "label": "2.5 s accelerating push-in on the map, peak at frame 285 (first visible movement ~frame 211)",
+  "len": 2.5
+ },
+ {
+  "type": "whoosh",
+  "role": "whoosh.long",
+  "frame": 210,
+  "time": 7.0,
+  "t": 7.0,
+  "g": 0.7,
+  "what": "same push, ends on the cut frame 285",
+  "label": "same push, ends on the cut frame 285",
+  "len": 2.5
+ },
+ {
+  "type": "hit",
+  "role": "hit",
+  "frame": 285,
+  "time": 9.5,
+  "t": 9.5,
+  "g": 0.8,
+  "what": "hard cut map -> shot-3 + exec; $2.4 BILLION number card lands on the cut frame",
+  "label": "hard cut map -> shot-3 + exec; $2.4 BILLION number card lands on the cut frame"
+ },
+ {
+  "type": "sting",
+  "role": "sting",
+  "frame": 375,
+  "time": 12.5,
+  "t": 12.5,
+  "g": 0.7,
+  "what": "title card THE POWER MAP lands (hard, 4-frame settle), holds to the end",
+  "label": "title card THE POWER MAP lands (hard, 4-frame settle), holds to the end"
+ }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "channel-motion",
+  "private": true,
+  "description": "Motion graphics for the channel: power-map states, text cards, quote cards and vertical Shorts frames. Rendered by ../scripts/render_motion.py and render_short.py through render.mjs.",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.544",
+    "@remotion/cli": "4.0.544",
+    "@remotion/renderer": "4.0.544",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.544"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}

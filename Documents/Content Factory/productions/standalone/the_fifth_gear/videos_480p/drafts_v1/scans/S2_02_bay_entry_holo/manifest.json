@@ -1,0 +1,27 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v1\\S2_02_bay_entry_holo.mp4",
+  "video_probe": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "duration": 10.0417,
+    "nb_frames": 241
+  },
+  "sampled_frames": 12,
+  "timestamps_s": [
+    0.0,
+    0.908,
+    1.817,
+    2.725,
+    3.633,
+    4.542,
+    5.45,
+    6.358,
+    7.267,
+    8.175,
+    9.083,
+    9.992
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v1\\scans\\S2_02_bay_entry_holo\\strip.png"
+}

@@ -1,0 +1,24 @@
+SOURCE: Bloomberg — "Porsche Wins Dismissal of $5.3 Billion Case Linked to Volkswagen Saga"
+URL: https://www.bloomberg.com/news/articles/2022-09-30/porsche-wins-dismissal-of-5-3-billion-case-linked-to-volkswagen-saga
+Publisher: Bloomberg · Published: 30 Sep 2022
+Retrieved: 2026-11-19 via Google search snippet (paywalled, 403 on fetch); Wayback Machine capture not available
+Tier: 1 (headline/snippet only — paywalled; no full text obtained)
+
+Search snippet (verbatim from Google):
+"Porsche Wins Dismissal of $5.3 Billion Case Linked to Volkswagen Saga"
+
+Additional context from search results:
+- Bloomberg Law: "Porsche Wins Dismissal of $5.3 Billion Case Over VW ..."
+- Securities Docket: "Porsche Wins Dismissal of $5.3 Billion Case Linked to ..."
+- The case involved hedge-fund damages claims from the 2008 takeover attempt, dismissed at first instance.
+- Appeal status: UNKNOWN. No source found confirming whether the dismissal was appealed.
+
+Related tier-1 source (Reuters 18 Mar 2016):
+- Reuters 2016-03-18: "Porsche SE welcomed the court's decision on Friday, saying the ruling backed its position in pending civil suits related to the case."
+- This confirms civil suits were pending as of March 2016.
+
+Notes for the fact sheet:
+- Only the headline and snippet are available (paywall). The full article was not reachable.
+- The dismissal was at FIRST INSTANCE (trial court). Appeal status is unresolved — do not state the case is "over" or "final."
+- F027 in the factsheet already notes: "Bloomberg headline 30 Sep 2022: 'Porsche Wins Dismissal of $5.3 Billion Case Linked to Volkswagen Saga' (hedge-fund damages claims from the 2008 takeover attempt, dismissed at first instance)."
+- R7 follow-up: status as of 2026-11-19 — unresolved; no tier-1 source found for appeal outcome. Report plainly as unresolved.

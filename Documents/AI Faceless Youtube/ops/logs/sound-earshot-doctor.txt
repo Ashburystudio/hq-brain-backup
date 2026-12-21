@@ -1,0 +1,23 @@
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 8 files:  12%|#2        | 1/8 [00:00<00:01,  5.60it/s]Fetching 8 files:  38%|###7      | 3/8 [00:00<00:00, 10.14it/s]Fetching 8 files:  62%|######2   | 5/8 [00:00<00:00, 12.64it/s]Fetching 8 files:  88%|########7 | 7/8 [00:20<00:00, 12.64it/s]Fetching 8 files: 100%|##########| 8/8 [00:50<00:00,  8.79s/it]Fetching 8 files: 100%|##########| 8/8 [00:50<00:00,  6.32s/it]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|###3      | 1/3 [00:00<00:00,  5.94it/s]Fetching 3 files:  67%|######6   | 2/3 [00:00<00:00,  7.66it/s]Fetching 3 files: 100%|##########| 3/3 [00:56<00:00, 25.62s/it]Fetching 3 files: 100%|##########| 3/3 [00:56<00:00, 18.74s/it]
+Sound bank forge_v2r6+forge04r1+fit1+pluck1: 252 sounds (234 forge, 3 plucks, 15 fitted from CC0 recordings). earshot looks healthy.
+python: 3.10.22
+earshot_home: C:\Users\robdl\.cache\earshot
+threads: 4
+precision: bf16
+clap_model: laion/larger_clap_general
+ast_model: MIT/ast-finetuned-audioset-10-10-0.4593
+packages: {"numpy": "2.2.6", "scipy": "1.15.3", "soundfile": "0.14.0", "soxr": "1.1.0", "librosa": "0.11.0", "pyloudnorm": "0.2.0", "sklearn": "1.7.2", "PIL": "12.3.0", "matplotlib": "3.10.9", "torch": "2.14.1+cpu", "transformers": "5.20.2", "mcp": "2.3.0", "requests": "2.34.2"}
+ffmpeg: C:\Users\robdl\AppData\Local\Microsoft\WinGet\Links\ffmpeg.EXE
+ffprobe: C:\Users\robdl\AppData\Local\Microsoft\WinGet\Links\ffprobe.EXE
+torch_cuda_used: False
+offline: None
+fetched: {"laion/larger_clap_general": "downloaded 16c8cc3", "MIT/ast-finetuned-audioset-10-10-0.4593": "downloaded f826b80"}
+models: {"laion/larger_clap_general": {"revision": "16c8cc3159a3c8a31e8ff5ef1f66b0d9ab3667db", "cached": "cached", "loads": "16c8cc3159a3c8a31e8ff5ef1f66b0d9ab3667db", "weights": "model.safetensors", "snapshot": "C:\\Users\\robdl\\.cache\\earshot\\hf\\models--laion--larger_clap_general\\snapshots\\16c8cc3159a3c8a31e8ff5ef1f66b0d9ab3667db", "missing": []}, "MIT/ast-finetuned-audioset-10-10-0.4593": {"revision": "f826b80d28226b62986cc218e5cec390b1096902", "cached": "cached", "loads": "f826b80d28226b62986cc218e5cec390b1096902", "weights": "model.safetensors", "snapshot": "C:\\Users\\robdl\\.cache\\earsho ...
+models_cached: {"laion/larger_clap_general": true, "MIT/ast-finetuned-audioset-10-10-0.4593": true}
+llm_keys_present: {"GEMINI_API_KEY": false, "GOOGLE_API_KEY": false}
+data_files: {"vocab.json": true, "vocab_stats.json": true, "realness_model.json": true, "launch_profile.json": true}
+bank: {"version": "forge_v2r6+forge04r1+fit1+pluck1", "sounds": 252, "types": {"forge": 237, "fit": 15}, "pluck": 3, "files": [{"file": "forge_v2.json", "entries": 183}, {"file": "forge04.json", "entries": 51}, {"file": "fit.json", "entries": 15}, {"file": "pluck.json", "entries": 3}], "extra": []}
+problems: []
+notes: []

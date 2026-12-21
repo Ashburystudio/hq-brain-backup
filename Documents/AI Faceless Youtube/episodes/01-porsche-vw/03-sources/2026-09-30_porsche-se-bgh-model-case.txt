@@ -1,0 +1,20 @@
+SOURCE: Porsche SE press release, "German Federal Court confirms decision of the Higher Regional Court of Celle in favor of Porsche SE"
+URL: https://www.porsche-se.com/en/media/press-releases/detail/german-federal-court-confirms-decision-of-the-higher-regional-court-of-celle-in-favor-of-porsche-se
+Date: September 30, 2026
+Tier: 1 (company release — primary party; the court ruling itself is a primary legal source)
+Retrieved: 2026-11-19 via browser (full text read)
+
+Verbatim:
+- "Stuttgart, 30 September 2026. In the capital markets model case against Porsche Automobil Holding SE (Porsche SE), the German Federal Court dismissed the plaintiffs' appeals against the capital markets model case decision of the Higher Regional Court of Celle."
+- "In connection with the increase of shareholding in Volkswagen AG by Porsche in the years since 2005, 40 plaintiffs, mostly US hedge funds, had asserted claims for damages amounting to around €5.4 billion (plus interest)."
+- "With the ruling of the German Federal Court, it is now established that the findings sought by the plaintiffs against Porsche SE in the capital markets model case are not to be made and that the plaintiffs in the initial proceedings have no claim for damages against Porsche SE."
+- "The ruling is final and binding upon the courts handling the initial, currently suspended proceedings. The model case proceedings are terminated."
+- "Based on the current situation and the decision of the German Federal Court, the lawsuits in the suspended initial proceedings are to be dismissed."
+- "Porsche SE welcomes the decision of the German Federal Court and considers its legal opinion confirmed that the lawsuits in the suspended initial proceedings are without merit."
+
+Notes for fact sheet (F034):
+- This is the APPEAL OUTCOME for the hedge-fund damages claims (the €5.4 billion model case), closing the gap left by F027 (Bloomberg 30 Sep 2022 headline: first-instance dismissal; appeal status unknown).
+- The German Federal Court (Bundesgerichtshof) ruling is FINAL and binding on the suspended initial proceedings. Model case proceedings terminated.
+- 40 plaintiffs, mostly US hedge funds, claimed ~€5.4 billion plus interest.
+- Claims dismissed → no damages.
+- This supersedes the earlier Bloomberg snippet (F027) which was only first-instance dismissal. Now we have the final Federal Court ruling.

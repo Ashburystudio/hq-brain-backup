@@ -1,0 +1,24 @@
+{
+  "project_id": "2bf40d71-9f66-46e1-ba35-96095453018f",
+  "workspace_id": "db6ac05b-c5d3-4803-ae9b-b639b9550623",
+  "folder_id": "5265b8d2-ce39-4621-b79c-ab0c6747b770",
+  "gate": "Checkpoint 3 v8 (19b White Stop Bar + Perspective White Dashed Centerline — All 15 Ready)",
+  "credits_spent_reroll": 30.0,
+  "stills": [
+    {"shot": "03", "role": "start_image", "model": "nano_banana_3", "job_id": "537bdaa0-5ff9-4f83-8ca3-b84068907cb0", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\03_start.png"},
+    {"shot": "11a", "role": "start_image", "model": "nano_banana_3", "job_id": "d380b80f-42cc-41ba-a021-0cf65ad4273c", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\11a_start.png"},
+    {"shot": "11a", "role": "end_image", "model": "nano_banana_3", "job_id": "a1de9a40-7c69-42b8-95f3-a692139f117d", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\11a_end.png"},
+    {"shot": "11b", "role": "start_image", "model": "nano_banana_3", "job_id": "10dabc72-b959-4019-942d-e7030aa84ca8", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\11b_start.png"},
+    {"shot": "13", "role": "start_image", "model": "nano_banana_3", "job_id": "81b98066-9a4d-4838-b3ad-8f93f9e74471", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\13_start.png"},
+    {"shot": "17", "role": "start_image", "model": "nano_banana_3", "job_id": "3266cb27-6790-401e-837f-4b83c1802157", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\17_start.png"},
+    {"shot": "18", "role": "start_image", "model": "nano_banana_3", "job_id": "fc550742-4814-48b4-8efd-5955e6f61f90", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\18_start.png"},
+    {"shot": "18", "role": "end_image", "model": "nano_banana_3", "job_id": "85c6bf34-8398-4e3f-aa53-e70641c07550", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\18_end.png"},
+    {"shot": "19a", "role": "start_image", "model": "nano_banana_3", "job_id": "7ad57767-a2a3-4818-8866-fbbbb3ba52f8", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\19a_start.png"},
+    {"shot": "19a", "role": "end_image", "model": "nano_banana_3", "job_id": "4963bb37-46ae-4d4c-931f-cc273eef203a", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\19a_end.png"},
+    {"shot": "19b", "role": "start_image", "model": "nano_banana_3", "job_id": "2d6a5af5-c54b-4483-a4db-22bf3c5f1707", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\19b_start.png"},
+    {"shot": "19b", "role": "end_image", "model": "nano_banana_3", "job_id": "2497ab2c-7974-48cf-9f2b-d560a47dea0e", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\19b_end.png"},
+    {"shot": "20", "role": "start_image", "model": "nano_banana_3", "job_id": "d64268ea-7cf8-45f2-9290-8d4735f70913", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\20_start.png"},
+    {"shot": "21b", "role": "start_image", "model": "nano_banana_3", "job_id": "1ad55d33-3a0a-4429-974b-22512e94fa9c", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\21b_start.png"},
+    {"shot": "25", "role": "start_image", "model": "nano_banana_3", "job_id": "5c4f497e-c07f-4163-81ef-79b2ab06e030", "local_path": "c:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\stills\\25_start.png"}
+  ]
+}

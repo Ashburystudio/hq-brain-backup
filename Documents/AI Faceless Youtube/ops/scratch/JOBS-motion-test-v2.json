@@ -1,0 +1,66 @@
+{
+ "publicDir": "C:/Users/robdl/Documents/AI Faceless Youtube/ops/scratch/motion-public",
+ "concurrency": 1,
+ "jobs": [
+  {
+   "id": "motion-test-v2-slow",
+   "composition": "Layered",
+   "props": {
+    "duration": 5,
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "background": "shot-3-2k-bg.png",
+    "layers": [
+     {
+      "src": "exec-cutout-2k.png",
+      "depth": 0.7,
+      "x": 0.68,
+      "y": 1,
+      "h": 0.75,
+      "enter": "right",
+      "idle": "breathe"
+     }
+    ],
+    "camera": "push-in",
+    "pushAmount": 0.08,
+    "fx": [
+     "smoke",
+     "vignette"
+    ],
+    "seed": "style-I-motion-test"
+   },
+   "out": "bible/style-test/lock-test/I/motion-test-v2-slow.mp4"
+  },
+  {
+   "id": "motion-test-v2-fast",
+   "composition": "Layered",
+   "props": {
+    "duration": 5,
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "background": "shot-3-2k-bg.png",
+    "layers": [
+     {
+      "src": "exec-cutout-2k.png",
+      "depth": 0.7,
+      "x": 0.68,
+      "y": 1,
+      "h": 0.75,
+      "enter": "right",
+      "idle": "breathe"
+     }
+    ],
+    "camera": "push-in",
+    "pushAmount": 0.15,
+    "fx": [
+     "smoke",
+     "vignette"
+    ],
+    "seed": "style-I-motion-test"
+   },
+   "out": "bible/style-test/lock-test/I/motion-test-v2-fast.mp4"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "video": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v2\\B6_S3_mech_dance_spin.mp4",
+  "video_probe": {
+    "codec": "h264",
+    "width": 848,
+    "height": 480,
+    "fps": 24.0,
+    "duration": 9.0417,
+    "nb_frames": 217
+  },
+  "sampled_frames": 12,
+  "timestamps_s": [
+    0.0,
+    0.817,
+    1.635,
+    2.452,
+    3.27,
+    4.087,
+    4.905,
+    5.722,
+    6.539,
+    7.357,
+    8.174,
+    8.992
+  ],
+  "strip_png": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\videos_480p\\drafts_v2\\scans\\B6_S3_mech_dance_spin\\strip.png"
+}

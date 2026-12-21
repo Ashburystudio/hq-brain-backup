@@ -1,0 +1,5 @@
+shot,try,kind,model,params,job_id,credits,status,file,notes
+THUMB-S1,1,image,nano_banana_2_1,model=nano_banana_2_1;res=2k;ar=16:9;refs=93770d31+54253379+ec69ea6a,d663fb22-3cbc-4429-9893-e5eb0c2358f7,2,ok,13-package/thumbnail-base/S1_t1.png,submitted 15:47 · thumbnail base (cap 30) · PICK; face rule 0 breaks; no text/logos; size=2752x1536; final=S1.png
+THUMB-S2,1,image,nano_banana_2_1,model=nano_banana_2_1;res=2k;ar=16:9;refs=ec69ea6a,ea2b73af-b437-4eaa-a6f3-e70ba3021e28,2,ok,13-package/thumbnail-base/S2_t1.png,submitted 15:47 · thumbnail base (cap 30) · PICK; no people; no text/numbers/logos; size=2752x1536; final=S2.png
+THUMB-S3,1,image,nano_banana_2_1,model=nano_banana_2_1;res=2k;ar=16:9;refs=ec69ea6a,ea9f2682-f737-402c-bd3f-0df8c3090bcb,2,ok,13-package/thumbnail-base/S3_t1.png,submitted 15:47 · thumbnail base (cap 30) · PICK; no people; generic car+factory, no badges/text; size=2752x1536; final=S3.png
+TOTAL-THUMBS,,,,,,6,,13-package/thumbnail-base/S1.png S2.png S3.png,spent 6 of job cap 30 (24 unused); episode 6/800

@@ -1,0 +1,8 @@
+Started Sun 12/20/2026  8:11:52.47 
+Mapping 273 files (code + Markdown)...
+  AST cache: 249/273 files served from cache (91%); 24 to extract
+  AST extraction: 24/24 uncached files (100%)
+  warning: 12 code file(s) yielded no symbols (0.02 MB) — a data file, or source this extractor models no symbols for: .claude/skills/edit-and-finish/remotion/src/index.ts, bible/style-test/_inbox/copy_selected.py, bible/style-test/_inbox/extract_uuids.py, bible/style-test/_inbox/make_contact_sheet2.py, bible/style-test/download_g1.py (+7 more)
+Done in 13s: 2146 nodes, 3012 edges, 208 communities. Report: graphify-out/GRAPH_REPORT.md (4 KB); index: graphify-out/INDEX.md map + 48 shards (2075 entries)
+Exit code 0 
+Finished Sun 12/20/2026  8:12:07.24 

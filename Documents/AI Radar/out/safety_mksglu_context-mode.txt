@@ -1,0 +1,14 @@
+## Safety Pre-Check: `mksglu/context-mode` — Preliminary Grade: **B**
+- **URL:** https://github.com/mksglu/context-mode · **Retrieved:** 2026-12-20
+- **Stats:** 43,136 stars · 2,840 forks · 35 open issues
+- **Meta:** License `NOASSERTION` · Lang `JavaScript` · Created `2026-02-23` · Pushed `2026-12-20`
+
+### High-Risk Flags
+- None detected
+
+### Medium Warnings
+- [WARN] No clear SPDX license detected
+- [WARN] [README] Subprocess/shell execution in install/setup manifest
+
+### Notes
+- Scanned 2 file(s) read-only via GitHub API on 2026-12-20

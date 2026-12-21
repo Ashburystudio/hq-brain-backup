@@ -1,0 +1,39 @@
+﻿Ashbury split setup
+2026-11-28 10:26:51  Business folder: C:\Users\Bots\Documents\Business Team
+2026-11-28 10:26:51  Studio folder:   C:\Users\Bots\Documents\Ashbury Studios   User: DESKTOP-FP9G23I\Bots
+2026-11-28 10:26:51  Step 1: folders
+2026-11-28 10:26:51    found: C:\Users\Bots\Documents\Business Team
+2026-11-28 10:26:51    found: C:\Users\Bots\Documents\Ashbury Studios
+2026-11-28 10:26:51  Step 2: setup checks
+2026-11-28 10:26:51    Business Team:
+2026-11-28 10:26:52      check_setup [business]: PASS (7 bots, 9 skills, 0 fail, 0 warn)
+2026-11-28 10:26:52    exit code: 0
+2026-11-28 10:26:52    Ashbury Studios:
+2026-11-28 10:26:52      check_setup [studio]: PASS (9 bots, 12 skills, 0 fail, 0 warn)
+2026-11-28 10:26:52    exit code: 0
+2026-11-28 10:26:52  Step 3: graph maps (about a minute each)
+2026-11-28 10:26:52    Business Team:
+2026-11-28 10:26:56      Mapping 53 files (code + Markdown)...
+2026-11-28 10:26:56        AST cache: 0/53 files served from cache (0%); 53 to extract
+2026-11-28 10:26:56        warning: 1 code file(s) yielded no symbols (0.00 MB) ù a data file, or source this extractor models no symbols for: .claude/skills/client-delivery/templates/delivery-note.md
+2026-11-28 10:26:56      Done in 4s: 364 nodes, 404 edges, 48 communities. Report: graphify-out/GRAPH_REPORT.md (1 KB); index: graphify-out/INDEX.md map + 16 shards (347 entries)
+2026-11-28 10:26:56    exit code: 0
+2026-11-28 10:26:56    Ashbury Studios:
+2026-11-28 10:26:59      Mapping 66 files (code + Markdown)...
+2026-11-28 10:26:59        AST cache: 27/66 files served from cache (40%); 39 to extract
+2026-11-28 10:26:59      Done in 2s: 406 nodes, 433 edges, 59 communities. Report: graphify-out/GRAPH_REPORT.md (1 KB); index: graphify-out/INDEX.md map + 19 shards (393 entries)
+2026-11-28 10:26:59    exit code: 0
+2026-11-28 10:26:59  Step 4: weekly upkeep tasks
+2026-11-28 10:27:00    registered: Ashbury Business weekly refresh (Sundays 3:45AM)
+2026-11-28 10:27:00    registered: Ashbury weekly refresh (Sundays 3:30AM)
+2026-11-28 10:27:00  Step 5: relay task (every 5 minutes)
+2026-11-28 10:27:00    using pyw (no window): C:\Windows\pyw.exe
+2026-11-28 10:27:00    registered: Ashbury relay (every 5 minutes)
+2026-11-28 10:27:00  Step 6: run the relay once
+2026-11-28 10:27:00      relay: OK (0 events)
+2026-11-28 10:27:00    exit code: 0
+2026-11-28 10:27:00  Done. Tasks:
+2026-11-28 10:27:00    Ashbury Business weekly refresh: Ready
+2026-11-28 10:27:00    Ashbury relay: Ready
+2026-11-28 10:27:00    Ashbury weekly refresh: Ready
+2026-11-28 10:27:00  Log file: C:\Users\Bots\Documents\Business Team\ops\logs\setup-split-last.txt

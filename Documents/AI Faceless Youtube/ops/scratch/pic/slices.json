@@ -1,0 +1,128 @@
+{
+ "whoosh1": {
+  "raw_peak": -1.0,
+  "gain": -20.0,
+  "target_peak": -21,
+  "peak_t": 0.156,
+  "dur": 0.746
+ },
+ "whoosh2": {
+  "raw_peak": -1.0,
+  "gain": -20.0,
+  "target_peak": -21,
+  "peak_t": 0.164,
+  "dur": 0.682
+ },
+ "whoosh3": {
+  "raw_peak": -1.0,
+  "gain": -20.0,
+  "target_peak": -21,
+  "peak_t": 0.158,
+  "dur": 0.679
+ },
+ "hit1": {
+  "raw_peak": -1.0,
+  "gain": -14.0,
+  "target_peak": -15,
+  "peak_t": 0.096,
+  "dur": 1.411
+ },
+ "hit2": {
+  "raw_peak": -1.0,
+  "gain": -14.0,
+  "target_peak": -15,
+  "peak_t": 0.222,
+  "dur": 1.409
+ },
+ "hit3": {
+  "raw_peak": -1.0,
+  "gain": -14.0,
+  "target_peak": -15,
+  "peak_t": 0.096,
+  "dur": 1.41
+ },
+ "tick1": {
+  "raw_peak": -1.0,
+  "gain": -22.0,
+  "target_peak": -23,
+  "peak_t": 0.016,
+  "dur": 0.348
+ },
+ "tick2": {
+  "raw_peak": -1.0,
+  "gain": -22.0,
+  "target_peak": -23,
+  "peak_t": 0.016,
+  "dur": 0.354
+ },
+ "tick3": {
+  "raw_peak": -1.0,
+  "gain": -22.0,
+  "target_peak": -23,
+  "peak_t": 0.015,
+  "dur": 0.364
+ },
+ "pop1": {
+  "raw_peak": -1.0,
+  "gain": -20.0,
+  "target_peak": -21,
+  "peak_t": 0.032,
+  "dur": 0.32
+ },
+ "pop2": {
+  "raw_peak": -1.0,
+  "gain": -20.0,
+  "target_peak": -21,
+  "peak_t": 0.027,
+  "dur": 0.34
+ },
+ "pop3": {
+  "raw_peak": -1.0,
+  "gain": -20.0,
+  "target_peak": -21,
+  "peak_t": 0.03,
+  "dur": 0.329
+ },
+ "riser1": {
+  "raw_peak": -1.0,
+  "gain": -18.0,
+  "target_peak": -19,
+  "peak_t": 2.774,
+  "dur": 2.929
+ },
+ "riser2": {
+  "raw_peak": -1.0,
+  "gain": -18.0,
+  "target_peak": -19,
+  "peak_t": 2.804,
+  "dur": 2.929
+ },
+ "riser3": {
+  "raw_peak": -1.0,
+  "gain": -18.0,
+  "target_peak": -19,
+  "peak_t": 2.803,
+  "dur": 2.928
+ },
+ "sting1": {
+  "raw_peak": -1.0,
+  "gain": -18.0,
+  "target_peak": -19,
+  "peak_t": 0.09,
+  "dur": 0.996
+ },
+ "sting2": {
+  "raw_peak": -1.0,
+  "gain": -18.0,
+  "target_peak": -19,
+  "peak_t": 0.093,
+  "dur": 0.983
+ },
+ "sting3": {
+  "raw_peak": -1.0,
+  "gain": -18.0,
+  "target_peak": -19,
+  "peak_t": 0.096,
+  "dur": 0.971
+ }
+}

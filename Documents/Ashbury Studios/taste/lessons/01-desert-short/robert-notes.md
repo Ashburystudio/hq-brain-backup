@@ -1,0 +1,13 @@
+# Notes from Robert: 01-desert-short
+
+Anything Robert tells any bot about this job goes here, dated, in the session he says it. Every bot reads this file before each task and each handoff. HOLD or STOP means no new generation, edit or handoff until Robert lifts it.
+
+
+- 2026-11-29 (to 15, chat): "Hands-off job. Make a 20-30 s cinematic short for my personal account: Inspired by the upcoming Dune 3 movie. Cap: 300 Higgsfield credits. Run it per taste-loop §9 and give me the task card for the first bot. If you need additional credits, estimate how much total you'd need and ask first." -> This request is G1 (taste-loop §9). Cap 300.
+- 2026-11-29 (to 15, chat): "run it at 480p to optimize credits and use less. keep the credit cap 300" -> Every Seedance 2.5 generation is 480p. Cap stays 300; no raise asked for or needed. Delivery is upscaled to 1080x1920 in the finish. See brief.md "Craft consequence of 480p".
+- 2026-11-29 (to 15, chat): "no cap on the eleven labs credits, be reasonable though." -> No ElevenLabs cap. 15 set a working ceiling of 4,500 credits for this film (08 reports at 3,600): manual durations, 3 variations per cue, ~3,960 budgeted. The Higgsfield 300 is unaffected.
+- 2026-11-29 (to 15, chat): "cancel the 480p seedance 2.5. lets test out higgsfield's new Magi-2 video for 1080p quality at 2.5 credits a second instead" -> Seedance 2.5 and the 480p build are CANCELLED. Target model is Magi-2 at 1080p. His rate: 2.5 credits/second (16 is verifying it and writing the model profile before anything is generated). No upscale needed; the 480p "shape not texture" constraints are lifted and the Shot Cards get a 1080p revision pass. Higgsfield cap stays 300.
+- 2026-11-30 (to 15, chat): "continue lean finish" -> Pause lifted. Lean finish approved as 15 described it: no K2-C rewrite and no K2 round 2; test the 10 s reveal first from the two settled frames; decide by watching it, stop and rethink if the reveal fails; few viewer-level checks; only video, sound and editing bots, short briefs, one retry per step unless he approves more; one 18 creative review and one 13 quality-and-rights check at the end, short reports.
+- 2026-11-30 (to 15, chat): "this was a hand's off project, you have to make the best decisions you can without my input" -> No more creative check-ins before delivery; 15 decides. Spend caps, rights and the no-publish rule unchanged.
+- 2026-12-01 (to 15, chat): "continue your lean hands off project" -> Resume from K4 round 1. No HOLD. Hands-off decisions stay with 15; caps and no-publish unchanged.
+- 2026-12-03 (to 15, chat): "it sounds and looks bad. is this the final product? if this is what you were going for, just finish it and we'll learn from it together..." -> Rejected. Closed as a lesson.

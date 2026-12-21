@@ -1,0 +1,241 @@
+{
+  "title": "THE FIFTH GEAR",
+  "target_runtime_s": 99.0,
+  "aspect_ratio": "16:9",
+  "audio_policy": "dialogue",
+  "creator_credit": "by primeandpeculiar",
+  "genre_lane": "Lane 3 — Narrative/Absurd Contest Short (+ 29s Lane 2 Dip-and-Spike, Q4 Deceleration)",
+  "banned_hues_by_act": {
+    "scene_1": ["harsh daylight"],
+    "scene_2_3": ["flat beige", "warm daylight"],
+    "scene_4": ["harsh white fluorescent glare"]
+  },
+  "character_age_sheets": {
+    "haru_min_new": "LOCKED H16 4K 3-panel (job 89ab87d4-221e-40e6-b338-1a1bcba0012d, element char_haru-min-fifth-gear f35fc16e-c6d3-40fe-889f-8966ceef59a2, stills/locked/haru_H16_sheet_4k.png)",
+    "cole": "LOCKED G2 4K 3-panel (job bf195ec4-8d18-479f-94d4-1f349267c047, element char_cole-mechanic 470feb2c-b1d6-4da4-bfba-40092ba27dd2, stills/locked/cole_G2_sheet_4k.png)"
+  },
+  "audio_locked": {
+    "title": "SUGAR-GEAR OVERDRIVE",
+    "bpm": 132,
+    "duration_s": 51.0,
+    "local_path": "audio/music__20261219_140800.mp3",
+    "elevenlabs_song_id": "iB5VoHOUBAF3Xf0TQj1V",
+    "higgsfield_media_id": "56864fdc-f4d6-49d2-a43b-63bdd7f5b509",
+    "higgsfield_05_audio_placement_id": "82b8d985-a3db-4ed8-9ee5-18451089f87d"
+  },
+  "requires_master_blender_set": true,
+  "higgsfield": {
+    "workspace_id": "db6ac05b-c5d3-4803-ae9b-b639b9550623",
+    "project_id": "19c996ee-c653-4c6e-ae2c-2aabe211f556",
+    "folders": {
+      "01_References": "615d6e89-51e5-4a3c-8f45-5f77ead94161",
+      "02_Characters_Locations": "c5a078f1-0a31-4e5d-8a07-f6e8f88c2948",
+      "03_Pilot_Tests": "4217a8b2-0e58-446d-9d1a-f909a5c84752",
+      "04_Scene_Shots": "18dc5440-b6da-4c9d-9a8d-34affb2305fc",
+      "05_Audio": "c24e64b7-c938-41d1-9981-f5feae91fe03",
+      "06_Final_Cut": "0734d8ea-7ab5-4789-bef2-0a8172750855"
+    }
+  },
+  "official_elements": {
+    "haru_min": {
+      "element_id": "9327ccf1-2db6-42d4-b540-b1d34c30485a",
+      "media_id": "d542a0ba-eeb0-4e18-94a1-dad47afdada9"
+    },
+    "haru_mech": {
+      "element_id": "e59501be-f7f0-43c4-b28c-5531a039d66e",
+      "media_id": "2e6974cd-a16a-4775-b198-739b895b2b96"
+    },
+    "haru_cockpit": {
+      "element_id": "4dda961f-5758-440c-a42f-d1c303e61bcb",
+      "media_id": "a8982f65-1244-4f9d-9b3d-9e7d215417c6"
+    },
+    "angar": {
+      "element_id": "dc06df0f-6626-48be-a153-1eaeb084e3e5",
+      "media_id": "d309aad4-b3d1-4594-a0b6-d2b9f8ea50aa"
+    },
+    "mob": {
+      "element_id": "7731b2c0-7b12-40d1-bf32-a03a80e4f4a4",
+      "media_id": "76975065-c246-4bbd-aff7-36e36263222e"
+    },
+    "zephyrlightstick": {
+      "element_id": "be545a41-79fc-4135-ac7a-0e2ef5357b2c",
+      "media_id": "6fd8049d-3f15-403b-aa83-8b1d513e25b1"
+    },
+    "haruweapon": {
+      "element_id": "58faa390-fcf8-4aaa-ba41-ec4e174ad8de"
+    }
+  },
+  "story_rules": [
+    "All AI image/video generated exclusively in Higgsfield project WCC Special · Ash (Rule 1.1); frontier video models only (Seedance 2.6, Kling 4.5 Preview, Muse Video 2.0, Happy Wan Prime), draft lock before any 1080p.",
+    "Single-state mecha/weapon sheets only. Official canon @haru_mech EMPTY-COCKPIT master (stills/locked/ref_haru_mech_empty_cockpit_canon.png, job 80e84245-79df-4ad6-a05c-c639f281a2a7) MUST be used for ALL empty-mech shots: HEADLESS hunched angular pearl-white/charcoal with twin elevated white/yellow-orange shoulder pods, braided black chest cables, burnt-orange/yellow knee & elbow armor, orange hydraulic hose loops, and a 100% EMPTY DARK harnessed pilot seat behind smoked diamond chest glass (ZERO pilot/woman inside!).",
+    "Elevated Blast-Glass Calibration Bay overlooking @angar floor with electric NEON LIME-GREEN (#39FF14) circular sync floor pad + strong upward neon-lime underlighting; translucent bubblegum-pink Hologram Haru Min wears ONLY her pre-recorded sleek high-neck short-sleeve tactical pilot bodysuit (stills/locked/haru_hologram_bodysuit.jpg, media_id 9aae0419-214a-4721-9c18-4219482d5698 — NO skirt/halter!), dancing 1 beat ahead as live coach. @mob stays 100% OUTSIDE closed @haru_mech and cracked thick blast glass (zero claws piercing glass, zero open holes).",
+    "Official @zephyrlightstick is brushed silver with translucent gear-shaped head glowing electric blue (engraved 'ZEPHYR').",
+    "Cole is locked C09/G2 (handsome muscular 29yo East Asian mechanic, heavy natural grease on white tank, rolled-sleeve dark charcoal work shirt, collarbone hex dog-tag); LIVE Haru Min (Scenes 1 & 4) is locked H16 (shaggy chestnut bob, silver glitter nose band-aid, glossy burnt-orange halter, pleated khaki micro-skirt, combat boots); HOLOGRAM Haru Min (Scene 2–3 recording) wears locked tactical bodysuit ONLY. Cole dynamic: STRESSED, DYNAMICALLY EXPRESSIVE, ULTRA-FOCUSED CHAD (eyes tracking coach, brow straining, clenching/exhaling on beats, glistening sweat — never static poker face, never scared/panicked, never smiling).",
+    "Act color polarity: Scene 1 dark misty steel hangar w/ warm volumetric right-wall shafts & electric-blue lightstick glow; Scene 2-3 dark chiaroscuro + crimson emergency strobes vs. neon lime-green floor underlighting + bubblegum-pink Hologram Haru + electric-cyan/white blade sparks; Scene 4 cooling steam + distant slow-to-fast song breakdown rising into 100% smash-cut chorus outro.",
+    "Audio policy: Native Seedance 2.6 generated audio first (rich diegetic foley + voice direction + Pilot audio_references); ElevenLabs/post only for SUGAR-GEAR OVERDRIVE stems (keep Scene 4 slow-to-fast breakdown) and surgical SFX sweetening. Hard locks on video prompts: 'No background music. No subtitles.'",
+    "Zero nudity or explicit content (Rule 2.6 compliant PG-13 glamour tension only)."
+  ],
+  "voice_strategy": {
+    "source": "Native Seedance 2.6 Pilot voices isolated via Demucs from videos_480p/pilot_scene1_v1.mp4 into clean Haru and Cole audio_references anchors (all 6 ElevenLabs text_to_voice previews rejected by Director).",
+    "haru_anchor": {
+      "local_wav": "audio/voices/haru_pilot_anchor.wav",
+      "local_mp3": "audio/voices/haru_pilot_anchor.mp3",
+      "higgsfield_media_id": "645a67b7-e09f-486a-996f-fddaccea1477",
+      "window_s": [3.10, 5.20]
+    },
+    "cole_anchor": {
+      "local_wav": "audio/voices/cole_pilot_anchor.wav",
+      "local_mp3": "audio/voices/cole_pilot_anchor.mp3",
+      "higgsfield_media_id": "bf86a349-f56f-411a-89e5-01aefe51aa9d",
+      "window_s": [5.55, 8.04]
+    },
+    "cole_delivery_fix": "Fix monotone & rushed pacing: 1 short line per beat with explicit 1.0s physical action pause between sentences; direct as warm, dry, quietly amused baritone (never 'monotone' or 'flat')."
+  },
+  "audio_stems": {
+    "dir": "audio/stems/htdemucs/music__20261219_140800",
+    "vocals": "audio/stems/htdemucs/music__20261219_140800/vocals.wav",
+    "drums": "audio/stems/htdemucs/music__20261219_140800/drums.wav",
+    "bass": "audio/stems/htdemucs/music__20261219_140800/bass.wav",
+    "other": "audio/stems/htdemucs/music__20261219_140800/other.wav"
+  },
+  "previs_assets": {
+    "master_set_script": "previs/master_set.py",
+    "master_set_sheet": "previs/master_set/master_set_contact_sheet.png",
+    "dance_animatic_script": "previs/dance_animatic.py",
+    "dance_animatic_mp4": "previs/dance_animatic/dance_3move_132bpm.mp4",
+    "dance_animatic_media_id": "0ceca3c2-4aed-4732-9054-8c24b9467585"
+  },
+  "locked_chat2_keyframes": {
+    "bay_wide_cole_start_2k": {"path": "stills/keyframes/bay_wide_cole_start_2k.png", "job_id": "e4ff64de-d81a-40b9-84d6-39f8f1981c68"},
+    "cole_cu_01_oh_no_dread_2k": {"path": "stills/keyframes/cole_cu_01_oh_no_dread_2k.png", "job_id": "070f8161-84d8-45d6-aad5-6610c0bf334f"},
+    "cole_cu_02_move1_fingerheart_mortified_v2_2k": {"path": "stills/keyframes/cole_cu_02_move1_fingerheart_mortified_v2_2k.png", "job_id": "d6c260da-38ff-4a1d-8d5d-d89db268f4f6"},
+    "cole_cu_03_move2_cracked_glass_panic_2k": {"path": "stills/keyframes/cole_cu_03_move2_cracked_glass_panic_2k.png", "job_id": "669464dc-4fd7-41e1-9264-d1a9e3802d81"},
+    "cole_cu_04_move3_blown_kiss_wink_agony_2k": {"path": "stills/keyframes/cole_cu_04_move3_blown_kiss_wink_agony_2k.png", "job_id": "45596065-fd9d-49cb-bd7d-356ac49fae49"},
+    "review_sheet": "stills/review_cole_expressions_v2.png"
+  },
+  "genjutsu_dance_poc": {
+    "job_id": "52158643-17b7-4eba-b4b9-184883c24253",
+    "model": "hf_mult_motion_control",
+    "resolution": "480p",
+    "duration_s": 7.0417,
+    "nb_frames": 169,
+    "local_path": "videos_480p/poc_genjutsu_dance_v1.mp4",
+    "strip_path": "videos_480p/poc_genjutsu_dance_scan/strip.png",
+    "gate_r2": "PASS (lighting-audit CLEAN)"
+  },
+  "dance_acting_strategy": {
+    "wide_full_body": "Seedance 2.6 Flash omni_reference native-choreography (start_image + locked stills, ZERO copyrighted video_references due to ip_detected) with dynamic curved camera, unified neon-lime upward underlighting, bubblegum-pink Hologram Haru instructor 1 beat ahead, and live canon headless @haru_mech/@mob behind blast glass. (Genjutsu + Blender mannequin retired.)",
+    "close_ups_kuleshov": "Separate tight Seedance 2.6 close-ups (0.8-1.5s) anchored by locked 2K keyframes of Cole's ultra-focused, sweating, heavy-browed Chad determination (zero fear/panic, zero happy smile).",
+    "dreaded_oh_no_beat": "Hold 3.5s beat (0:41-0:45): eyes dart LEFT (alien ripping mech core) -> RIGHT (cheerful Hologram Haru) -> DOWN (oily fists) -> quiet dry determined line into 4-beat synth riser -> 132 BPM drop.",
+    "scene_4_music": "Keep distant slow-to-fast breakdown pulse from cockpit speakers rising under Haru's final whisper before smash-cut to 100% chorus outro."
+  },
+  "hologram_haru_bodysuit": {
+    "local_path": "stills/locked/haru_hologram_bodysuit.jpg",
+    "higgsfield_media_id": "9aae0419-214a-4721-9c18-4219482d5698",
+    "folder_02_placement_id": "33b5ee3d-e348-4b5d-ad4c-5645d2680e85"
+  },
+  "canon_mech_override": {
+    "empty_cockpit_master_path": "stills/locked/ref_haru_mech_empty_cockpit_canon.png",
+    "empty_cockpit_job_id": "80e84245-79df-4ad6-a05c-c639f281a2a7",
+    "original_cropped_path": "stills/ref_haru_mech_official_canon.png",
+    "original_cropped_media_id": "0e532ff8-37cb-4fce-a66c-c83f8919b056"
+  },
+  "locked_chat2_keyframes_v3": {
+    "bay_wide_neon_lime_v3_2k": {"path": "stills/keyframes/v3_fixes/bay_wide_neon_lime_v3_2k.png", "job_id": "3b7a89af-1c97-45d4-bfd6-cb75fcda7234"},
+    "cole_cu_01_chad_lockin_2k": {"path": "stills/keyframes/v2_neon_lime/cole_cu_01_chad_lockin_2k.png", "job_id": "b3c46b8f-b7db-438f-bfc6-f4c7ef1b0351"},
+    "cole_cu_02_chad_fingerheart_2k": {"path": "stills/keyframes/v2_neon_lime/cole_cu_02_chad_fingerheart_2k.png", "job_id": "cb2e8b5f-f86c-43b7-bd52-82c41b4742b8"},
+    "cole_cu_03_chad_cracked_glass_2k": {"path": "stills/keyframes/v2_neon_lime/cole_cu_03_chad_cracked_glass_2k.png", "job_id": "dbba8ec7-282b-402e-8617-7ec898ed1d2e"},
+    "cole_cu_04_chad_blown_kiss_wink_v3_2k": {"path": "stills/keyframes/v3_fixes/cole_cu_04_chad_blown_kiss_wink_v3_2k.png", "job_id": "e27a25f5-4bcd-4f38-9eb3-2ab693f0c3a7"},
+    "review_sheet": "stills/review_cole_chad_neon_lime_v4.png"
+  },
+  "seedance_dance_poc_v3": {
+    "job_id": "96e15651-f4ae-47c1-a2e0-362fe9542a66",
+    "model": "seedance_2_6_flash",
+    "mode": "omni_reference",
+    "resolution": "720p",
+    "duration_s": 8.0417,
+    "generate_audio": true,
+    "local_path": "videos_480p/poc_seedance_dance_v3.mp4",
+    "strip_path": "videos_480p/poc_seedance_dance_v3_scan/strip.png",
+    "gate_r2": "PASS 11/10 (empty cockpit, bodysuit Hologram Haru, stressed dynamic Chad acting, lighting-audit CLEAN, native AAC stereo)"
+  },
+  "locked_chat2_keyframes_v2_neon_lime": {
+    "bay_wide_neon_lime_2k": {"path": "stills/keyframes/v2_neon_lime/bay_wide_neon_lime_2k.png", "job_id": "63fcd221-37df-49a0-a17c-dfe003a730d6"},
+    "cole_cu_01_chad_lockin_2k": {"path": "stills/keyframes/v2_neon_lime/cole_cu_01_chad_lockin_2k.png", "job_id": "b3c46b8f-b7db-438f-bfc6-f4c7ef1b0351"},
+    "cole_cu_02_chad_fingerheart_2k": {"path": "stills/keyframes/v2_neon_lime/cole_cu_02_chad_fingerheart_2k.png", "job_id": "cb2e8b5f-f86c-43b7-bd52-82c41b4742b8"},
+    "cole_cu_03_chad_cracked_glass_2k": {"path": "stills/keyframes/v2_neon_lime/cole_cu_03_chad_cracked_glass_2k.png", "job_id": "dbba8ec7-282b-402e-8617-7ec898ed1d2e"},
+    "cole_cu_04_chad_blown_kiss_wink_2k": {"path": "stills/keyframes/v2_neon_lime/cole_cu_04_chad_blown_kiss_wink_2k.png", "job_id": "13ca89fc-8094-4787-bc41-ab7274582de8"},
+    "review_sheet": "stills/review_cole_chad_neon_lime_v3.png"
+  },
+  "seedance_dance_poc_v2": {
+    "job_id": "15e5ab07-19c4-420e-afbf-2b7661577f17",
+    "model": "seedance_2_6_flash",
+    "mode": "omni_reference",
+    "resolution": "720p",
+    "duration_s": 8.0417,
+    "generate_audio": true,
+    "local_path": "videos_480p/poc_seedance_dance_v2.mp4",
+    "strip_path": "videos_480p/poc_seedance_dance_v2_scan/strip.png",
+    "gate_r2": "PASS 11/10 (lighting-audit CLEAN, live camera arc + unified lighting + native AAC audio)"
+  },
+  "v02_storyboard_and_locks": {
+    "mech_sync_logic": "Option A: During 0%-95%, @haru_mech mirrors Cole's exact K-pop moves (hip-pop dodge, 360 spin backhand). Synced blown kiss + X cross-arm finisher triggers 99.4% BLADES LIVE twin-blade X-slash w/ heavy viscous purple alien blood.",
+    "draft_model_strategy": "Option A (480p drafts ONLY): kling_4_5_preview 480p (1.0 cr/s, native 44.1kHz stereo audio confirmed via probe 6644a9eb, draft_job_id -> 1080p) + happy_wan_prime 480p (1.5 cr/s) for any extra dialogue-heavy takes needing audio_references.",
+    "kling45_audio_probe": {
+      "job_id": "6644a9eb-6cac-44ea-9f9c-f031e1df0cbf",
+      "path": "videos_480p/probe_kling45_audio.mp4",
+      "has_audio": true,
+      "mean_db": -24.3,
+      "max_db": -5.8,
+      "aspect_gotcha": "Matches start_image aspect ratio; pass 16:9 KF_* storyboard stills for 16:9 video."
+    },
+    "ending_line_override": "After Haru whispers 'Show me how you did that.', Cole gives a dry half-chuckle smirk and says: 'Uhh... no.' -> smash cut to THE FIFTH GEAR outro.",
+    "contact_sheet": "stills/storyboard_v2/storyboard_v2_contact_sheet.png",
+    "keyframes": {
+      "KF_01_S1_wrench_plant": "85a0a65c-08c5-494c-9211-25b20909e8a6",
+      "KF_02_S1_cole_reply": "f27b07bb-18ae-43e0-9a8e-64c867e0f6d6",
+      "KF_03_S1_door_exit": "070ccf90-9925-4a5c-bc9d-0f834bdd7bfb",
+      "KF_04_S2_breach_far": "c8acc254-a2b3-4d46-9b86-852da782fb6d",
+      "KF_05_S2_cole_runs_bay": "b7281999-99fa-4d70-aa27-64fda41046bb",
+      "KF_06_S2_bay_override": "c73e167a-92a9-461f-a167-a3727da880bd",
+      "BAY_WIDE_V3": "3b7a89af-1c97-45d4-bfd6-cb75fcda7234",
+      "KF_07_S3_move1_sync_pose": "0c2e1277-900b-4c48-a8e4-e97f87beb397",
+      "KF_08_S3_mech_hip_dodge": "e38db3fe-bab0-4a95-ab84-c1f1ffbc4d68",
+      "KF_09_S3_mech_spin_knock": "94089066-e3e2-47b6-9e12-9278db91f41a",
+      "KF_10_S3_glass_slam_kiss_duo": "7c1f84be-934d-4948-abda-4ec5d02071d5",
+      "KF_11_S3_cross_arm_blades": "62756253-033e-4cf6-95ec-99db2b9a20ef",
+      "KF_11_S3_cross_arm_blades_v1_archived": "f31c7ba1-69bf-482c-a1f0-d3c46e2a406f",
+      "KF_12_S3_xslash_purple_blood": "b1a30164-bfe1-4488-b0d0-09d39364d505",
+      "KF_12_S3_xslash_purple_blood_v2_archived": "8434fae5-0f53-4da7-9368-f61e3fdb44ff",
+      "KF_12_S3_xslash_purple_blood_v1_archived": "2efa0db6-51a2-4a6b-8448-6c1323b91c32",
+      "KF_13_S4_haru_returns_scale": "fc744acc-9e93-42e5-a66f-3ec90de2c913",
+      "KF_14_S4_two_shot_smirk": "6f0cc23d-a508-41a7-8e17-f9407ce6423f",
+      "KF_15_S4_whisper_uhh_no": "67fe6f9b-8078-42c3-9afb-d85388070260"
+    },
+    "credits_spent_total": 402.68,
+    "credits_remaining": 8192.26,
+    "credits_1080p_spent": 0
+  },
+  "v01_rough_cut": {
+    "cut_path": "review/cuts/cut_v01.mp4",
+    "edl_path": "review/edl.json",
+    "cuts_sheet_path": "review/v01_cuts_scan/cuts_sheet.png",
+    "duration_s": 113.31,
+    "story_s": 106.04,
+    "outro_s": 7.27,
+    "integrated_lufs": -15.9,
+    "lra_lu": 12.6,
+    "true_peak_dbtp": -0.9,
+    "credits_spent_total": 292.18,
+    "credits_remaining": 8302.76,
+    "credits_1080p_spent": 0,
+    "queued_polish_notes": [
+      "HUD banner 'CUSTOM PILOT LOCK BY HARU MIN — BEGIN DANCE SYNCHRONIZATION' sits slightly low over Cole's brow/hair in S2_02–S2_03 (spot_t40s.png, CUT07); shift higher/smaller with dark translucent fill (black@0.65) in v02/Chat 3.",
+      "Run 2-pass loudnorm to -14.0 LUFS / -1.0 dBTP in Chat 3 final master export."
+    ]
+  },
+  "approved_roster": {
+    "haru_min": "Haru Min H16 — warm chestnut shaggy wolf-cut bob, sparkling silver glitter nose band-aid, glossy burnt-orange cropped latex halter top, pleated khaki-tan tactical micro-skirt w/ silver D-ring belt, thin orange right-thigh strap, chunky burnt-orange lace-up combat boots",
+    "cole": "Cole G2 — muscular handsome 29yo East Asian mechanic, short dark hair, properly-worn open dark charcoal work shirt w/ rolled sleeves, heavily greased faded white ribbed tank top, worn steel hex dog-tag on short black cord, oil-smudged hands, charcoal double-knee work pants w/ dusty knees, scuffed black work boots"
+  }
+}

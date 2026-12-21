@@ -1,0 +1,11 @@
+[
+ {
+  "rep": 1,
+  "hit": 4,
+  "file": "hitc4_book-snap.wav",
+  "onset_in_file": 0.0438,
+  "hit_start": 2.4562,
+  "measured_onset_30dB": 2.4998,
+  "measured_onset_20dB": 2.5044,
+  "peak_at": 2.5053,
+  "peak_dbfs": 
