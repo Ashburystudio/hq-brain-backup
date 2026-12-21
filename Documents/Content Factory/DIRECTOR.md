@@ -11,7 +11,7 @@
 
 ## Standardized 8-Stage Cinema Pipeline (Mandatory Order — Every Film)
 
-Follow these 8 stages in strict order on **every** production so quality stays studio-grade and any regression maps to one exact stage. Never skip Stage 4 (`frame-composer` storyboard stills) or Stage 6 (`start_image`/`end_image` chaining + cross-cut audit).
+Follow these 8 stages in strict order on **every** production so quality stays studio-grade and any regression maps to one exact stage. Never skip Stage 4 (`frame-composer` storyboard stills), Stage 6 (`2–5s` single-beat shots + verbatim Global Film DNA Header + `15–20s` vertical-slice proof), or dual audio QA (`ElevenLabs STT` + `earshot`).
 
 | Stage | Objective & Gate | Mandatory / Applicable Cinema Skills & Tools | Hard Rule / Exit Check |
 | :--- | :--- | :--- | :--- |
@@ -19,9 +19,9 @@ Follow these 8 stages in strict order on **every** production so quality stays s
 | **2. Logic & Physics Preflight (`Gate R1`)** | Catch spatial, timeline, scale, motivation, and AI-trap impossibilities before spending credits. | `reality-check` (`preflight-script` + `script-logic-checklist.md`) | `0` P0 logic holes; flag every shot needing `blender-previs`. |
 | **3. Cast, Wardrobe, Locations, 3D Set & Audio Bible** | Lock character turnarounds (`@Elements`), single-state props/mechs, environment anchors, 3D multi-camera set, and complete sound/song blueprint. | `outfit-designer` · `location-prompter` · `image-prompter-2` + `still-design` · `blender-previs` *(required if `>= 3` angles or complex blocking)* · `audio-master` · `song-maker` *(if vocal/action song + BPM map + `demucs` stems)* | Lock all sheets & song/audio plan first; single-state mechs/props only. Use **Blank-Base → Wrapped Geometry Lock** for transforming props/vehicles and **2-Panel Video IDs** (speaking CU + silent turnaround) for photoreal dialogue cast. |
 | **4. Full Storyboard Keyframe Pass *(Mandatory Before Video)*** | Design and generate `2K` still keyframes for **every shot** (section anchors first, then chained companion stills) on one locked 180° spatial map. | `frame-composer` *(value/color script, 180° screen sides, scale lock, anchor chaining, contact-sheet squint test)* · `reality-check` (`extract-stills` + `lighting-audit`) | **Zero video credits** until the full numbered storyboard contact sheet passes camera-logic & Director sign-off. **Image Model Routing:** `Soul 2` (faces/textures) · `Seedream 5.5` (sheets/1-pass edits) · `Nano Banana 3` (multi-ref storyboards) · `GPT Image 2.6` (logos/type). |
-| **5. `480p` Model & Audio Probe** | Verify real model limits, pricing, reference adherence, and native audio on 1 cheap `3–4s` `480p` test clip. | `models_explore` + `estimate_video_cost` · `cinematic-video-director` (`video-prompter-2`) · `ffmpeg-skill` (`ffprobe` / `volumedetect` / ASR) | **Drafts are `480p` ONLY** (`kling_4_5_preview` `1.0 cr/s` w/ `draft_job_id → 1080p`; `happy_wan_prime` `1.5 cr/s` w/ native audio). Never draft at `720p`. |
-| **6. `480p` Chained Drafts & Internal Self-Retake Loop** | Roll continuous scene blocks or strict **`start_image` + `end_image` (`last frame → next shot`)** chained `480p` drafts; self-police up to **3 internal takes per shot**. | `cinematic-video-director` (`video-prompter-2`, exact prompt order + diegetic SFX + voice direction) · `reality-check` **Gate R2** *(per-clip strips **AND** cross-cut `extract-cuts` continuity audit)* · `ffmpeg-skill` *(ASR / `earshot` / `demucs`)* | Reject & re-roll internally (up to 3 attempts). Triage bottom-up via **3-Tier Slop Hierarchy (`Integrity → Logic → Cinema`)**, prefer **0-Variable Batch-and-Splice** when camera/physics work, and escalate drift along the **5-Rung Blocking Ladder** (`floor plan → 2s wide contact shot → @video1 ref → Three.js gray-box → Blender previs`). |
-| **7. Rough-Cut Assembly, Full Song/SFX Mix & `Gate 2` Picture Lock** | Cut via plain-text EDL, mix full song + native audio + SFX + draft HUD/outro, and register the **mixed cut** on the Review Board. | `ops/edl_render.py` · `audio-master` · `ffmpeg-skill` *(mix, vacuum drops, loudness check)* · `ops/review_board.py` *(frame-pinned notes → `map-notes`, Untouched-Shot Law)* | **Always** register the song-mixed cut in `review/notes.json` (never raw silent-music exports). Use **BPM beat-snapped self-scoring cut loops**, **never cut identical shot sizes**, and spend zero `1080p` credits until `GATE 2 APPROVED`. |
+| **5. `480p` Model & Audio Probe** | Verify real model limits, pricing, reference adherence, and native audio on 1 cheap `3–4s` `480p` test clip. Route each beat to the right model (never force one model across the whole film). | `models_explore` + `estimate_video_cost` · `cinematic-video-director` (`video-prompter-2`) · `ffmpeg-skill` (`ffprobe` / `volumedetect`) · `ElevenLabs STT` + `earshot` | **Drafts are `480p` ONLY** (`kling_4_5_preview` `1.0 cr/s` w/ `draft_job_id → 1080p`; `happy_wan_prime` `1.5 cr/s` w/ native audio; `seedance_2_6` / `seedance_2_6_flash` for `@Elements` + `audio_references` acting/dance). **Model-to-Job Routing:** never abandon a model that already proved itself on the PoC. |
+| **6. `480p` Single-Beat Drafts, `15–20s` Vertical Slice & 3-Take Escalation** | Roll short **`2–5s` single-beat** `480p` takes (`1 action + 1 camera move`) with a **verbatim Global Film DNA Header** on every prompt. Prove a **`15–20s` mixed vertical slice (`>= 8/10` trajectory)** with the Director before rolling the full film. | `cinematic-video-director` (`video-prompter-2`) · `reality-check` **Gate R2** *(per-clip strips **AND** cross-cut `extract-cuts`)* · `ElevenLabs speech_to_text` + `earshot` (`timeline` / `critique` / `sheet`) | **Ban cross-pose / cross-angle `end_image` morphs** (`end_image` ONLY for tiny same-angle micro-transitions `<= 3–4s`; otherwise `start_image` only or `omni_reference`). Enforce **3-Take Triage** (`0-Variable Batch-and-Splice` when physics/camera work) + **2-Fail Escalation** (after 2 misses, stop rewriting adjectives → escalate to Blender 5.3.1 blocking, split into shorter angles, or swap models). Triage bottom-up via **3-Tier Slop Hierarchy (`Integrity → Logic → Cinema`)**. |
+| **7. Rough-Cut Assembly, Dual Audio QA & `< 8/10` Hold (`Gate 2`)** | Cut via plain-text EDL, mix full song + native/VO audio + SFX + draft HUD/outro, run mandatory **Dual Audio QA (`ElevenLabs STT` + `earshot`)**, and register the **mixed cut** on the Review Board. | `ops/edl_render.py` · `audio-master` · `ffmpeg-skill` *(mix, vacuum drops, loudness check)* · `ElevenLabs STT` + `earshot` · `ops/review_board.py` (`map-notes`, Untouched-Shot Law) | **Hard stop if audio QA errors** (never ship deaf). Score honestly across 5 pillars (**Visual Unity, Motion Realism, Acting & Audio, Edit Rhythm, Story Clarity**), list top 3 flaws first, ban `"11/10"` hype, and **hold `< 8/10` cuts internally** until fixed. **Zero `1080p` credits** until `GATE 2 APPROVED`. |
 | **8. `1080p` Promotion, Titles, Thumbnail & Final Master (`Gate 3`)** | Upgrade locked EDL keepers only (`<= 3` concurrent), finish audio/grade/titles/outro, inspect cover thumbnail, and archive scratch files. | `kling_4_5_preview` (`draft_job_id → 1080p`) / `happy_wan_prime` (`1080p`) · `audio-master` + `ffmpeg-skill` *(2-pass `-14.0 LUFS` / `<= -1.0 dBTP`)* · `remotion-best-practices` / `motion-design` · `image-prompter-2` + `still-design` *(2K CTR thumbnail)* · `reality-check` final Gate R2 · `ops/archive_project.py` | Apply **Photochemical Finish** (shared DaVinci Resolve `.cube` LUT + Dehancer grain/halation/gate weave), full watch + final Gate R2 pass, and log takeaways in `lessons_learned.md`. |
 
 *(Non-cinema specialty skills such as `remotion-explainer-edit` and `jewelry-photoshoot-prompts` are intentionally excluded from this film pipeline.)*
@@ -81,37 +81,37 @@ Lock elements strictly in this order:
 ---
 
 ## Stage 3 — Video Prompt Order (Mandatory Sequence)
-Write every video prompt in this exact order so models never drop rules:
-1. **Reference Rule & Map:** Route A `@Elements` roles or Route B 6-frame sheet rule + panel map.
-2. **Sequence & Timed Beats:** Split into exact second ranges (`0–3s`, `3–7s`); use unhurried real-time pacing with held beats.
-3. **Look:** Camera system, lens, lighting motivation, palette/banned hues, line/fill/shadow/stock.
-4. **Story Rules:** The short 5–8 rule list from `production_constraints.json`.
-5. **Staging & Physical State:** Who is screen-left/right, how impacts land, and **current physical state in words** (wounds, dirt, wetness, held props—re-state every prompt).
-6. **Camera & Rhythm:** One deliberate camera move per shot matched to one primary action.
-7. **Performance & Dialogue:** Translate emotions into visible eye, breath, hand, and posture beats. Write each spoken line inline on its beat: `[Speaker, voice card, delivery/feeling]: "Line."` **Avoid flattening words like `"calm"` or `"never shouting"`** (they produce dead deliveries).
-8. **Sound & Hard Locks:** Describe SFX by real-world comparison (never generic stock tags). **Forbid music inside takes** (`"No background music."`). Always lock `"No subtitles."` — titles and subtitles go on last in post.
+Write every video prompt in this exact order so models never drop rules (keep **I2V motion text lean at `<= 80–120` words** beyond the header, strictly **`2–5s` single-beat scope: 1 primary action + 1 camera move**):
+1. **Verbatim Global Film DNA Header:** Prepend the **exact same locked block** unchanged to every prompt from Shot 1 to the last shot (camera body, lens family, shutter angle, film stock/grain, color polarity, light ratio, and 5–8 Story Rules) so the whole film shares one world.
+2. **Incoming / Outgoing Continuity Hook + Reference Rule:** State screen-left/right, incoming energy from the prior cut, and Route A `@Elements` roles (or Route B 6-frame sheet rule + panel map).
+3. **Single Timed Beat (`2–5s` max):** One clear physical action + held micro-beat (`0–2s`, `2–4s`). Never cram 4–7 actions into an `8–10s` block, and **ban cross-pose/cross-angle `end_image` morphs** (`end_image` ONLY for tiny same-angle micro-transitions `<= 3–4s`).
+4. **Staging & Physical State:** Who is screen-left/right, how impacts land, and **current physical state in words** (wounds, dirt, wetness, held props—re-state every prompt).
+5. **Camera & Rhythm:** One deliberate camera move matched to the single primary action.
+6. **Performance & Dialogue:** Translate emotions into visible eye, breath, hand, and posture beats. Write each spoken line inline on its beat: `[Speaker, voice card, delivery/feeling]: "Line."` **Avoid flattening words like `"calm"` or `"never shouting"`** (they produce dead deliveries).
+7. **Sound & Hard Locks:** Describe SFX by real-world comparison (never generic stock tags). **Forbid music inside takes** (`"No background music."`). Always lock `"No subtitles."` — titles and subtitles go on last in post.
 
 ---
 
-## Stage 4 — Pilot → Whole-Film Rough Cut → Long Blocks (`Chat 2: 480p Picture Lock`)
+## Stage 4 — Pilot → `15–20s` Vertical-Slice Proof → Full `480p` Rough Cut (`Chat 2: Picture Lock`)
 1. **Pilot First:** Roll 2–3 takes on one key beat to verify reference adherence, cut timing, and voice match. Patch the sheet or prompt template from what you learn.
-2. **Whole-Film Rough Cut (`480p`):** Generate ~3 takes per scene, assemble the **entire film** via `ops/edl_render.py`, and review pacing as a whole film—never clip-by-clip in isolation.
-3. **Merge Into Long Blocks:** Once the beat rhythm works, combine consecutive scenes into longer continuous blocks up to the model's safe duration/prompt cap. Fewer joins preserve wardrobe, lighting, and facial identity.
-4. **Freeze Winners:** Never regenerate a shot the director already approved.
-5. **Edit Triage (Murch's Rule of Six & Kuleshov):** Cut by priority—**Emotion (51%) > Story (23%) > Rhythm (10%) > Eye-trace (7%) > 2D plane (5%) > 3D space (4%)**—never keep an emotionally dead take just because 3D continuity is clean. When AI facial acting warps, use the **Kuleshov Effect**: hold a clean, neutral face and let the adjacent object/reaction cut supply the emotion.
+2. **Mandatory `15–20s` Vertical-Slice Gate (Before Full-Film Spend):** Assemble and mix **one short `15–20s` proof sequence** (video + SFX + music + cuts) showing `8/10+` trajectory and get Director thumbs-up **before** rolling all scenes.
+3. **Whole-Film Rough Cut (`480p`):** Roll ~3 takes per key beat (`2–5s` single-beat shots, routing each beat to the right model). After **2 failed takes**, stop rewriting adjectives and escalate straight to **Blender 5.3.1 blocking**, split into shorter angles, or swap models. Assemble via `ops/edl_render.py` and review pacing as a whole film.
+4. **Keep Clean `2–5s` Kinetic Cuts (No Multi-Beat Morph Blocks):** Only stitch a longer block when it is one continuous single-beat oner (`<= 6–8s`) with zero cross-pose `end_image` morphing.
+5. **Freeze Winners:** Never regenerate a shot the director already approved.
+6. **Edit Triage (Murch's Rule of Six & Kuleshov):** Cut by priority—**Emotion (51%) > Story (23%) > Rhythm (10%) > Eye-trace (7%) > 2D plane (5%) > 3D space (4%)**—never keep an emotionally dead take just because 3D continuity is clean. When AI facial acting warps, use the **Kuleshov Effect**: hold a clean, neutral face and let the adjacent object/reaction cut supply the emotion.
 
 ---
 
-## Stage 5 — Visual QA (`reality-check`) & Blind-Agent Audio QA
+## Stage 5 — Visual QA (`reality-check`), Dual Audio QA & `< 8/10` Hold Gate
 - **Visual QA (Offload raw PNG scans to `flash` subagent):**
   1. Coarse overview sheet → dense frame strips on candidate takes → frame-by-frame strips on fast action, faces, hands, and **bright impact flash frames** (trim flash frames in EDL).
   2. Cut-pair seam sheets (`extract-cuts`) checking last frame before cut vs. first frame after cut.
   3. Run `lighting-audit` and `parked-roi-check`; triage bottom-up (`Integrity → Logic → Cinema`).
-- **Blind-Agent Audio QA (You cannot hear):**
-  1. **Speech Check:** Run ASR (`faster-whisper` via `ffmpeg-skill` or ElevenLabs `speech_to_text`) on every dialogue take and diff against the script to catch missing or garbled lines.
-  2. **Meter Check:** Measure LUFS and true peaks via `ffmpeg-skill` (`-14 LUFS`, `<= -1 dBTP`).
-  3. **Acting & Music-Bleed Check:** Run `py -m earshot` (or an audio-capable model) to catch flat delivery or forbidden baked-in music (strip unwanted music with `py -m demucs` if needed).
-  4. **Mandatory Honesty Note:** Explicitly list **"What I did not check"** on every review-board cut card. The director's ear is final on sound.
+- **Dual Audio QA Gate (Mandatory — Hard Stop If Tools Error; Never Ship Deaf):**
+  1. **Speech Word-Accuracy Check:** Run **ElevenLabs `speech_to_text`** (primary; `faster-whisper` fallback) on every dialogue take and diff word-for-word against the script to catch missing, swallowed, or garbled lines.
+  2. **Acoustic & Music-Bleed Check:** Run **`earshot timeline` / `critique` / `sheet`** (CLAP/AST + spectrogram) to catch flat/robotic delivery, bad sync transients, and forbidden baked-in music (strip unwanted music with `py -m demucs` if needed).
+  3. **Meter Check:** Measure LUFS and true peaks via `ffmpeg-skill` (`-14 LUFS`, `<= -1 dBTP`).
+  4. **Anti-Hype 5-Pillar Honest Scorecard (`< 8/10` Hold):** Before presenting any cut, score honestly across **Visual Unity, Motion Realism, Acting & Audio, Edit Rhythm, and Story Clarity**, list the **top 3 flaws first**, explicitly ban `"11/10"` cheerleading, list **"What I did not check"**, and hold cuts scoring **`< 8/10`** internally for fixes. The director's ear is final on sound.
 
 ---
 
