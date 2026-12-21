@@ -43,6 +43,7 @@ SKIP_DIRS = {
 }
 SECRET_GLOBS = (
     "*oauth*", "*credential*", "*token*", "*secret*", ".env*",
+    "*auth*.json", "*auth*.yaml", "*auth*.yml",
     "*-key", "*.key", "*.pem", "*.p12", "*always-allow*",
     "mcp_config.json", "attachment-names.key", "browser-engine-key",
 )
@@ -69,6 +70,8 @@ SECRET_PATTERNS = [
     ("github_ghp", re.compile(r"ghp_[A-Za-z0-9]{20,}")),
     ("github_pat", re.compile(r"github_pat_[A-Za-z0-9_]{20,}")),
     ("google_api", re.compile(r"AIza[0-9A-Za-z\-_]{30,}")),
+    ("google_oauth_client_id", re.compile(r"[0-9]{8,}-[a-z0-9]+\.apps\.googleusercontent\.com")),
+    ("google_oauth_client_secret", re.compile(r"GOCSPX-[A-Za-z0-9_-]{20,}")),
     ("private_key", re.compile(r"-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----")),
     ("slack_token", re.compile(r"xox[baprs]-[A-Za-z0-9-]{15,}")),
 ]

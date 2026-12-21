@@ -34,6 +34,7 @@ SKIP_DIRS = {
 }
 SECRET_GLOBS = (
     "*oauth*", "*credential*", "*token*", "*secret*", ".env*",
+    "*auth*.json", "*auth*.yaml", "*auth*.yml",
     "*-key", "*.key", "*.pem", "*.p12", "*always-allow*",
     "mcp_config.json", "attachment-names.key", "browser-engine-key",
 )

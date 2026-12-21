@@ -181,7 +181,8 @@
         "mcp(higgsfield/generate_video)",
         "mcp(higgsfield/generate_image)",
         "command(py ops/backup_brain.py)",
-        "command(py ops/github_sync.py --remote https://github.com/Ashburystudio/hq-brain-backup.git)"
+        "command(py ops/github_sync.py --remote https://github.com/Ashburystudio/hq-brain-backup.git)",
+        "command(py ops/github_sync.py --message \"Tighten secret scanner (exclude auth.json + Google OAuth patterns)\")"
       ]
     },
     "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ASK",
