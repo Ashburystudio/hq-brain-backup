@@ -4,9 +4,17 @@
 
 ---
 
-- **Last Model & Timestamp:** Gemini (Antigravity) · `2026-12-21 12:00`
+- **Last Model & Timestamp:** Claude · `2026-12-22 03:46 UTC`
 - **Active Venture / Folder:** `Content Factory` — `C:\Users\Bots\Documents\Content Factory\productions\standalone\the_fifth_gear`
-- **Phase / Gate:** `Chat 2 (480p Picture Lock) — v02 REJECTED (2/10); Handing Off to Claude for v03 Re-Architecture`
+- **Phase / Gate:** `v03 proof slice cut (17.5s), waiting for Robert's score. v02 stays REJECTED (2/10).`
+
+## 0. v03 Status (2026-12-22, read this first)
+- **Completed:** v03 shot plan (`shot_plan_v03.md`, 35 shots). Proof slice of shots 2.8, 2.9, 3.1-3.4: `review/cuts/proof_v03_t2.mp4` (t1 is the earlier mix and grade). Takes in `videos_480p/v03/`. ElevenLabs STT and `earshot` checks passed on t1; t2 changes only the mix and the colour of the last two shots.
+- **Credits:** 43.5 spent on the proof (cap 85.5). Live balance 8,148.76. 0 spent on 1080p.
+- **Locked Decisions:** Drafts use Seedance 2.6 Flash 720p + Kling 4.5 480p (Robert, to save credits; Seedance 2.5 dropped). Whole-film target about 1,200 credits. Cole's line comes before the count-in. Submit by Dec 27.
+- **Higgsfield jobs used:** 2.8 `ef18ad4c-f2cb-49d2-9306-f68e41d749ab`, 2.9 `c160edb7-15a7-44b2-ac60-133d9640065a`, 3.2 `36453984-69b0-43a2-b578-72c77e37fd66`, 3.3 `bfb60d12-2632-419c-aeaf-32591c95b0f8`, 3.4 `e48f33e3-7d39-49c2-aad1-ccb98d2a7bb8`. New stills: hologram count-in `273dd544-5134-45ed-9381-d7407c7ea30b`, mech wake-up `1d8d3cc1-e57f-432d-a61f-19bf4b2efabe`.
+- **earshot:** run one command at a time with `NUMBA_CACHE_DIR` set to a separate folder, or `critique` can crash.
+- **Exact Next Step:** Robert scores the proof. At 8/10 or better, get sign-off for the full draft. Below 8, fix the named shots first. Section 5 below is the older v02 next step.
 
 ## 1. Completed & Locked Assets to KEEP (Do NOT Re-Roll)
 - **Higgsfield Workspace / Project:** Workspace `db6ac05b-c5d3-4803-ae9b-b639b9550623` (`ultra`) · Project `WCC Special · Ash` (`19c996ee-c653-4c6e-ae2c-2aabe211f556`) · Live balance: **`8,192.26 cr`** (`402.68 cr` spent total; **`0.00 cr` `1080p`**).
