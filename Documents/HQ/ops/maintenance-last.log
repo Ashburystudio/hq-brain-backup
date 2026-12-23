@@ -1,14 +1,21 @@
-=== HQ Daily Maintenance @ 2026-12-21 10:07:51 ===
+=== HQ Daily Maintenance @ 2026-12-22 10:19:55 ===
 [prune_old_morning_briefs] deleted=0 (none)
 [backup_brain.py] exit=0
-  [ROTATE] Moved old backup brain-backup-2026-12-18.zip -> _trash/backups-2026-12-21/
-  [OK] Created brain-backup-2026-12-21.zip: 2823 files | 34.12 MB raw -> 12.37 MB zipped
+  [ROTATE] Moved old backup brain-backup-2026-12-19.zip -> _trash/backups-2026-12-22/
+  [OK] Created brain-backup-2026-12-22.zip: 2823 files | 34.16 MB raw -> 12.38 MB zipped
+[github_sync.py] exit=0
+  [SECRET-SKIP] Documents/AI Faceless Youtube/library/sfx/openverse/credits.csv (matched openai_or_sk)
+  [SECRET-SKIP] Documents/AI Faceless Youtube/ops/logs/sound-kit-fill3.txt (matched openai_or_sk)
+  [SECRET-SKIP] dot_claude/skills/real-sfx/library_index.json (matched openai_or_sk)
+  [SYNC] 4 updated | 0 removed in C:\Users\Bots\.hq-github-mirror
+  [COMMIT] [main 02dcb7b] Auto-backup 2026-12-22 10:20 (2819 files)
+  [PUSH] Pushed main -> https://github.com/Ashburystudio/hq-brain-backup.git
 [hq_digest.py] exit=0
-  [OK] Refreshed daily_snapshot.md and dashboard_data.js at 2026-12-21 10:08:20
+  [OK] Refreshed daily_snapshot.md and dashboard_data.js at 2026-12-22 10:20:31
 [graphify_refresh.py] exit=0
-  Mapping 122 files (code + Markdown)...
-    AST cache: 121/122 files served from cache (99%); 1 to extract
+  Mapping 123 files (code + Markdown)...
+    AST cache: 122/123 files served from cache (99%); 1 to extract
     AST extraction: 1/1 uncached files (100%)
-  Done in 4s: 1038 nodes, 1244 edges, 113 communities. Report: graphify-out/GRAPH_REPORT.md (3 KB); index: graphify-out/INDEX.md map + 15 shards (1004 entries)
+  Done in 4s: 1057 nodes, 1292 edges, 115 communities. Report: graphify-out/GRAPH_REPORT.md (3 KB); index: graphify-out/INDEX.md map + 15 shards (1021 entries)
   warning: 2 code file(s) yielded no symbols (0.00 MB) � a data file, or source this extractor models no symbols for: CLAUDE.md, GEMINI.md
-=== Finished @ 2026-12-21 10:08:25 (overall_exit=0) ===
+=== Finished @ 2026-12-22 10:20:35 (overall_exit=0) ===

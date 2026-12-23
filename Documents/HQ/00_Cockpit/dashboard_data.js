@@ -1,5 +1,5 @@
 window.HQ_DATA = {
-  "generated_at": "2026-12-21 10:08:20",
+  "generated_at": "2026-12-22 10:20:31",
   "hq_path": "C:\\Users\\Bots\\OneDrive\\HQ",
   "hq_junction": "C:\\Users\\Bots\\Documents\\HQ",
   "goals": [
@@ -1018,20 +1018,20 @@ window.HQ_DATA = {
       "venture": "Content Factory",
       "path": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\HANDOFF.md",
       "rel_path": "Content Factory\\productions\\standalone\\the_fifth_gear\\HANDOFF.md",
-      "updated": "2026-12-20 15:31",
+      "updated": "2026-12-21 19:45",
       "preview": [
-        "# THE FIFTH GEAR — Cross-LLM Session Baton (`HANDOFF.md`)",
+        "# Project Handoff Baton (`HANDOFF.md`)",
         "> Read `Content Factory/AGENTS.md`, `Content Factory/DIRECTOR.md`, `Content Factory/lessons_learned.md`, plus `STATE.md`, `production_constraints.json`, and `script_v2.md` in this folder before touching any files.",
-        "## 1. Last Model & Timestamp",
-        "- **Model:** Gemini Neon (High) / Antigravity",
-        "- **Updated:** `2026-12-20T15:31:00-08:00`",
-        "## 2. Completed",
-        "- **HQ 1-Master Skill Sync & OneDrive Backup:** Synced all **26** skills (`431` files) byte-identically to `C:\\Users\\Bots\\.claude\\skills\\`, `Ashbury Studios`, `AI Faceless Youtube`, Antigravity, and `OneDrive\\HQ\\04_Skills_Master` (`0 drifted/missing`). Built `OneDrive\\HQ\\99_Backups\\brain-backup-2026-12-20.zip` covering HQ + all 8 sibling folders (incl. `Content Factory`).",
-        "- **Sealed Overlook Glass Fixed:** `KF_11` v2 (`62756253`) & `KF_12` v3 (`b1a30164`) verified with 100% solid cracked blast glass + wrist-mounted dual blades.",
-        "- **10/10 Chained `480p` Draft Blocks (`kling_4_5_preview`, `draft: true`, `0` `1080p` credits):** Rolled Waves 1 & 2, caught `B2_S1_exit` v1 (`452d17a6`) ghost dissolve internally and re-rolled `B2_S1_exit_v2` (`e6d9eb68`, clean walk inside real `EXIT` door + door slides shut), trimmed `B8` end to frame `178` (`7.42s`) removing `F12` snap-back.",
-        "- **Full-Song `cut_v02.mp4` Built, Verified & Registered on Review Board:** `848×480`, `24 fps`, `92.69s` (`85.42s` story + `7.27s` smash outro), `-13.8 LUFS` / `-0.6 dBFS`, exact PCM-mixed `132 BPM` `SUGAR-GEAR OVERDRIVE` song (fixed silent-outro FFmpeg bug — verified live `-17.7 dB` outro!), fixed `y=10` HUD banner w/ dark scrim, registered at top of `review/notes.json`.",
-        "- **Live Balance:** `8,192.26 cr` (`ultra` · `402.68 cr` total spent · `0.00 cr` `1080p`).",
-        "## 3. Locked Decisions"
+        "---",
+        "- **Last Model & Timestamp:** Claude · `2026-12-22 03:46 UTC`",
+        "- **Active Venture / Folder:** `Content Factory` — `C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear`",
+        "- **Phase / Gate:** `v03 proof slice cut (17.5s), waiting for Robert's score. v02 stays REJECTED (2/10).`",
+        "## 0. v03 Status (2026-12-22, read this first)",
+        "- **Completed:** v03 shot plan (`shot_plan_v03.md`, 35 shots). Proof slice of shots 2.8, 2.9, 3.1-3.4: `review/cuts/proof_v03_t2.mp4` (t1 is the earlier mix and grade). Takes in `videos_480p/v03/`. ElevenLabs STT and `earshot` checks passed on t1; t2 changes only the mix and the colour of the last two shots.",
+        "- **Credits:** 43.5 spent on the proof (cap 85.5). Live balance 8,148.76. 0 spent on 1080p.",
+        "- **Locked Decisions:** Drafts use Seedance 2.6 Flash 720p + Kling 4.5 480p (Robert, to save credits; Seedance 2.5 dropped). Whole-film target about 1,200 credits. Cole's line comes before the count-in. Submit by Dec 27.",
+        "- **Higgsfield jobs used:** 2.8 `ef18ad4c-f2cb-49d2-9306-f68e41d749ab`, 2.9 `c160edb7-15a7-44b2-ac60-133d9640065a`, 3.2 `36453984-69b0-43a2-b578-72c77e37fd66`, 3.3 `bfb60d12-2632-419c-aeaf-32591c95b0f8`, 3.4 `e48f33e3-7d39-49c2-aad1-ccb98d2a7bb8`. New stills: hologram count-in `273dd544-5134-45ed-9381-d7407c7ea30b`, mech wake-up `1d8d3cc1-e57f-432d-a61f-19bf4b2efabe`.",
+        "- **earshot:** run one command at a time with `NUMBA_CACHE_DIR` set to a separate folder, or `critique` can crash."
       ]
     }
   ],
@@ -1666,19 +1666,19 @@ window.HQ_DATA = {
   },
   "backups": [
     {
+      "name": "brain-backup-2026-12-22.zip",
+      "size_mb": 12.38,
+      "updated": "2026-12-22 10:20"
+    },
+    {
       "name": "brain-backup-2026-12-21.zip",
-      "size_mb": 12.37,
-      "updated": "2026-12-21 10:08"
+      "size_mb": 12.38,
+      "updated": "2026-12-21 13:12"
     },
     {
       "name": "brain-backup-2026-12-20.zip",
       "size_mb": 12.37,
       "updated": "2026-12-20 15:32"
-    },
-    {
-      "name": "brain-backup-2026-12-19.zip",
-      "size_mb": 10.14,
-      "updated": "2026-12-19 08:30"
     }
   ],
   "training": {

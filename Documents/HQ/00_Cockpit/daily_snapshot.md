@@ -1,5 +1,5 @@
 # HQ Daily Snapshot
-- **Generated:** `2026-12-21 10:08:20`
+- **Generated:** `2026-12-22 10:20:31`
 - **Workspace:** `C:\Users\Bots\OneDrive\HQ` (junction: `C:\Users\Bots\Documents\HQ`)
 - **Today's Brief:** `00_Cockpit/TODAY.md` (4 archived brief(s))
 
@@ -29,7 +29,7 @@
 
 ## 4. Active Project Batons (`HANDOFF.md`)
 - **red** (Content Factory, updated 2026-12-12 13:48): `C:\Users\Bots\Documents\Content Factory\productions\standalone\red\HANDOFF.md`
-- **the_fifth_gear** (Content Factory, updated 2026-12-20 15:31): `C:\Users\Bots\Documents\Content Factory\productions\standalone\the_fifth_gear\HANDOFF.md`
+- **the_fifth_gear** (Content Factory, updated 2026-12-21 19:45): `C:\Users\Bots\Documents\Content Factory\productions\standalone\the_fifth_gear\HANDOFF.md`
 
 ## 5. Latest Scout Outputs
 - **AI Radar (Digests):** `2026-12-09-pulse.md` (2026-12-09 20:10) — AI Radar Breaking & GitHub Pulse — 2026-12-09
