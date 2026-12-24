@@ -1,0 +1,30 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "gift-film-shop",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8123",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:/Users/Bots/Documents/Content Factory/productions/standalone/gift_film_shop"
+      ],
+      "port": 8123
+    },
+    {
+      "name": "fifth-gear-review-board",
+      "runtimeExecutable": "py",
+      "runtimeArgs": [
+        "C:/Users/Bots/Documents/Content Factory/ops/review_board.py",
+        "C:/Users/Bots/Documents/Content Factory/productions/standalone/the_fifth_gear",
+        "--port",
+        "8765"
+      ],
+      "port": 8765
+    }
+  ]
+}

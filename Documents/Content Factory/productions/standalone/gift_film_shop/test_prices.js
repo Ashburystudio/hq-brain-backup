@@ -1,0 +1,2 @@
+const vm=require('vm'),a=require('assert'),c=vm.createContext({});vm.runInContext(require('fs').readFileSync(__dirname+'/prices.js','utf8')+';this.t=total',c);
+a.equal(c.t('short',[]),49);a.equal(c.t('long',['song','book','letter']),124);a.equal(c.t('long',['song','book','letter','audio']),136);a.equal(c.t('medium',['song','song']),86);a.throws(()=>c.t('free',[]));a.throws(()=>c.t('short',['x']));console.log('prices OK');

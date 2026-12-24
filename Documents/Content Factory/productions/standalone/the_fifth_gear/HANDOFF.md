@@ -4,11 +4,63 @@
 
 ---
 
-- **Last Model & Timestamp:** Claude · `2026-12-22 03:46 UTC`
+- **Last Model & Timestamp:** Claude · `2026-12-23 23:40 UTC`
 - **Active Venture / Folder:** `Content Factory` — `C:\Users\Bots\Documents\Content Factory\productions\standalone\the_fifth_gear`
-- **Phase / Gate:** `v03 proof slice cut (17.5s), waiting for Robert's score. v02 stays REJECTED (2/10).`
+- **Phase / Gate:** `v04 proof cut (19.2s), waiting for Robert's score. v03 proof not cohesive (Robert). v02 stays REJECTED (2/10).`
 
-## 0. v03 Status (2026-12-22, read this first)
+## 00000. v07 Proof Status (2026-12-23, read this first; supersedes the next steps below)
+
+- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-23.
+- **Completed:** 27.6s, 26-segment proof `review/cuts/proof_v07_t1.mp4`, on the Review Board as cut `v07`. Built by `previs/build_v07_proof.py` (red light LUT, sync meter and sound are all in that script). New takes in `videos_480p/v07/`, stills in `stills/v07/`; the rest reuses v06/v05/v04 takes.
+- **Locked Decisions (Robert's v06 notes):** red emergency light in every hangar scene; Cole never leaves the ring; the alien stays visible on the glass until it leaps; sync must be shown succeeding (meter 42 > 78 > 99.4%, SYNC LOCKED) before the kill; Cole makes the slash, then the mech makes the same slash.
+- **What works:** monsters attack properly only when large in the foreground (shoot from outside the glass, dancers small behind it). Seedance refused the S10 arm cross with a copyright flag (not charged); Kling made it from the same still.
+- **Takes used (Higgsfield):** S09 `e8b222c8-3ee1-4879-aa54-ee841b056ca1`, S09b `d2bc43a3-39c7-4272-b973-3625ce68b4ab`, S10 `00eacdb9-66ed-417b-b90e-23e734bf9b1c`, S10b/S10c `30ec02db-1e25-442b-9a4f-76e8ea24f4b2`, S12a `5649da79-bf44-456f-b066-b905db410ed8`, S13 `7077a51e-96d4-4aad-8ae3-37ad497fcf23`.
+- **Checks:** Cole's line and one clean count found by faster-whisper, -13.7 LUFS, no black frames, only the planned 0.3s dropout before the kill. ElevenLabs STT NOT run. Not watched in playback.
+- **Credits:** 35.25 of the 60 cap spent; live balance 6,993.28. 0 on 1080p.
+- **Exact Next Step:** read Robert's v07 notes from the Review Board. At 8/10 or better, plan the rest of the film the same way.
+
+## 0000. v06 Proof Status (2026-12-23, read this first; supersedes the next step in section 000)
+
+- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-23.
+- **Completed:** 25.8s, 22-cut proof `review/cuts/proof_v06_t1.mp4`, on the Review Board as cut `v06`. Built by `previs/build_v06_proof.py`; new takes in `videos_480p/v06/`, stills in `stills/v06/` (`_rejected_*` are old versions). S05, S09, S10, S11, S13 kept from `v05/`, S06 from `v04/`.
+- **Locked Decisions (Robert's v05 notes):** alien small and always actively destroying, never idling in a background; Haru lip-synced at normal speed; dance feminine, cheesy, embarrassing (no punches); Cole, Haru and mech must visibly do the same move together; no teleporting, show how the alien gets from place to place.
+- **What works:** large foreground figures dance, tiny figures in the window stay still, so crop them out or shoot from inside the bay. Take Haru's own generated voice instead of matching her to the song. Penguin-hands hip wiggle and flower-under-chin are the funniest moves so far.
+- **Takes used (Higgsfield):** S00 `ebf7a28f-4f43-4f0b-a3dc-6429b8836980`, S01 `1d280627-2f03-492b-8070-f3a633f116a1`, S02 `faffd250-dbbe-4b36-8358-a3a36dbb53a4`, S03a `2f229096-e3ea-40eb-a15c-65e8fb1fe653`, S03b `b9d400f3-46c7-4312-980c-0cba244e0b4d`, S04a `612486a7-de39-4a5d-ad97-963a8bb6104e`, S04b `82a6933b-537a-47a7-8441-6bf691a100c3`, S07 `154273bf-dc00-462a-bd2e-2903f0e107c2`, S08 `361418a2-dfcd-4858-96f5-29004ec029ba`, S08b `a5062324-1372-4475-8d5c-10f9f3176fe9`, S11b `b354667a-f38a-4c03-a203-4059a4d85936`, S12 `3abee2d3-9165-4eb4-9b2c-b61858b8f325`.
+- **Checks:** Cole's line and Haru's count found by faster-whisper, -13.6 LUFS, no black frames or silences, earshot timeline run. ElevenLabs STT NOT run. Not watched in playback.
+- **Credits:** 71.25 of the 90 cap spent; live balance 7,028.53. 0 on 1080p.
+- **Robert's v06 score: 5/10, "much better again but needs work", 6 notes** (on the Review Board, cut `v06`): red emergency light in every hangar scene; "five" is heard twice (cause: S02a runs 0.9s and catches the start of the next word, end it by 0.6s into the take); Cole must stay on the ring dancing, never standing at the window; the alien must stay visible on the glass during the arm cross; hangar windows still read as broken; show a clear moment where the sync succeeds and Cole gets full-power control, and show Cole doing the same slash as the mech.
+- **Exact Next Step:** v07 fix plan was put to Robert in chat; it needs a credit cap approved before generating. A free red grade on neutral pixels was tested on stills and works (protect purple blood, green bay, cyan blades).
+
+## 000. v05 Proof Status (2026-12-23, read this first; supersedes the v05 plan and next step in section 00)
+
+- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-23.
+- **Completed:** 21.6s proof `review/cuts/proof_v05_t1.mp4`, on the Review Board as cut `v05`. Built by `previs/build_v05_proof.py`; takes in `videos_480p/v05/` (S04, S06, S08 kept from `v04/`); stills in `stills/v05/` (`_rejected_*` are old versions).
+- **Locked Decisions (Robert's v04 notes):** see the 4/10 bullet in section 00.
+- **What works:** new masters bay `7d05f4f3-b4de-4b1a-a43e-2024f514301b` and hangar `852e1d2a-a6ba-4e24-8f56-d90a8459a6d0` keep alien and mech apart. Dance shots must start from a relaxed standing still, not a posed one (posed stills stayed stiff in 3 takes).
+- **Takes used (Higgsfield):** S01 `9211917b-e20b-4ff6-a863-d9d75045267a`, S02 `d54ccc73-c826-4577-8282-b25703a47975` (slowed 1.3x to match the sung count), S03 `674f6ac7-c185-4e4d-913d-8c48e07e0d67`, S05 `f1c2da12-e681-49a8-9588-fa2093da598a`, S07 `c08eef46-6dad-4e4a-8a9b-2e4e4c27ff69`, S09 `85ed8b87-c208-446b-bff6-20fc1f27a92f`, S10 `3225ab85-257f-40a1-8f6d-b9d5dd2122b9`, S11 `868111f1-e8d7-4893-bde9-396da11b6ad9`, S12 `9d44b308-d395-4cdc-84f6-613fead4b7f4`, S13 `9ae2bdd2-6111-45da-b9e9-8d515904a993`.
+- **Checks:** Cole's line word-accurate (faster-whisper), -13.7 LUFS, no silences or black frames, earshot timeline run. ElevenLabs STT NOT run. Not watched in playback.
+- **Credits:** 66.75 of the 100 cap spent; live balance 7,099.78. 0 on 1080p. The earlier 319-credit drop was other work on the account (mostly Kling 3.0 Turbo jobs, evening of 2026-12-23), not this film.
+- **Robert's v05 verdict: needs work, 6 notes** (on the Review Board, cut `v05`): alien too big and barely moving in the bay shots; Haru's count-in not lip-synced and laggy (cause: the 1.3x slowdown, do not slow her again); dance reads as punches, must be feminine, cheesy and embarrassing so Cole looks goofy; Cole and Haru must visibly do the hip pop at the same time as the mech; alien teleports from being knocked away to Cole's window.
+- **Exact Next Step:** v06 fix plan was put to Robert in chat; it needs a credit cap approved before generating. (Superseded: read the v05 notes.) At 8/10 or better, plan the rest of the film the same way.
+
+## 00. v04 Proof Status (2026-12-23, read this first)
+
+- **Review Board:** v04 is registered as cut `v04` (`review/cuts/cut_v04.manifest.json`). Robert leaves timed notes at http://localhost:8765 (`py ops/review_board.py <project_dir>`; launch.json name `fifth-gear-review-board`). Read them all with `py ops/edl_render.py map-notes <project_dir> --cut v04 --unresolved-only --markdown`, then fix in one batch. Register every new cut there.
+- **Completed:** 19.2s fight/dance proof `review/cuts/proof_v04_t1.mp4` (12 cuts on the 132 BPM grid). Built by `previs/build_v04_proof.py`; takes in `videos_480p/v04/`; stills in `stills/v04/` (`_rejected_*` are old versions; `storyboard_v04.jpg` predates the still fixes).
+- **Why v04:** Robert said v03 doesn't look cohesive. All shots come from two master images (bay and hangar), and each Cole move is followed by the mech doing the same move.
+- **Locked Decisions (Robert):** Keep cuts short. Big camera moves, varied angles, fast exciting motion to match the song. The laid-out process may be skipped where it gets in the way, but never edited.
+- **Song edit (Claude's choice, not yet approved):** proof uses count-in, then the "pop it left", "spin it like a cutie" and "give a little kiss" lines so lyrics match the moves. It skips the chorus opening. Drums added under the count-in.
+- **Takes used (Higgsfield):** S01 `0163ab74-dc7d-44c3-9253-207879e94d3c`, S02 `8398984a-5b75-44da-8bce-54303f0d5fda`, S03 `848c0885-f464-4a89-94ee-1775301823b5` + `43a35cae-84be-483e-8140-91e68498bd60`, S04 `6ffb4e94-4b43-4278-9330-77e8725f344e`, S05 `66fbe59d-fbdd-4891-b228-213c83e15f7a`, S06 `554e8f8f-d1a4-4e37-8394-3146acce3213`, S07 `514d281c-1de0-4e13-8eb3-d47416d54064`, S08 `9ed4d86e-e882-41ca-be9b-255a2936268d`, S09 `1abe6c94-e7f5-4cd7-ab7e-52b32e9e3144`, S10 `1e23304f-3726-41c4-8359-551c2a0f6e21`, S11 `935f7ffc-336c-40f8-a9b9-c74bf3da1837`.
+- **Masters:** bay `3b7a89af-1c97-45d4-bfd6-cb75fcda7234`, hangar `06c75320-9b15-4faa-b867-c70b229cf429`.
+- **Checks:** Cole's line word-accurate (faster-whisper), no silences or black frames, peak -1.3 dBFS. ElevenLabs STT and earshot NOT run on v04. Claude's own score 7/10 from frames, not playback.
+- **Known flaws:** Cole's hip pop is the weakest move (S03, 2 takes used); hologram nose band-aid still reads as glitter; alien looks smaller when it hits the glass.
+- **Credits:** 87.75 of the 90 cap spent; live balance 7,485.57. 0 spent on 1080p.
+- **Robert's v04 score: 4/10, needs work (2026-12-23).** Notes are on the Review Board. Locked from them: alien and mech must read as two separate things; alien stays one size and is destroying things and going for the mech's center; no broken glass in the hangar; the green bay stays level and high on the wall; finger hearts are OUT (Cole and mech); the glass splat and slide is OUT; the dancing is the only joke, the fight is serious; Cole and the building are in real danger; the mech must gruesomely kill the alien with its blades.
+- **Proposed v05 (NOT approved, cap 100 credits):** redo S01, S02, S03, S05, S07; keep S04, S06, S08; replace S09-S11 with alien attacking the glass, Cole and hologram crossing arms, mech crossing arms as blades snap out, X-slash with purple blood, halves hitting the floor.
+- **Credits:** live balance read 7,166.53 on 2026-12-23, 319.04 lower than the 7,485.57 logged after v04. This session generated nothing in between; cause not checked.
+- **Exact Next Step:** get Robert's OK on the v05 plan and cap, then stills first.
+
+## 0. v03 Status (2026-12-22, superseded by v04 above)
 - **Completed:** v03 shot plan (`shot_plan_v03.md`, 35 shots). Proof slice of shots 2.8, 2.9, 3.1-3.4: `review/cuts/proof_v03_t2.mp4` (t1 is the earlier mix and grade). Takes in `videos_480p/v03/`. ElevenLabs STT and `earshot` checks passed on t1; t2 changes only the mix and the colour of the last two shots.
 - **Credits:** 43.5 spent on the proof (cap 85.5). Live balance 8,148.76. 0 spent on 1080p.
 - **Locked Decisions:** Drafts use Seedance 2.6 Flash 720p + Kling 4.5 480p (Robert, to save credits; Seedance 2.5 dropped). Whole-film target about 1,200 credits. Cole's line comes before the count-in. Submit by Dec 27.

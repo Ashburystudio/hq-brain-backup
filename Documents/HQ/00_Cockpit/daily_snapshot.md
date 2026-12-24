@@ -1,5 +1,5 @@
 # HQ Daily Snapshot
-- **Generated:** `2026-12-22 10:20:31`
+- **Generated:** `2026-12-23 22:39:40`
 - **Workspace:** `C:\Users\Bots\OneDrive\HQ` (junction: `C:\Users\Bots\Documents\HQ`)
 - **Today's Brief:** `00_Cockpit/TODAY.md` (4 archived brief(s))
 
@@ -8,11 +8,11 @@
 - **NS-FILM** [North Star] (High, 10%, due 2030-12-31): Become a top global AI filmmaker/producer (20-30s/series, 1-7m, 10-20m, 20m+)
 - **NS-INT** [Internal Mastery] (High, 5%, due 2030-12-31): Become the man worthy of $10M/mo & master required skills
 - **G-001** [Scale Ladder] (High, 0%, due 2027-02-14): Valentine's Cash Sprint: Make $10k with <= $1k personal seed spend
-- **G-001a** [Scale Ladder] (High, 15%, due 2026-12-26): Lock Option A (Ashbury Zero-Shoot Ad Refresh) + Christmas cartoon dry run
+- **G-SHOP-01** [Content Factory & Shop] (High, 35%, due 2027-01-14): Launch Year-Round Automated AI Holiday & Occasion Video Shop (Painted Story Films - #1 Priority)
+- **G-001a** [Scale Ladder] (High, 50%, due 2026-12-26): Lock Option A (Ashbury Zero-Shoot Ad Refresh) offer
 - **G-001b** [Ashbury & Business] (High, 10%, due 2027-01-12): Close 1 paid Ashbury Zero-Shoot 14-Day DTC Ad Refresh client ($1.5k-$3.5k+)
-- **G-001c** [Ashbury & Business] (High, 0%, due 2027-02-14): Valentine's Personalized AI Movie Funnel ($49-$59 + digital order bumps)
 - **G-FILM-01** [AI Filmmaking] (Medium, 10%, due 2027-02-28): Produce next flagship AI short/series applying RED lessons & Cinema Lab craft
-- **G-FILM-02** [AI Filmmaking] (High, 25%, due 2027-01-07): Always compete in >= 1 AI filmmaking contest (Active: Zephyr Dec 28 -> Chroma S2 Jan 7)
+- **G-FILM-02** [AI Filmmaking] (High, 25%, due 2027-01-07): Always compete in >= 1 AI filmmaking contest (Active: Zephyr Dec 28 -> Arena Zero Jan 6 -> Chroma S2 Jan 7)
 - **G-CAREER-01** [AI Career & Contracts] (High, 15%, due 2027-03-28): Land high-pay AI Filmmaker/Creative role or contract (OpenAI, Genre.AI, etc.)
 - **G-CLONE-01** [AI Avatar & Social] (High, 15%, due 2027-02-15): AI Avatar/Clone for near-autopilot social growth (weekly batch approval)
 - **G-002** [Scale Ladder] (High, 0%, due 2027-03-31): Reach $5k/month repeatable net revenue floor
@@ -28,8 +28,9 @@
 - Inbox is clear.
 
 ## 4. Active Project Batons (`HANDOFF.md`)
+- **christmas_gift_test** (Content Factory, updated 2026-12-23 13:44): `C:\Users\Bots\Documents\Content Factory\productions\standalone\christmas_gift_test\HANDOFF.md`
 - **red** (Content Factory, updated 2026-12-12 13:48): `C:\Users\Bots\Documents\Content Factory\productions\standalone\red\HANDOFF.md`
-- **the_fifth_gear** (Content Factory, updated 2026-12-21 19:45): `C:\Users\Bots\Documents\Content Factory\productions\standalone\the_fifth_gear\HANDOFF.md`
+- **the_fifth_gear** (Content Factory, updated 2026-12-23 22:32): `C:\Users\Bots\Documents\Content Factory\productions\standalone\the_fifth_gear\HANDOFF.md`
 
 ## 5. Latest Scout Outputs
 - **AI Radar (Digests):** `2026-12-09-pulse.md` (2026-12-09 20:10) — AI Radar Breaking & GitHub Pulse — 2026-12-09

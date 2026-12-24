@@ -1,5 +1,5 @@
 window.HQ_DATA = {
-  "generated_at": "2026-12-22 10:20:31",
+  "generated_at": "2026-12-23 22:39:40",
   "hq_path": "C:\\Users\\Bots\\OneDrive\\HQ",
   "hq_junction": "C:\\Users\\Bots\\Documents\\HQ",
   "goals": [
@@ -76,16 +76,28 @@ window.HQ_DATA = {
       "notes": "Dual-track: Jan B2B seed + Feb 14 seasonal spike (replaces Easter goal)"
     },
     {
+      "id": "G-SHOP-01",
+      "title": "Launch Year-Round Automated AI Holiday & Occasion Video Shop (Painted Story Films - #1 Priority)",
+      "venture": "Content Factory & Shop",
+      "status": "Active",
+      "priority": "High",
+      "target_date": "2027-01-14",
+      "progress_pct": "35",
+      "metric": "Live unattended shop taking orders by Jan 10-14 (all-year seasonal themes; $500k long-term profit goal)",
+      "owner": "Robert & HQ",
+      "notes": "Replaces & expands G-001c; #1 business priority above G-001b. Quality gate passed 2026-12-23 (4 approved films). Runware+Claude+ElevenLabs fully passive pipeline; see 03_Handoffs/valentines_film_handoff.md"
+    },
+    {
       "id": "G-001a",
-      "title": "Lock Option A (Ashbury Zero-Shoot Ad Refresh) + Christmas cartoon dry run",
+      "title": "Lock Option A (Ashbury Zero-Shoot Ad Refresh) offer",
       "venture": "Scale Ladder",
       "status": "Active",
       "priority": "High",
       "target_date": "2026-12-26",
-      "progress_pct": "15",
-      "metric": "Option A $1500 pilot offer + 1 automated 60s ffmpeg dry run",
+      "progress_pct": "50",
+      "metric": "Option A $1500 pilot offer locked (Christmas cartoon dry run completed 2026-12-23)",
       "owner": "Robert",
-      "notes": "Zero-risk fictional concept reel, Permission-First outreach, owned-product Phone->Film proof & Client Ad Log from Client #1"
+      "notes": "Christmas cartoon dry run graduated to G-SHOP-01; zero-risk fictional concept reel, Permission-First outreach, owned-product Phone->Film proof & Client Ad Log from Client #1"
     },
     {
       "id": "G-001b",
@@ -97,19 +109,7 @@ window.HQ_DATA = {
       "progress_pct": "10",
       "metric": "1 paid client closed ($1500 pilot / $3.5k+ retainer)",
       "owner": "Robert & Business Team",
-      "notes": "Generates risk-free seed cash for Valentine's paid ads (25-30/wk batch + Peel-Off partner track)"
-    },
-    {
-      "id": "G-001c",
-      "title": "Valentine's Personalized AI Movie Funnel ($49-$59 + digital order bumps)",
-      "venture": "Ashbury & Business",
-      "status": "Active",
-      "priority": "High",
-      "target_date": "2027-02-14",
-      "progress_pct": "0",
-      "metric": "Automated 60s cartoon funnel live & scaling by Feb 8-14",
-      "owner": "Robert & Studio",
-      "notes": "Quiz -> Watermarked Poster -> Express Checkout + P-009 Rush/4K bumps; Offer->Headline->Visual->UX split tests"
+      "notes": "#2 business priority (behind G-SHOP-01); generates risk-free seed cash for paid ads (25-30/wk batch + Peel-Off partner track)"
     },
     {
       "id": "G-FILM-01",
@@ -125,7 +125,7 @@ window.HQ_DATA = {
     },
     {
       "id": "G-FILM-02",
-      "title": "Always compete in >= 1 AI filmmaking contest (Active: Zephyr Dec 28 -> Chroma S2 Jan 7)",
+      "title": "Always compete in >= 1 AI filmmaking contest (Active: Zephyr Dec 28 -> Arena Zero Jan 6 -> Chroma S2 Jan 7)",
       "venture": "AI Filmmaking",
       "status": "Active",
       "priority": "High",
@@ -133,7 +133,7 @@ window.HQ_DATA = {
       "progress_pct": "25",
       "metric": ">=1 active contest entry at all times",
       "owner": "Robert & HQ Contest Radar",
-      "notes": "STAGE 1 (Dec 18-26, due Dec 28 8:59 AM PST): Higgsfield WCC Special: Zephyr (500k credits, 60-90s testing P-024 flow). STAGE 2 (Dec 27-Jan 7, due Jan 7 11:45 PM PT): Chroma Awards S2 ($450k+ cash, original IP + ElevenLabs; verify Jan 7 vs Jan 1 cutoff & rights on chromaawards.com)"
+      "notes": "STAGE 1: Zephyr Dec 28 8:59 AM PST (500k credits); STAGE 2: Higgsfield Arena Zero Jan 6 22:00 UTC / 2:00 PM PST ($50k Grand Prix + 300k credits 1st-3rd, Arena Zero Cinema Studio assets, Higgsfield IP); STAGE 3: Chroma Awards S2 Jan 7 11:45 PM PT ($450k+ cash, original IP e.g. 30-45s spec ad + ElevenLabs; verify Jan 7 vs Jan 1 & rights)"
     },
     {
       "id": "G-CAREER-01",
@@ -244,7 +244,7 @@ window.HQ_DATA = {
       "notes": "Parked until after G-001 Valentine's sprint / first retainer cash clears"
     }
   ],
-  "goals_active_md": "# Active Goals & Scale Ladder\n\nKeep North Star goals visible every day, break them down into smaller sequential rungs, and log post-mortems in `00_Cockpit/post_mortems/` as milestones finish or pivot.\n\n---\n\n## North Star Goals (Always Front-of-Mind)\n- [ ] **NS-EXT** Reach **\\$10,000,000/month net revenue for 12 consecutive months**, ultimately working **≤ 4 hours/day** (build phase allows long days; path adapts to highest-leverage opportunities)\n- [ ] **NS-FILM** Become one of the world's top AI filmmakers / creative producers across **20–30s shorts (including 10–90 episode series), 1–7 min short films/stories, 10–20 min films, and 20+ min films** — combining creative mastery & joy with strong monetization while pivoting into even higher-ROI opportunities whenever they win on cash flow\n- [ ] **NS-INT** Become the man worthy of earning **\\$10,000,000/month** — mastering the discipline, judgment, sales/offer craft, leverage systems, and leadership required to acquire and hold that level effortlessly\n\n---\n\n## Scale Ladder (Rung-by-Rung Milestones)\n- **Dual-Track Revenue Mandate:** Target **high-ROI seasonal & money-spike opportunities** (Valentine's, Mother's Day, Father's Day, Anniversaries, etc.) equally alongside **MRR (`G-002`)** so lump-sum spikes and recurring cash flow compound together.\n- [ ] **G-001 (Active Sprint — Before Valentine's Day `2027-02-14`, 59 days):** Make **\\$10,000** while spending **≤ \\$1,000 max** personal seed capital *(replaces Easter goal)*\n- [ ] **G-002 (Active Floor — Q1 `2027-03-31`):** Reach **\\$5,000/month** repeatable net revenue\n- *Queued Future Rungs (unlock sequentially):* `\\$10k/mo` → `\\$25k/mo` → `\\$100k/mo` → `\\$250k/mo` → `\\$500k/mo` → `\\$1M/mo` → `\\$10M/mo × 12 mos (≤ 4 hrs/day)`\n\n---\n\n## Current Sub-Goals Driving `G-001`, `G-002`, `NS-FILM` & Social Growth\n- [ ] **G-001a (Offer + Automated Pipeline Dry Run, due `2026-12-26`):** Lock **Option A: Ashbury Zero-Shoot 14-Day DTC Ad Refresh** (`\\$1,500` paid pilot → `\\$3,500–\\$5,500/mo` retainer; zero-legal-risk fictional concept reel + Permission-First outreach + Meta ad buyer referrals; incl. `P-004`-safe owned-product Phone→Film before/after proof + Client Ad Performance Log from Client #1) **AND** queue 1 personal 60s animated Christmas cartoon short dry run when ready to validate automated `ffmpeg` fulfillment & compute cost/order\n- [ ] **G-001b (January B2B Seed Cash, due `2027-01-12`):** Close 1 paid **Ashbury Zero-Shoot 14-Day DTC Ad Refresh** client (`\\$1,500` pilot / `\\$3.5k+` retainer) in early January to generate risk-free seed cash for Valentine's paid ads\n- [ ] **G-001c (Valentine's Personalized AI Movie Spike, due `2027-02-14`):** Launch automated 60s personalized cartoon Valentine's movie funnel (Quiz → Free Watermarked Poster Preview → Stripe Express Checkout `\\$49–\\$59` → deterministic webhook/`ffmpeg` + fresh per-order AI fulfillment) using Joshua's Meta Ads rules (soft launch mid-Jan → scale into Feb 8–14 panic-buy window) + 1–2 zero-COGS digital order bumps (Priority 2-Hr Rush `+\\$19` / 4K + Printable Poster Pack `+\\$15`), mandatory 10-viewport + checkout-click QA before paid spend, daily `Raise / Hold / Cut` human-approval tables (no direct official Meta MCP live mutations), split-testing strictly in order: `Offer -> Headline -> Visuals -> Quiz/Express Checkout UX`\n- [ ] **G-FILM-01 (AI Filmmaking Craft & IP):** Produce next flagship AI short film or serialized piece (`20–30s` series / `1–7m` / `10–20m+`) applying `RED` review lessons (`POST_PRODUCTION_REVIEW.md`) & `Cinema Lab` craft *(deferred until after Feb 14 sprint)*\n- [ ] **G-FILM-02 (ACTIVE `2026-12-18`–`2027-01-07`: `WCC Special: Zephyr` → `Chroma Awards S2` / Always ≥ 1 Active Contest):** Two-stage calm execution (Sakuga 22h crunch intentionally skipped to protect quality): **(1) Stage 1 (`Dec 18–26`, due `Dec 28 8:59 AM PST`):** Ship an unhurried `60–90s` (`16:9`/`21:9`) entry for **Higgsfield `WCC Special: Zephyr`** (`500,000` Credits, using pre-loaded `@Elements` Zephyr characters) field-testing the upgraded `P-024` pipeline (`DIRECTOR.md`, Visual Shields, Quartile Pacing, `audio-master`, `Dehancer` finish); **(2) Stage 2 (`Dec 27–Jan 7`, due `Jan 7 11:45 PM PT`):** Ship an **original IP** flagship `60–120s` short (or `30–45s` spec ad) for **Chroma Awards Season 2** (`$450,000+` cash/travel + `$1M+` credits; verify exact `Jan 7` vs `Jan 1` cutoff & rights terms on `chromaawards.com`; pair with ElevenLabs audio + sponsor tools). Ongoing weekly radar: `01_Knowledge/contest_intel/active_contests.md`.\n- [ ] **G-CAREER-01 (High-Pay AI Filmmaker / Creative Role or Contract):** Land a high-paying full-time role or lucrative contract as an AI Filmmaker / Creative Producer / Product Content Creator (e.g., OpenAI `\"Product Content Creator\"`, Genre.AI, frontier AI labs, or top creative studios), fed weekly by **`Technique Scout (#16)`** (`Ashbury Studios\\lab\\opportunities.md`) and backed by a tight portfolio reel (`Desktop\\robert-lundberg-site` + `G-FILM-01`/`G-FILM-02`) + close node-tool gap (`ComfyUI`/`Weavy`/`Flora`) & marketing metrics fluency (`CTR`/`CPA`/`ROAS`)\n- [ ] **G-CLONE-01 (AI Avatar / Founder Clone Social Engine):** Build Robert's disclosed AI avatar/clone (`Clone Producer #14` + `Social Producer #10`, `founder-clone` skill) to prep **1 full week of social content ahead of time** almost fully on autopilot, with Robert reviewing & approving every post in one weekly session\n\n---\n\n## Internal Mastery (`NS-INT`)\n- [ ] **G-003 (Skill & Judgment Compounding):** Execute daily priority sprints, feed high-signal YouTube/course notes into `01_Knowledge/00_inbox/` → `concepts/`, and run weekly post-mortems in `post_mortems/` on what worked, what failed, and why\n- [ ] **G-003a (Cinematography Craft Mastery — Chiron L1→L5 + Guide 12 AI Cinema):** Master all `162` cinematography, pacing, fight-craft & winning AI-cinema concepts (`315` guide entries) via `ops/training_engine.py` SRS (`2–3` new/day, 3-part active recall, `85%` stage `>= 4` gate per level) + weekly practical application in films/ads\n- [ ] **G-003b (Memory System Mastery — Major System PAO, Palaces & Cards):** Lock `0–9` phonetics (`Days 1–2`) → `00–99` PAO (`3/day` bi-directional + daily 6-digit scene once `00–09` done) → 5 Palaces (`50` stations) → 52-Card Deck speed drills via `ops/training_engine.py`\n\n---\n\n## HQ & Systems Foundation\n- [x] **G-005 (OS & Scout Engine):** Approved & applied OpenMausBot `cwd` pins (`P-001`), scout cleanup (`P-002`), and `P-003`–`P-005` / `P-007`–`P-011`; keep `AI Radar`, `Cinema Lab`, `Viral Lab`, `Game Theory`, and `Technique Scout (#16)` feeding `daily_snapshot.md` *(confirm `HQ Morning Goal Advisor` enabled in UI)*\n\n---\n\n## Parked / Unlocks After Cash Floor (`G-001` / `G-002`)\n- [ ] **G-004 (Autonomous \\$10k/mo Agent Revenue Lab — Queued):** Self-improving, 100% legal autonomous agent revenue loop (`00_Cockpit/agent_revenue_lab_charter.md`) — *parked until Valentine's \\$10k / \\$5k/mo cash floor creates surplus test capital safely*\n- [ ] **G-GOV-01 (Parked — Direct-Delivery Gov Creative Lane):** Direct-production-only local/SoCal (`Cal eProcure`, SD/North County portals) & `SAM.gov` creative/video bids (`NAICS 512110/541810/541430`, `<= 2 hrs/wk`, zero middleman arbitrage) — *unlocks after `G-001` Valentine's sprint / first retainer*",
+  "goals_active_md": "# Active Goals & Scale Ladder\n\nKeep North Star goals visible every day, break them down into smaller sequential rungs, and log post-mortems in `00_Cockpit/post_mortems/` as milestones finish or pivot.\n\n---\n\n## North Star Goals (Always Front-of-Mind)\n- [ ] **NS-EXT** Reach **\\$10,000,000/month net revenue for 12 consecutive months**, ultimately working **≤ 4 hours/day** (build phase allows long days; path adapts to highest-leverage opportunities)\n- [ ] **NS-FILM** Become one of the world's top AI filmmakers / creative producers across **20–30s shorts (including 10–90 episode series), 1–7 min short films/stories, 10–20 min films, and 20+ min films** — combining creative mastery & joy with strong monetization while pivoting into even higher-ROI opportunities whenever they win on cash flow\n- [ ] **NS-INT** Become the man worthy of earning **\\$10,000,000/month** — mastering the discipline, judgment, sales/offer craft, leverage systems, and leadership required to acquire and hold that level effortlessly\n\n---\n\n## Scale Ladder (Rung-by-Rung Milestones)\n- **Dual-Track Revenue Mandate:** Target **high-ROI seasonal & money-spike opportunities** (Valentine's, Mother's Day, Father's Day, Anniversaries, etc.) equally alongside **MRR (`G-002`)** so lump-sum spikes and recurring cash flow compound together.\n- [ ] **G-001 (Active Sprint — Before Valentine's Day `2027-02-14`, 59 days):** Make **\\$10,000** while spending **≤ \\$1,000 max** personal seed capital *(replaces Easter goal)*\n- [ ] **G-002 (Active Floor — Q1 `2027-03-31`):** Reach **\\$5,000/month** repeatable net revenue\n- *Queued Future Rungs (unlock sequentially):* `\\$10k/mo` → `\\$25k/mo` → `\\$100k/mo` → `\\$250k/mo` → `\\$500k/mo` → `\\$1M/mo` → `\\$10M/mo × 12 mos (≤ 4 hrs/day)`\n\n---\n\n## Current Sub-Goals Driving `G-001`, `G-002`, `NS-FILM` & Social Growth\n- [ ] **G-SHOP-01 (#1 Business Priority — Launch ASAP `2027-01-10`–`2027-01-14`, replaces & expands `G-001c`):** Launch and scale the **year-round automated AI personalized video website/business for seasonal holidays & special occasions** (working name **\"Painted Story Films\"**; auto-switching seasonal themes across Valentine's, Mother's Day, Father's Day, Anniversaries, Birthdays, Christmas, etc.; Easter/Halloween/Thanksgiving open without paid ads). **Quality gate passed `2026-12-23`** (3 consecutive approved 60–73s films + 1 approved 3-minute Mother's Day film; local shop `gift_film_shop` & `gift_film_kit/order.py` + `critic.py` built). Fully passive unattended pipeline (`Runware` + `Claude Console` + `ElevenLabs` + software critic + customer face/script approval + auto-refund on failed films); pricing shape (`1:30 \\$49`, `2:00 \\$62`, `3:00 \\$85` + digital upsells/bundle); `\\$1,000` max personal seed (`G-001`), profitable sales fund ads, `\\$500,000` long-term profit target. **Next gates:** API keys & Runware parity check → name/trademark/domain/Stripe/Meta setup by `Jan 6` → checkout/upload/email wiring → `5–10` non-ad test customers → live launch `Jan 10–14` → Valentine's ad scale *(see `03_Handoffs/valentines_film_handoff.md` & `00_Cockpit/valentines_film_plan.md`)*.\n- [ ] **G-001a (Offer Lock, due `2026-12-26`):** Lock **Option A: Ashbury Zero-Shoot 14-Day DTC Ad Refresh** (`\\$1,500` paid pilot → `\\$3,500–\\$5,500/mo` retainer; zero-legal-risk fictional concept reel + Permission-First outreach + Meta ad buyer referrals; incl. `P-004`-safe owned-product Phone→Film before/after proof + Client Ad Performance Log from Client #1). *(Christmas/seasonal cartoon dry run **COMPLETE `2026-12-23`**, graduated into `G-SHOP-01`.)*\n- [ ] **G-001b (#2 Business Priority — January B2B Seed Cash, due `2027-01-12`):** Secondary B2B seed/retainer track behind `G-SHOP-01` — close 1 paid **Ashbury Zero-Shoot 14-Day DTC Ad Refresh** client (`\\$1,500` pilot / `\\$3.5k+` retainer) in early January to generate risk-free seed cash for paid ads.\n- [ ] **G-FILM-01 (AI Filmmaking Craft & IP):** Produce next flagship AI short film or serialized piece (`20–30s` series / `1–7m` / `10–20m+`) applying `RED` review lessons (`POST_PRODUCTION_REVIEW.md`) & `Cinema Lab` craft *(deferred until after Feb 14 sprint)*\n- [ ] **G-FILM-02 (ACTIVE `2026-12-18`–`2027-01-07`: `WCC Special: Zephyr` → `Arena Zero` → `Chroma Awards S2` / Always ≥ 1 Active Contest):** Three-stage run: **(1) Stage 1 (`Dec 18–27`, due `Dec 28 8:59 AM PST`):** **Higgsfield `WCC Special: Zephyr`** (`500,000` Credits, `60–180s`, pre-loaded `@Elements`, `OWL-NC-1.0` — active entry `THE FIFTH GEAR`); **(2) Stage 2 (`Dec 28–Jan 6`, submissions open `Dec 30`, due `Jan 6 2027 22:00 UTC / 2:00 PM PST`, winners `Jan 16`):** **Higgsfield `Arena Zero` Contest** (`Grand Prix \\$50,000 cash` + Road to Originals / Originals Grant + Social Collab + Creators Event; `1st–3rd: 300k credits each`; `Finalists: 50k credits`; pre-loaded *Arena Zero* Cinema Studio assets: Leo, Nisa, Goddess Zero, Zikki, Elia, locations & props — Higgsfield IP, never mix into Chroma S2); **(3) Stage 3 (`Dec 27–Jan 7`, due `Jan 7 2027 11:45 PM PT`):** **Chroma Awards Season 2** (`\\$450,000+` cash/travel + `\\$1M+` credits; **original IP only**, e.g. crisp `30–45s` original spec ad or short paired with ElevenLabs audio so all 3 fit; verify exact `Jan 7` vs `Jan 1` cutoff & rights terms on `chromaawards.com`). Ongoing weekly radar: `01_Knowledge/contest_intel/active_contests.md`.\n- [ ] **G-CAREER-01 (High-Pay AI Filmmaker / Creative Role or Contract):** Land a high-paying full-time role or lucrative contract as an AI Filmmaker / Creative Producer / Product Content Creator (e.g., OpenAI `\"Product Content Creator\"`, Genre.AI, frontier AI labs, or top creative studios), fed weekly by **`Technique Scout (#16)`** (`Ashbury Studios\\lab\\opportunities.md`) and backed by a tight portfolio reel (`Desktop\\robert-lundberg-site` + `G-FILM-01`/`G-FILM-02`) + close node-tool gap (`ComfyUI`/`Weavy`/`Flora`) & marketing metrics fluency (`CTR`/`CPA`/`ROAS`)\n- [ ] **G-CLONE-01 (AI Avatar / Founder Clone Social Engine):** Build Robert's disclosed AI avatar/clone (`Clone Producer #14` + `Social Producer #10`, `founder-clone` skill) to prep **1 full week of social content ahead of time** almost fully on autopilot, with Robert reviewing & approving every post in one weekly session\n\n---\n\n## Internal Mastery (`NS-INT`)\n- [ ] **G-003 (Skill & Judgment Compounding):** Execute daily priority sprints, feed high-signal YouTube/course notes into `01_Knowledge/00_inbox/` → `concepts/`, and run weekly post-mortems in `post_mortems/` on what worked, what failed, and why\n- [ ] **G-003a (Cinematography Craft Mastery — Chiron L1→L5 + Guide 12 AI Cinema):** Master all `162` cinematography, pacing, fight-craft & winning AI-cinema concepts (`315` guide entries) via `ops/training_engine.py` SRS (`2–3` new/day, 3-part active recall, `85%` stage `>= 4` gate per level) + weekly practical application in films/ads\n- [ ] **G-003b (Memory System Mastery — Major System PAO, Palaces & Cards):** Lock `0–9` phonetics (`Days 1–2`) → `00–99` PAO (`3/day` bi-directional + daily 6-digit scene once `00–09` done) → 5 Palaces (`50` stations) → 52-Card Deck speed drills via `ops/training_engine.py`\n\n---\n\n## HQ & Systems Foundation\n- [x] **G-005 (OS & Scout Engine):** Approved & applied OpenMausBot `cwd` pins (`P-001`), scout cleanup (`P-002`), and `P-003`–`P-005` / `P-007`–`P-011`; keep `AI Radar`, `Cinema Lab`, `Viral Lab`, `Game Theory`, and `Technique Scout (#16)` feeding `daily_snapshot.md` *(confirm `HQ Morning Goal Advisor` enabled in UI)*\n\n---\n\n## Parked / Unlocks After Cash Floor (`G-001` / `G-002`)\n- [ ] **G-004 (Autonomous \\$10k/mo Agent Revenue Lab — Queued):** Self-improving, 100% legal autonomous agent revenue loop (`00_Cockpit/agent_revenue_lab_charter.md`) — *parked until Valentine's \\$10k / \\$5k/mo cash floor creates surplus test capital safely*\n- [ ] **G-GOV-01 (Parked — Direct-Delivery Gov Creative Lane):** Direct-production-only local/SoCal (`Cal eProcure`, SD/North County portals) & `SAM.gov` creative/video bids (`NAICS 512110/541810/541430`, `<= 2 hrs/wk`, zero middleman arbitrage) — *unlocks after `G-001` Valentine's sprint / first retainer*",
   "goals_completed_md": "# Completed Goals & Wins Archive\n\nLog completed goals here so you can look back on progress and link each major milestone to its `post_mortems/` analysis.\n\n| ID | Goal | Venture | Completed | Outcome Summary | Post-Mortem |\n|---|---|---|---|---|---|\n| **G-000** | Build 40-bot multi-venture architecture & HQ Overlay Command Center | HQ & Systems | 2026-12-17 | Created OneDrive-synced `HQ` overlay with junction, 1-master skill sync, backup zip, `hq_digest.py`, and `dashboard.html` without breaking existing bots | — |\n| **G-RED** | Finish & submit `RED` Higgsfield Runtime Contest short film | Content Factory | 2026-12-13 | Completed & shipped (did not win) — `4.0/10` benchmark; P0/P1 fixes already codified into `Content Factory/AGENTS.md`, `lessons_learned.md`, `blender-previs`, & `reality-check` | `Content Factory\\productions\\standalone\\red\\POST_PRODUCTION_REVIEW.md` |",
   "post_mortems": [],
   "proposals": {
@@ -841,12 +841,12 @@ window.HQ_DATA = {
         "preview": [
           "# Seasonal Gift Movie & Meta Ads Playbook",
           "- **Tags:** `#meta-ads` `#seasonal-spike` `#digital-product` `#funnel` `#automation`",
-          "- **Source:** `@joshiii999` `$494,420` Meta Ads Playbook (4 slides + thread, `2026-12-17`)",
+          "- **Source:** `@joshiii999` `$494,420` Meta Ads Playbook (4 slides + thread, `2026-12-17`); his store `unser-weihnachtsfilm.de` (read `2026-12-23`)",
           "- **Ventures:** `Business Team`, `Ashbury Studios`, `Content Factory`",
           "## Core Insight",
           "Personalized 60s animated gift movies ($49–$59) scale rapidly during seasonal panic-buy windows (Valentine's, Christmas, Mother's Day) when emotional \"show, don't label\" cartoon ads feed a free watermarked poster preview and automated `ffmpeg` fulfillment.",
-          "## Actionable Workflow / Rule",
-          "- **Campaign & Budget Guardrails:**"
+          "## Verified Product (his store, `2026-12-23`)",
+          "- **Made per order, not a face-swap of finished films:** 20-step quiz (how they met, how it began, what they laugh about) + optional photos -> free poster preview -> pay -> script + first images in ~1h -> customer approves -> film within 24h. Whether a fixed beat structure sits underneath is not stated."
         ]
       },
       {
@@ -993,6 +993,27 @@ window.HQ_DATA = {
   },
   "handoffs": [
     {
+      "project": "christmas_gift_test",
+      "venture": "Content Factory",
+      "path": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\christmas_gift_test\\HANDOFF.md",
+      "rel_path": "Content Factory\\productions\\standalone\\christmas_gift_test\\HANDOFF.md",
+      "updated": "2026-12-23 13:44",
+      "preview": [
+        "# Project Handoff Baton (`HANDOFF.md`)",
+        "- **Last Model & Timestamp:** Claude Opus 5.6 · 2026-12-23",
+        "- **Active Venture / Folder:** Content Factory · `productions/standalone/christmas_gift_test`",
+        "- **Phase / Gate:** COMPLETE. `robert_kaye_christmas_final.mp4` (69s) approved as final by Robert, 2026-12-23",
+        "## 1. Completed",
+        "- Intake answered. Film is about Robert and Kaye, for Kaye. Photos in `refs/` (private: never use in ads, samples or a public page without both people's OK).",
+        "- `SCRIPT.md` v4: every line approved by Robert (line 6 = option B). Pets: Archie, Finn, Brock, Bane.",
+        "- Character sheets in `stills/sheets/` (Nano Banana 3, 2K). Higgsfield job ids (use as image references):",
+        "- robert_a `39a77dab-8ca3-4191-99fa-28b60c746e31` · robert_b `aa0d3a23-c97e-49a0-a2a4-4df9f38815ef`",
+        "- kaye_a `b3c94502-0fb1-42f8-9ed6-68c0d16eb494` · kaye_b `a77a6267-ebc6-4616-9a72-0d730dcae538`",
+        "- cat_black `067f552f-7966-4a75-b39d-7bd480e72d15` · cat_smoky `e994b416-8558-4ec0-aea4-e2f338a88e47`",
+        "- Brock v5 `40a3646e-b6c9-4847-932f-f0c9178e4999` (original v2 face and height, slightly more toned; Robert rejected v4a: bulldog face, too short) · Bane v3 `b7fb53f3-4a42-4c13-9da4-fd1eeba53486` (v1, v2 rejected: mask too light)"
+      ]
+    },
+    {
       "project": "red",
       "venture": "Content Factory",
       "path": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\red\\HANDOFF.md",
@@ -1018,20 +1039,20 @@ window.HQ_DATA = {
       "venture": "Content Factory",
       "path": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\HANDOFF.md",
       "rel_path": "Content Factory\\productions\\standalone\\the_fifth_gear\\HANDOFF.md",
-      "updated": "2026-12-21 19:45",
+      "updated": "2026-12-23 22:32",
       "preview": [
         "# Project Handoff Baton (`HANDOFF.md`)",
         "> Read `Content Factory/AGENTS.md`, `Content Factory/DIRECTOR.md`, `Content Factory/lessons_learned.md`, plus `STATE.md`, `production_constraints.json`, and `script_v2.md` in this folder before touching any files.",
         "---",
-        "- **Last Model & Timestamp:** Claude · `2026-12-22 03:46 UTC`",
+        "- **Last Model & Timestamp:** Claude · `2026-12-23 23:40 UTC`",
         "- **Active Venture / Folder:** `Content Factory` — `C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear`",
-        "- **Phase / Gate:** `v03 proof slice cut (17.5s), waiting for Robert's score. v02 stays REJECTED (2/10).`",
-        "## 0. v03 Status (2026-12-22, read this first)",
-        "- **Completed:** v03 shot plan (`shot_plan_v03.md`, 35 shots). Proof slice of shots 2.8, 2.9, 3.1-3.4: `review/cuts/proof_v03_t2.mp4` (t1 is the earlier mix and grade). Takes in `videos_480p/v03/`. ElevenLabs STT and `earshot` checks passed on t1; t2 changes only the mix and the colour of the last two shots.",
-        "- **Credits:** 43.5 spent on the proof (cap 85.5). Live balance 8,148.76. 0 spent on 1080p.",
-        "- **Locked Decisions:** Drafts use Seedance 2.6 Flash 720p + Kling 4.5 480p (Robert, to save credits; Seedance 2.5 dropped). Whole-film target about 1,200 credits. Cole's line comes before the count-in. Submit by Dec 27.",
-        "- **Higgsfield jobs used:** 2.8 `ef18ad4c-f2cb-49d2-9306-f68e41d749ab`, 2.9 `c160edb7-15a7-44b2-ac60-133d9640065a`, 3.2 `36453984-69b0-43a2-b578-72c77e37fd66`, 3.3 `bfb60d12-2632-419c-aeaf-32591c95b0f8`, 3.4 `e48f33e3-7d39-49c2-aad1-ccb98d2a7bb8`. New stills: hologram count-in `273dd544-5134-45ed-9381-d7407c7ea30b`, mech wake-up `1d8d3cc1-e57f-432d-a61f-19bf4b2efabe`.",
-        "- **earshot:** run one command at a time with `NUMBA_CACHE_DIR` set to a separate folder, or `critique` can crash."
+        "- **Phase / Gate:** `v04 proof cut (19.2s), waiting for Robert's score. v03 proof not cohesive (Robert). v02 stays REJECTED (2/10).`",
+        "## 0000. v06 Proof Status (2026-12-23, read this first; supersedes the next step in section 000)",
+        "- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-23.",
+        "- **Completed:** 25.8s, 22-cut proof `review/cuts/proof_v06_t1.mp4`, on the Review Board as cut `v06`. Built by `previs/build_v06_proof.py`; new takes in `videos_480p/v06/`, stills in `stills/v06/` (`_rejected_*` are old versions). S05, S09, S10, S11, S13 kept from `v05/`, S06 from `v04/`.",
+        "- **Locked Decisions (Robert's v05 notes):** alien small and always actively destroying, never idling in a background; Haru lip-synced at normal speed; dance feminine, cheesy, embarrassing (no punches); Cole, Haru and mech must visibly do the same move together; no teleporting, show how the alien gets from place to place.",
+        "- **What works:** large foreground figures dance, tiny figures in the window stay still, so crop them out or shoot from inside the bay. Take Haru's own generated voice instead of matching her to the song. Penguin-hands hip wiggle and flower-under-chin are the funniest moves so far.",
+        "- **Takes used (Higgsfield):** S00 `ebf7a28f-4f43-4f0b-a3dc-6429b8836980`, S01 `1d280627-2f03-492b-8070-f3a633f116a1`, S02 `faffd250-dbbe-4b36-8358-a3a36dbb53a4`, S03a `2f229096-e3ea-40eb-a15c-65e8fb1fe653`, S03b `b9d400f3-46c7-4312-980c-0cba244e0b4d`, S04a `612486a7-de39-4a5d-ad97-963a8bb6104e`, S04b `82a6933b-537a-47a7-8441-6bf691a100c3`, S07 `154273bf-dc00-462a-bd2e-2903f0e107c2`, S08 `361418a2-dfcd-4858-96f5-29004ec029ba`, S08b `a5062324-1372-4475-8d5c-10f9f3176fe9`, S11b `b354667a-f38a-4c03-a203-4059a4d85936`, S12 `3abee2d3-9165-4eb4-9b2c-b61858b8f325`."
       ]
     }
   ],
@@ -1379,7 +1400,7 @@ window.HQ_DATA = {
       "status_preview": [
         "ads: (empty)",
         "series_01: (empty)",
-        "standalone: red, the_fifth_gear"
+        "standalone: _trash, christmas_gift_test, gift_film_kit, gift_film_shop, mothers_day_rosa, red, the_fifth_gear, valentine_daniel_grace, valentine_theo_naomi"
       ]
     },
     {
@@ -1666,6 +1687,11 @@ window.HQ_DATA = {
   },
   "backups": [
     {
+      "name": "brain-backup-2026-12-23.zip",
+      "size_mb": 12.38,
+      "updated": "2026-12-23 08:07"
+    },
+    {
       "name": "brain-backup-2026-12-22.zip",
       "size_mb": 12.38,
       "updated": "2026-12-22 10:20"
@@ -1674,11 +1700,6 @@ window.HQ_DATA = {
       "name": "brain-backup-2026-12-21.zip",
       "size_mb": 12.38,
       "updated": "2026-12-21 13:12"
-    },
-    {
-      "name": "brain-backup-2026-12-20.zip",
-      "size_mb": 12.37,
-      "updated": "2026-12-20 15:32"
     }
   ],
   "training": {

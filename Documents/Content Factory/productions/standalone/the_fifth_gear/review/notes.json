@@ -24,6 +24,54 @@
       "note": "Full v02 480p chained rebuild (frame-composer 16-tile storyboard, Kling 4.5 Preview start->end chaining, sealed cracked glass, wrist-mounted dual blades + heavy purple blood, 'Uhh... no.' ending, FULL 132 BPM SUGAR-GEAR OVERDRIVE song synced w/ vacuum drop & slow-to-fast breakdown, fixed top HUD, 2-pass -14 LUFS).",
       "unchecked": "Director ear check required (ElevenLabs STT key returned 401 missing_permissions): spoken dialogue clarity/emotion/voices in B1, B2, B4, B9a, B9b ('Uhh... no.'), 132 BPM beat sync during B5-B8, 0.4s vacuum drop before X-slash, Scene 4 breakdown swell into smash outro, and continuous playback smoothness.",
       "verdict": ""
+    },
+    "v04": {
+      "cut_id": "v04",
+      "fps": 24.0,
+      "total_frames": 460,
+      "total_duration_s": 19.1667,
+      "created_at": "2026-12-24T05:39:20+00:00",
+      "video": "proof_v04_t1.mp4",
+      "manifest": "cut_v04.manifest.json",
+      "note": "19-second action/dance proof. 12 short shots cut to the beat; the mech answers each of Cole's moves; one bay, one hangar, one alien.",
+      "unchecked": "Watched as frames and sound levels only, not in real-time playback. ElevenLabs speech check and earshot not run. Known weak spots: Cole's hip pop, hologram band-aid, alien size at the glass, no lightstick in the spin.",
+      "verdict": "needs_work"
+    },
+    "v05": {
+      "cut_id": "v05",
+      "fps": 24.0,
+      "total_frames": 518,
+      "total_duration_s": 21.5833,
+      "created_at": "2026-12-24T06:07:40+00:00",
+      "video": "proof_v05_t1.mp4",
+      "manifest": "cut_v05.manifest.json",
+      "note": "10 shots remade from your v04 notes: alien and mech are separate, alien stays one size, hangar windows whole, green room high and level, finger hearts and glass slide removed. New serious ending: alien attacks Cole's window, they cross arms, blades come out, alien is cut in half.",
+      "unchecked": "Checked as frames and sound measurements, not real-time playback. ElevenLabs speech check not run (a local speech check passed). Kept from v04: mech hip pop (S04), overhead spin (S06), alien flying (S08).",
+      "verdict": "needs_work"
+    },
+    "v06": {
+      "cut_id": "v06",
+      "fps": 24.0,
+      "total_frames": 619,
+      "total_duration_s": 25.7917,
+      "created_at": "2026-12-24T06:32:48+00:00",
+      "video": "proof_v06_t1.mp4",
+      "manifest": "cut_v06.manifest.json",
+      "note": "Built from your 6 v05 notes: the alien gets its own rampage shot and is out of the background; Haru counts in her own voice at normal speed; the dance is girly and embarrassing; the mech wakes up and does the same dance as Cole and Haru in one frame; the alien crashes, spots Cole, climbs to his window, then leaps from it into the blades.",
+      "unchecked": "Checked as frames and sound measurements, not real-time playback. ElevenLabs speech check not run (a local speech check passed). Kept: alien skid, overhead spin, window attack, arm cross, blades, alien halves on the floor.",
+      "verdict": "needs_work"
+    },
+    "v07": {
+      "cut_id": "v07",
+      "fps": 24.0,
+      "total_frames": 663,
+      "total_duration_s": 27.625,
+      "created_at": "2026-12-24T06:57:08+00:00",
+      "video": "proof_v07_t1.mp4",
+      "manifest": "cut_v07.manifest.json",
+      "note": "Built from your 6 v06 notes: red emergency light in the hangar; Haru says five once; Cole stays on the ring dancing while the alien attacks the glass; the alien stays on the glass through the arm cross; a sync meter climbs to 99.4% and locks; Cole slashes, then the mech makes the same slash; new last shot with clean windows.",
+      "unchecked": "Checked as frames and sound measurements, not real-time playback. ElevenLabs speech check not run (a local speech check passed). Kept from before: everything up to the climb, the blades, the leap and the kill.",
+      "verdict": ""
     }
   },
   "comments": [
@@ -235,6 +283,206 @@
       "frame": 2546,
       "text": "we need to end with him saying somethign like, \"*slight chuckle, uhh no\" as if he doesn't want to do that dance again, especially in front of her.",
       "created_at": "2026-12-20T19:58:43+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_ef660cf1",
+      "cut_id": "v04",
+      "time_s": 0.0,
+      "timecode": "0:00.0",
+      "frame": 0,
+      "text": "why did the alien and mech merge into one? lol",
+      "created_at": "2026-12-24T05:41:22+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_8c9fc26c",
+      "cut_id": "v04",
+      "time_s": 3.977,
+      "timecode": "0:04.0",
+      "frame": 95,
+      "text": "the mech and alien are the same being instead of the alien destorying thigns and trying to destroy the mech center",
+      "created_at": "2026-12-24T05:41:55+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_a3c8144f",
+      "cut_id": "v04",
+      "time_s": 6.101,
+      "timecode": "0:06.1",
+      "frame": 146,
+      "text": "mech and alien still merged into some weird combo in the back instead of being separate things.",
+      "created_at": "2026-12-24T05:42:47+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_1fa7799b",
+      "cut_id": "v04",
+      "time_s": 0.0,
+      "timecode": "0:00.0",
+      "frame": 0,
+      "text": "why is the alien so big here? and why is the glass in the hanger area broken? you said you fixed that.",
+      "created_at": "2026-12-24T05:43:37+00:00",
+      "resolved": true
+    },
+    {
+      "id": "c_25e66303",
+      "cut_id": "v04",
+      "time_s": 8.938,
+      "timecode": "0:08.9",
+      "frame": 215,
+      "text": "why is the alien so big here? and why is the glass in the hanger area broken? you said you fixed that.",
+      "created_at": "2026-12-24T05:44:11+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_3c0fb2e6",
+      "cut_id": "v04",
+      "time_s": 11.299,
+      "timecode": "0:11.3",
+      "frame": 271,
+      "text": "why is the hanger now tilted and on the ground?",
+      "created_at": "2026-12-24T05:44:45+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_53531acc",
+      "cut_id": "v04",
+      "time_s": 15.969,
+      "timecode": "0:16.0",
+      "frame": 383,
+      "text": "i don't get the snap of the fingers. why are they doing that? is that supposed to be part of the dance? that's pretty lame.",
+      "created_at": "2026-12-24T05:45:34+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_dff665d7",
+      "cut_id": "v04",
+      "time_s": 18.524,
+      "timecode": "0:18.5",
+      "frame": 445,
+      "text": "why is the mech still snapping its finger in the backround? how did that cause the alien to be slammed against the window? just get rid of that part, that's too cartoonish and cheesy. it wasn't like that in the original, it was more serious, we're already doing a joke with the dancing thing, that's enough. the mech still has the grusomely kill the alien with its swords as that was the point of syncing. and cole is supposed to be in danger along with the whole building so the alien slide off the wall thing is too much.",
+      "created_at": "2026-12-24T05:47:50+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_fda51f66",
+      "cut_id": "v05",
+      "time_s": 1.156,
+      "timecode": "0:01.2",
+      "frame": 28,
+      "text": "the monster is staying still instead of naturally moving and trying to destroy. he's also too big here.",
+      "created_at": "2026-12-24T06:10:36+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_a49ec182",
+      "cut_id": "v05",
+      "time_s": 4.046,
+      "timecode": "0:04.0",
+      "frame": 97,
+      "text": "monster is still too big and not really moving - too ai looking.",
+      "created_at": "2026-12-24T06:11:02+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_a07fe8b2",
+      "cut_id": "v05",
+      "time_s": 5.274,
+      "timecode": "0:05.3",
+      "frame": 127,
+      "text": "haru isn't lip syned and looks like she's, \"lagging\" she's moving so slow.",
+      "created_at": "2026-12-24T06:11:25+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_d22b5849",
+      "cut_id": "v05",
+      "time_s": 6.587,
+      "timecode": "0:06.6",
+      "frame": 158,
+      "text": "why is the dancing moves \"throwing punches\"? the whole idea of the dance is that it's supposed to be feminine and embarrassing and cheesy, not manly. he should look goofy doing these moves.",
+      "created_at": "2026-12-24T06:12:32+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_feaa7156",
+      "cut_id": "v05",
+      "time_s": 7.707,
+      "timecode": "0:07.7",
+      "frame": 185,
+      "text": "cole and haru aren't doing a hip pop in the background so it's confusing if he's controlling the mech or not.",
+      "created_at": "2026-12-24T06:13:05+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_2472b422",
+      "cut_id": "v05",
+      "time_s": 14.667,
+      "timecode": "0:14.7",
+      "frame": 352,
+      "text": "why did it cut so fast from the alien getting smacked far away to instantly teleporting going for cole when it was just fighting the mech? what's going on? doesn't make sense.",
+      "created_at": "2026-12-24T06:13:55+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_0340588a",
+      "cut_id": "v06",
+      "time_s": 0.777,
+      "timecode": "0:00.8",
+      "frame": 19,
+      "text": "in the next cut, the hanger lights are still the emergency red. make it consistent and add the red here and in the rest of the hanger scenes.",
+      "created_at": "2026-12-24T06:39:59+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_19f8a6eb",
+      "cut_id": "v06",
+      "time_s": 4.572,
+      "timecode": "0:04.6",
+      "frame": 110,
+      "text": "why did it saying 5 and kind of skip saying it so it said it twice? just say 5 once",
+      "created_at": "2026-12-24T06:40:37+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_d7f024ce",
+      "cut_id": "v06",
+      "time_s": 18.382,
+      "timecode": "0:18.4",
+      "frame": 441,
+      "text": "when did cole get to the window like this? why would he be there? hsouldn't he still be syncing with the mech by dancing?",
+      "created_at": "2026-12-24T06:41:21+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_a12ebde5",
+      "cut_id": "v06",
+      "time_s": 19.523,
+      "timecode": "0:19.5",
+      "frame": 469,
+      "text": "the monster isn't in the window here even though he was in the last cut and in the next cut. make it consistent.",
+      "created_at": "2026-12-24T06:41:46+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_7e16a074",
+      "cut_id": "v06",
+      "time_s": 24.87,
+      "timecode": "0:24.9",
+      "frame": 597,
+      "text": "are the windows in the back broken again?",
+      "created_at": "2026-12-24T06:42:21+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_ccb7808b",
+      "cut_id": "v06",
+      "time_s": 23.523,
+      "timecode": "0:23.5",
+      "frame": 565,
+      "text": "shouldn't cole be doing the same movement in the hanger? did they sync correctly? it never showed a cut/scene where they synced successfully and cole got full power sync movements.",
+      "created_at": "2026-12-24T06:43:47+00:00",
       "resolved": false
     }
   ]

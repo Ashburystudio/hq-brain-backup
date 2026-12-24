@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Painted Story Films: your story, painted into a film</title>
+<meta name="description" content="Tell us your story and we paint it into a short narrated film, with your people and your pets.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap">
+<style>
+:root{--c:#27375a;--t:#fdebe6;--ink:#22242c;--soft:#5b5f6b}*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:17px/1.55 Figtree,system-ui,sans-serif;color:var(--ink);background:#fff}
+section,footer,.hero>div{padding:clamp(40px,6vw,80px) max(5vw,16px,calc((100vw - 1140px)/2))}
+h1,h2,h3,.serif{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.12;margin:0 0 .5em;text-wrap:balance}h1{font-size:clamp(36px,5.6vw,62px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:21px;margin-bottom:.3em}
+p{max-width:62ch;margin:0 0 1em}img,video{display:block;width:100%}a{color:var(--c)}
+#draft{background:var(--ink);color:#fff;padding:7px 16px;font-size:14px;text-align:center}
+#top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e3dedc;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px,calc((100vw - 1140px)/2))}#top .serif{font-size:21px;margin:0;color:var(--ink);text-decoration:none}
+button,.btn{font:700 17px/1.2 Figtree,system-ui,sans-serif;min-height:48px;padding:13px 24px;border-radius:6px;border:2px solid var(--c);background:var(--c);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}.ghost{background:none;color:var(--c)}
+:focus-visible{outline:3px solid #d9622b;outline-offset:3px}
+.hero{background:var(--c);color:#fff}.hero>div{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,4vw,56px);align-items:center}.hero .btn{background:#fff;color:var(--c);border-color:#fff}.hero video{border-radius:6px;background:#111}.hero small{display:block;margin-top:14px;font-size:16px}
+.tint{background:var(--t)}.grid{display:grid;gap:22px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,48px)}
+.occ{padding:0;border:0;background:none;color:var(--ink);text-align:left;border-radius:6px}.occ .cover{position:relative;overflow:hidden;border-radius:6px;aspect-ratio:3/4}.occ img{height:100%;object-fit:cover}.occ .cover b{position:absolute;inset:auto 0 0;padding:44px 14px 14px;font:400 20px/1.15 "Young Serif",Georgia,serif;color:#fff;background:linear-gradient(transparent,#101522e0)}.occ:hover img{filter:brightness(1.06)}
+.mid{text-align:center}.mid>p{margin-inline:auto}.who{margin-top:34px;gap:16px}.who button{display:flex;align-items:center;gap:14px;text-align:left;background:#fff;color:var(--ink);border:1px solid #d9d0cd;border-radius:14px;padding:16px 18px;min-height:84px}.who button:hover{border-color:var(--c)}.who img{width:46px;height:46px;border-radius:50%;flex:none}.stars{color:#b5670c;letter-spacing:2px;font-size:22px}.rev{border-top:1px solid #cfc6c3;padding-top:14px}.rev p{margin:6px 0}
+.pair img{border-radius:6px;aspect-ratio:16/9;object-fit:cover}.pair p{font:400 20px/1.35 "Young Serif",Georgia,serif;margin:0 0 12px}
+.list{list-style:none;padding:0;margin:0}.list li{padding:16px 0;border-top:1px solid #cfc6c3}.list b{display:block;font-size:18px}
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}ol.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;padding:16px 0;border-top:1px solid #cfc6c3}ol.steps li:before{content:counter(s);font:400 32px/1 "Young Serif",Georgia,serif;color:var(--c)}ol.steps b{font-size:18px}ol.steps p{margin:0}
+.extra img{border-radius:6px;aspect-ratio:4/3;object-fit:cover;margin-bottom:12px}.price{font:400 34px/1.1 "Young Serif",Georgia,serif}.bundle{margin-top:28px;padding:22px;background:var(--c);color:#fff;border-radius:6px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between}.bundle p{margin:0}
+.len{padding:24px;border:1px solid #cfc6c3;border-radius:6px;background:#fff;display:flex;flex-direction:column}.len.best{border:3px solid var(--c)}.len button{margin-top:auto}.tag{font-weight:700;color:var(--c);min-height:26px}
+details{border-top:1px solid #cfc6c3;padding:16px 0;max-width:820px}summary{font-weight:700;font-size:18px;cursor:pointer}details p{margin:10px 0 0}
+form{max-width:700px}label{font-weight:700;display:block;margin-bottom:6px}input,textarea,select{font:16px Figtree,system-ui,sans-serif;width:100%;padding:12px;border:1px solid #858a96;border-radius:6px;background:#fff;color:inherit}textarea{min-height:100px}.f{margin-bottom:20px}.hint{font-size:15px;color:var(--soft);font-weight:400;margin:0 0 6px}
+.ck{display:grid;grid-template-columns:24px 1fr;gap:12px;font-weight:400;margin-bottom:14px;cursor:pointer}.ck input{width:22px;height:22px;margin:2px 0;accent-color:var(--c)}.ck b{display:block}
+.bar{height:6px;background:#fff;border-radius:3px;margin-bottom:26px;max-width:700px}.bar i{display:block;height:100%;background:var(--c);border-radius:3px}.err{color:#a01313;font-weight:700}.nav{display:flex;gap:12px;flex-wrap:wrap}
+.poster{position:relative;width:min(300px,100%);aspect-ratio:3/4;overflow:hidden;border-radius:6px;margin-bottom:12px}.poster img{height:100%;object-fit:cover}.poster div{position:absolute;inset:0 0 auto;padding:20px 14px 50px;text-align:center;color:#fff;font:400 28px/1.15 "Young Serif",Georgia,serif;overflow-wrap:anywhere;background:linear-gradient(#101522e0,transparent)}
+footer{font-size:15px;color:var(--soft)}
+@media(max-width:1000px){.who button{gap:9px;padding:14px 10px;font-size:16px}.who img{width:40px;height:40px}}@media(max-width:820px){.hero>div,.g2,.g3{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr;gap:14px}#top .btn{padding:12px 14px;font-size:15px;white-space:nowrap}#top .serif{font-size:18px}}
+</style></head><body>
+<div id="draft">Test version. Orders and payments are not connected.</div>
+<div id="top"><a class="serif" href="#home">Painted Story Films</a><a class="btn" href="#order">Create our film</a></div>
+<main><div class="hero" id="home"><div><div><h1 id="h"></h1><p id="p"></p><a class="btn" href="#order">Create our film</a><small>See your poster and painted faces free. Pay only if you like them.</small><small id="by"></small></div><video id="hero" controls preload="none" playsinline aria-label="Sample film"></video></div></div>
+<section id="occasions"><h2>What's your film for?</h2><p>Pick one to start.</p><div class="grid g4" id="occ"></div></section>
+<section class="tint mid"><h2>Who is it for?</h2><p>Your answers shape the story around them.</p><div class="grid g4 who" id="people"></div></section>
+<section><h2>You write a sentence. We paint the scene.</h2><p>Tell us the small things only your family knows. Each one gets its own painted scene.</p><div class="grid g2" id="pairs"></div></section>
+<section class="tint"><h2>Press play. Then picture yours.</h2><p>A wrong dryer. A stuck Ferris wheel. An oven named Gerald. The best love stories hide in the little things, and yours has them too.</p><div class="grid g3"><div><video controls preload="none" playsinline poster="img/theo_naomi.jpg" src="film2.mp4"></video><h3 style="margin-top:12px">The Wrong Dryer</h3></div><div><video controls preload="none" playsinline poster="img/daniel_grace.jpg" src="film3.mp4"></video><h3 style="margin-top:12px">Stuck at the Top</h3></div><div><video controls preload="none" playsinline poster="img/rosa.jpg" src="film4.mp4"></video><h3 style="margin-top:12px">The Light at Four in the Morning</h3></div></div></section>
+<section id="reviews" hidden><div class="mid"><h2>What families say</h2><p id="ravg"></p></div><div class="grid g3" id="revs"></div></section>
+<section id="shared" hidden><h2>Families who shared theirs</h2><div class="grid g4" id="posts"></div></section>
+<section><div class="grid g2"><div><h2>What you get</h2><ul class="list"><li><b>Your story as a painted film</b>1:30 to 3 minutes, narrated, with music.</li><li><b>One for the TV, one for your phone</b>Wide and tall versions are both included.</li><li><b>A private link and a download</b>Send it, play it, keep it.</li><li><b>Your dedication</b>The film ends with your own words.</li><li><b>Your painted poster</b>With your names on it.</li></ul></div>
+<div id="how"><h2>How it works</h2><ol class="steps"><li><div><b>Answer a few questions</b><p>About five minutes. Small details work best.</p></div></li><li><div><b>See your poster</b><p>Free, straight away.</p></div></li><li><div><b>Meet your painted selves</b><p>Also free. Ask for changes before you pay.</p></div></li><li><div><b>Read your script</b><p>Change any line you like.</p></div></li><li><div><b>Get your film</b><p>Usually within an hour of approving the script, and always within 24 hours.</p></div></li></ol></div></div></section>
+<section class="tint" id="extras"><h2>Add something extra</h2><div class="grid g4" id="ex"></div><div class="bundle"><p><b>Song, picture book and letter together</b><br><span id="bs"></span></p><span class="price" id="bp"></span></div></section>
+<section id="pricing"><h2>Choose a length</h2><p>One payment. No subscription.</p><div class="grid g3" id="len"></div><p style="margin-top:26px"><b>Money back for 7 days.</b> If you don't love it, tell us within 7 days of delivery and we refund you in full. No questions asked.</p></section>
+<section class="tint" id="order"><h2 id="oh" tabindex="-1">Start your story</h2><div class="bar"><i id="bar"></i></div><form id="form" novalidate></form></section>
+<section id="faq"><h2>Questions and answers</h2>
+<details><summary>Will it arrive in time?</summary><p>Films are usually ready within an hour after you approve the script, and always within 24 hours. Nothing is shipped.</p></details>
+<details><summary>What if we don't like it?</summary><p>Tell us within 7 days of delivery and you get a full refund. You don't need a reason.</p></details>
+<details><summary>What if the faces look wrong?</summary><p>You see them before you pay, and you can ask for changes.</p></details>
+<details><summary>Do I need photos?</summary><p>No. You can describe each person instead. Photos usually give a closer likeness.</p></details>
+<details><summary>Can it be a surprise?</summary><p>Yes. We only write to you. For a surprise, describe the person instead of sending a photo they haven't agreed to share.</p></details>
+<details><summary>Can our pets be in it?</summary><p>Yes, please. Tell us their names, colors and habits.</p></details>
+<details><summary>Can children be in it?</summary><p>Yes. You need to be the child's parent or legal guardian and give permission when you order. If you aren't, ask their parent or guardian to place the order.</p></details>
+<details><summary>Is it made with AI?</summary><p>Yes. AI tools paint the scenes, speak the narration and check the finished film. The story is yours, and you approve the faces and script.</p></details>
+<details><summary>What happens to our photos?</summary><p>We use them only to make your film. The AI services that paint and check it receive them under their own privacy terms, and we delete our copies 30 days after delivery. We never show your film to anyone without your permission.</p></details>
+<details><summary>Is this a subscription?</summary><p>No. You pay once.</p></details></section>
+<section class="hero" style="text-align:center"><h2>Start with a free poster</h2><a class="btn" href="#order">Create our film</a></section></main>
+<footer><p>Painted Story Films. Terms, privacy, refunds and contact pages go here before opening.</p></footer>
+<script src="seasons.js"></script><script src="prices.js"></script><script>{
+const $=i=>document.getElementById(i),el=(t,o={},...k)=>{const e=Object.assign(document.createElement(t),o);e.append(...k);return e};
+const q=new URLSearchParams(location.search).get('season'),asked=SEASONS.find(s=>s.name&&s.id===q),S=asked?{...asked,last:null}:seasonFor(new Date());
+document.documentElement.style.setProperty('--c',S.c);document.documentElement.style.setProperty('--t',S.t);
+$('h').textContent=S.h;$('p').textContent=S.p;$('by').textContent=S.last?`Order by ${S.last.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})} for ${S.name}.`:'';
+$('hero').poster=`img/${S.img}.jpg`;$('hero').src=['theo_naomi','sofa'].includes(S.img)?'film2.mp4':'film3.mp4';
+const OCC=[["Valentine's Day",'valentines','valentines'],['Anniversary','anniversary'],['Christmas','christmas','christmas'],['Birthday','birthday'],['Proposal','proposal'],['Wedding','wedding'],["Mother's Day",'mothers','mothers'],["Father's Day",'fathers','fathers'],['For a pet','pet'],['New home','home'],['Easter','easter','easter'],['Halloween','halloween','halloween'],['Thanksgiving','thanksgiving','thanksgiving'],['How we met','met'],['Someone far away','far'],['Just because','because']];
+OCC.sort((a,b)=>(b[2]===S.id)-(a[2]===S.id));
+const WHO=[['Husband','husband'],['Wife','wife'],['Boyfriend','boyfriend'],['Girlfriend','girlfriend'],['Partner','partner'],['Both of us','us'],['Mom','mom'],['Dad','dad'],['Grandparent','grandparents'],['Child','child'],['Friend','friend'],['Pet','pet']];
+const PAIRS=[['I emptied the wrong dryer and folded all of her clothes.','tn02'],['Mom video calls every Sunday. All I ever see is her ear.','rosa21'],['The Ferris wheel got stuck with us at the top.','dg03'],['Our parrot shouts "All aboard!" at everyone who visits.','dg09']];
+const POSTS=[]; // {name, url, img}: real customer posts only, with their written permission. The section stays hidden while empty.
+// {name, stars 1-5, text, url}: every review from the review site, good and bad, copied as written. Hidden until there are 5. ?demo shows the layout.
+const REVIEWS=[],demo=new URLSearchParams(location.search).has('demo');
+const RV=demo?[5,5,4].map((n,i)=>({name:'Example '+(i+1),stars:n,text:'A real customer review will appear here.'})):REVIEWS;
+if(demo||RV.length>=5){const a=RV.reduce((t,r)=>t+r.stars,0)/RV.length,st=n=>'★'.repeat(n)+'☆'.repeat(5-n);$('reviews').hidden=false;$('ravg').textContent=(demo?'Layout example, not real reviews. ':'')+`${a.toFixed(1)} out of 5 from ${RV.length} reviews`;
+RV.slice(0,6).forEach(r=>{const t=el('div',{className:'stars',textContent:st(r.stars)});t.setAttribute('role','img');t.setAttribute('aria-label',r.stars+' out of 5 stars');$('revs').append(el('div',{className:'rev'},t,el('p',{textContent:r.text}),el('b',{textContent:r.name})))})}
+const A={occasion:asked||S.last?S.name:'',length:'long',extras:new Set()};if(!OCC.some(o=>o[0]===A.occasion))A.occasion='';
+const pic=(n,x=50)=>{const i=el('img',{src:`img/${n}.jpg`,alt:'',loading:'lazy'});i.style.objectPosition=x+'% 50%';return i};
+const start=(k,v)=>{A[k]=v;n=0;draw();$('order').scrollIntoView();$('oh').focus({preventScroll:true})};
+OCC.forEach(([o,i])=>$('occ').append(el('button',{type:'button',className:'occ',onclick:()=>start('occasion',o)},el('div',{className:'cover'},pic('cover_'+i),el('b',{textContent:o})))));
+WHO.forEach(([w,i])=>$('people').append(el('button',{type:'button',onclick:()=>start('who',w)},pic('who_'+i),w)));
+PAIRS.forEach(([t,i])=>$('pairs').append(el('div',{className:'pair'},el('p',{textContent:`“${t}”`}),pic(i))));
+if(POSTS.length){$('shared').hidden=false;POSTS.forEach(p=>$('posts').append(el('a',{href:p.url,rel:'noopener',target:'_blank'},pic(p.img),p.name)))}
+EXTRAS.forEach(e=>$('ex').append(el('div',{className:'extra'},pic(e.img,e.x),el('h3',{textContent:e.name}),el('p',{textContent:e.text}),el('b',{textContent:`+$${e.price}`}))));
+const apart=BUNDLE.ids.reduce((s,i)=>s+EXTRAS.find(e=>e.id===i).price,0);$('bs').textContent=`$${apart} apart. Save $${apart-BUNDLE.price}.`;$('bp').textContent=`$${BUNDLE.price}`;
+LENGTHS.forEach(l=>$('len').append(el('div',{className:'len'+(l.best?' best':'')},el('div',{className:'tag',textContent:l.best?'Best for a full story':''}),el('h3',{textContent:l.name+' minutes'}),el('div',{className:'price',textContent:`$${l.price}`}),el('p',{textContent:l.text}),el('button',{type:'button',textContent:'Start free preview',onclick:()=>start('length',l.id)}))));
+const T=(id,l,hint='',max=400,req=1)=>({id,l,hint,max,req});
+const steps=[
+ [{id:'occasion',l:"What's it for?",opts:OCC.map(o=>o[0]),req:1},{id:'who',l:'Who is it for?',opts:WHO.map(w=>w[0]),req:1},{id:'names',l:'Names for the title',hint:'For example: Theo & Naomi',type:'text',max:40,req:1},T('say','How do you say the names?','Only if people get them wrong.',160,0)],
+ [T('met','Where did it begin?','How you met, or your first memory together.'),T('detail','What small detail do you still remember?','The odd little things make the best scenes.')],
+ [T('laugh','What do you still laugh about?'),T('now','What is most "you" now?','A ritual, a place, a hobby.')],
+ [T('pets','Any pets?','Name, breed and colors. Leave blank if none.',300,0),{id:'photos',l:'Photos',hint:'2 or 3 clear photos of each person and pet. JPG or PNG, up to 15 MB each.',file:1},T('looks','Or describe each person','Hair, skin tone, glasses, beard, age, usual clothes.',500,0),{id:'illinois',l:'Does anyone in the photos live in Illinois?',hint:'If yes, please describe everyone instead of sending photos for now.',opts:['No','Yes']},{id:'kids',l:'Is anyone in the film under 18?',opts:['No','Yes'],req:1},{id:'guardian',l:'If yes: I am the parent or legal guardian of every child in the film, and I give permission for their photos and likeness to be used to make it.',check:1},{id:'ok',l:'I am 18 or older. Every adult in the photos agrees to our AI image and video service processing them.',check:1,req:1}],
+ [T('last_line','What should the last line say?','In your own words, 25 words at most.',200),{id:'email',l:'Your email',type:'email',req:1},{id:'next_date',l:'Your next gift date (optional)',hint:'An anniversary or birthday. We send one reminder before it.',type:'date'}],
+ [{pack:1}]];
+let n=0,photos=[];const sum=()=>total(A.length,[...A.extras]);
+function field(f){const w=el('div',{className:'f'});
+ if(f.pack){const o=OCC.find(x=>x[0]===A.occasion);w.append(el('div',{className:'poster'},pic('cover_'+o[1]),el('div',{textContent:A.names})),el('p',{className:'hint',textContent:'A sample scene with your names. Your own painted faces will appear here in the finished shop.'}),el('label',{htmlFor:'length',textContent:'Length'}));
+  const s=el('select',{id:'length'});LENGTHS.forEach(l=>s.append(el('option',{value:l.id,textContent:`${l.name} minutes, $${l.price}`})));s.value=A.length;s.onchange=()=>{A.length=s.value;tot()};w.append(s,el('p',{className:'hint',textContent:`Song, picture book and letter together cost $${BUNDLE.price}.`,style:'margin:18px 0 12px'}));
+  EXTRAS.forEach(e=>{const i=el('input',{type:'checkbox',id:'x_'+e.id,checked:A.extras.has(e.id)});i.onchange=()=>{i.checked?A.extras.add(e.id):A.extras.delete(e.id);tot()};w.append(el('label',{className:'ck',htmlFor:i.id},i,el('span',{},el('b',{textContent:`${e.name}, +$${e.price}`}),e.text)))});w.append(el('p',{id:'tot',className:'price'}));return w}
+ if(f.check){const i=el('input',{type:'checkbox',id:f.id,checked:!!A[f.id]});i.onchange=()=>A[f.id]=i.checked;w.append(el('label',{className:'ck',htmlFor:f.id},i,el('span',{textContent:f.l})));return w}
+ w.append(el('label',{htmlFor:f.id,textContent:f.l}));if(f.hint)w.append(el('p',{className:'hint',id:f.id+'_h',textContent:f.hint}));
+ let i;if(f.opts){i=el('select',{id:f.id});i.append(el('option',{value:'',textContent:'Choose one'}));f.opts.forEach(o=>i.append(el('option',{value:o,textContent:o})))}
+ else if(f.file)i=el('input',{type:'file',id:f.id,multiple:true,accept:'image/jpeg,image/png'});
+ else if(f.type){i=el('input',{type:f.type,id:f.id});if(f.max)i.maxLength=f.max}else i=el('textarea',{id:f.id,maxLength:f.max});
+ if(f.hint)i.setAttribute('aria-describedby',f.id+'_h');
+ if(f.file){const m=el('p',{className:'hint',textContent:photos.length?`${photos.length} photos added`:''});i.onchange=()=>{photos=[...i.files];m.textContent=`${photos.length} photos added`};w.append(i,m)}
+ else{i.value=A[f.id]||'';i.oninput=()=>A[f.id]=i.value;w.append(i)}return w}
+function tot(){const t=$('tot');if(t)t.textContent=`Total: $${sum()}`}
+function bad(){for(const f of steps[n]){if(f.pack)continue;const v=typeof A[f.id]==='string'?A[f.id].trim():A[f.id];
+ if(f.file){if(photos.length>20)return[f.id,'Please send 20 photos at most.'];if(photos.some(p=>!/^image\/(jpeg|png)$/.test(p.type)||p.size>15e6))return[f.id,'Photos must be JPG or PNG, up to 15 MB each.'];if(photos.length<2&&!(A.looks||'').trim())return[f.id,'Please add at least 2 photos, or describe each person.']}
+ else if(f.id==='illinois'){if(photos.length&&!v)return[f.id,'Please answer this one.'];if(photos.length&&v==='Yes')return[f.id,'We can\'t take these photos yet. Please choose no files and describe each person instead.']}
+ else if(f.id==='guardian'){if(A.kids==='Yes'&&!v)return[f.id,'A parent or legal guardian needs to give permission for each child.']}
+ else if(f.req&&!v)return[f.id,f.check?'Please confirm this to continue.':'Please answer this one.'];
+ if(f.type==='email'&&!/^\S+@\S+\.\S+$/.test(v))return[f.id,'Please check your email address.'];if(f.id==='last_line'&&v.split(/\s+/).length>25)return[f.id,'Please keep it to 25 words.']}}
+function draw(focus){const F=$('form');F.replaceChildren();$('bar').style.width=n/steps.length*100+'%';const back=()=>el('button',{type:'button',className:'ghost',textContent:'Back',onclick:()=>{n--;draw(1)}});
+ if(n===steps.length){$('oh').textContent='Ready to check out';F.append(el('p',{textContent:`${A.names}: ${LENGTHS.find(l=>l.id===A.length).name} film. Occasion: ${A.occasion}. Total: $${sum()}.`}),el('p',{textContent:'Secure checkout goes here.'}),el('div',{className:'nav'},back(),el('button',{type:'button',textContent:'Save test order',onclick:()=>{const u=URL.createObjectURL(new Blob([JSON.stringify({...A,extras:[...A.extras],season:S.id,total:sum(),photos:photos.map(p=>p.name)},null,1)],{type:'application/json'}));el('a',{href:u,download:'order.json'}).click()}})))}
+ else{$('oh').textContent=n===5?'Your free preview':n?`Step ${n+1} of ${steps.length}`:'Start your story';steps[n].forEach(f=>F.append(field(f)));tot();const e=el('p',{className:'err',id:'err'});e.setAttribute('role','alert');const k=el('div',{className:'nav'});if(n)k.append(back());k.append(el('button',{textContent:n===4?'See my free preview':n===5?'Go to checkout':'Next'}));F.append(e,k)}
+ if(focus){$('order').scrollIntoView();$('oh').focus({preventScroll:true})}}
+$('form').onsubmit=e=>{e.preventDefault();if(n>=steps.length)return;const b=bad();if(b){$('err').textContent=b[1];$(b[0]).focus();return}n++;draw(1)};draw();
+}</script></body></html>

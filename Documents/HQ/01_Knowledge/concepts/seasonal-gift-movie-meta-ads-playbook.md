@@ -1,11 +1,15 @@
 # Seasonal Gift Movie & Meta Ads Playbook
 
 - **Tags:** `#meta-ads` `#seasonal-spike` `#digital-product` `#funnel` `#automation`
-- **Source:** `@joshiii999` `$494,420` Meta Ads Playbook (4 slides + thread, `2026-12-17`)
+- **Source:** `@joshiii999` `$494,420` Meta Ads Playbook (4 slides + thread, `2026-12-17`); his store `unser-weihnachtsfilm.de` (read `2026-12-23`)
 - **Ventures:** `Business Team`, `Ashbury Studios`, `Content Factory`
 
 ## Core Insight
 Personalized 60s animated gift movies ($49–$59) scale rapidly during seasonal panic-buy windows (Valentine's, Christmas, Mother's Day) when emotional "show, don't label" cartoon ads feed a free watermarked poster preview and automated `ffmpeg` fulfillment.
+
+## Verified Product (his store, `2026-12-23`)
+- **Made per order, not a face-swap of finished films:** 20-step quiz (how they met, how it began, what they laugh about) + optional photos -> free poster preview -> pay -> script + first images in ~1h -> customer approves -> film within 24h. Whether a fixed beat structure sits underneath is not stated.
+- **Price:** 1:30 `€39.90` / 2:00 `€54.90` (most chosen) / 3:00 `€59.90`; extras: song `€23.90`, PDF book `€14.90`, read-aloud letter `€9.90`. Free fixes, then refund, for 14 days.
 
 ## Actionable Workflow / Rule
 - **Campaign & Budget Guardrails:**

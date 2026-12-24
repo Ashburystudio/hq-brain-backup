@@ -1,0 +1,9 @@
+{
+  "title": "Christmas Gift Film Test",
+  "target_runtime_s": 60.0,
+  "aspect_ratio": "16:9",
+  "audio_policy": "dialogue",
+  "banned_hues_by_act": {},
+  "character_age_sheets": {},
+  "requires_master_blender_set": false
+}
