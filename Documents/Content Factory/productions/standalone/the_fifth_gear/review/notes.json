@@ -71,6 +71,18 @@
       "manifest": "cut_v07.manifest.json",
       "note": "Built from your 6 v06 notes: red emergency light in the hangar; Haru says five once; Cole stays on the ring dancing while the alien attacks the glass; the alien stays on the glass through the arm cross; a sync meter climbs to 99.4% and locks; Cole slashes, then the mech makes the same slash; new last shot with clean windows.",
       "unchecked": "Checked as frames and sound measurements, not real-time playback. ElevenLabs speech check not run (a local speech check passed). Kept from before: everything up to the climb, the blades, the leap and the kill.",
+      "verdict": "needs_work"
+    },
+    "v08": {
+      "cut_id": "v08",
+      "fps": 24.0,
+      "total_frames": 958,
+      "total_duration_s": 39.9167,
+      "created_at": "2026-12-25T01:51:27+00:00",
+      "video": "proof_v08_t1.mp4",
+      "manifest": "cut_v08.manifest.json",
+      "note": "Built from your 4 v07 notes: the song plays once, uncut, and the moves and hits are placed on its words and beats; the sliding room shot is replaced by a chase with the room fixed on the wall; the pasted-in Cole shot is replaced by a view from behind both dancers in the real room; every window shot is remade from the official alien design.",
+      "unchecked": "Checked as frames and sound measurements, not real-time playback. ElevenLabs speech check not run (a local check passed on Cole's line). Kept from before: opening, count-in, first dance, mech hip hit, skid, flower pose, spin, backhand, blades, leap, slash, kill, last shot.",
       "verdict": ""
     }
   },
@@ -483,6 +495,46 @@
       "frame": 565,
       "text": "shouldn't cole be doing the same movement in the hanger? did they sync correctly? it never showed a cut/scene where they synced successfully and cole got full power sync movements.",
       "created_at": "2026-12-24T06:43:47+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_3c7f0d2d",
+      "cut_id": "v07",
+      "time_s": 12.457,
+      "timecode": "0:12.5",
+      "frame": 299,
+      "text": "you keep cutting the song into different cuts and it makes the song sound bad instead of designing the dance around the song and beats/hits.",
+      "created_at": "2026-12-25T00:59:14+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_50654222",
+      "cut_id": "v07",
+      "time_s": 16.826,
+      "timecode": "0:16.8",
+      "frame": 404,
+      "text": "you made the hanger room they're in slide closer to us along the wall (when i think what you may have been going for is the camera following the alien closer to the room instead?) either way it looks bad.",
+      "created_at": "2026-12-25T01:00:17+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_c61258dc",
+      "cut_id": "v07",
+      "time_s": 17.974,
+      "timecode": "0:18.0",
+      "frame": 431,
+      "text": "he doesn't look like he belongs in the room. is this a bad blender cut again? it looks weird like he's pasted on.",
+      "created_at": "2026-12-25T01:01:00+00:00",
+      "resolved": false
+    },
+    {
+      "id": "c_b998cc2f",
+      "cut_id": "v07",
+      "time_s": 19.103,
+      "timecode": "0:19.1",
+      "frame": 458,
+      "text": "the alien looks too cartoony here. they always had the aliens look realistic and scary in the first episode and that needs ton continue throughout our whole short.",
+      "created_at": "2026-12-25T01:01:53+00:00",
       "resolved": false
     }
   ]

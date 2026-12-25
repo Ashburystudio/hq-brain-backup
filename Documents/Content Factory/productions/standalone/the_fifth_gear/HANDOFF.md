@@ -8,6 +8,17 @@
 - **Active Venture / Folder:** `Content Factory` — `C:\Users\Bots\Documents\Content Factory\productions\standalone\the_fifth_gear`
 - **Phase / Gate:** `v04 proof cut (19.2s), waiting for Robert's score. v03 proof not cohesive (Robert). v02 stays REJECTED (2/10).`
 
+## 000000. v08 Proof Status (2026-12-24, read this first; supersedes the next steps below)
+
+- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-24.
+- **Completed:** 39.9s, 33-segment proof `review/cuts/proof_v08_t1.mp4`, on the Review Board as cut `v08`. Built by `previs/build_v08_proof.py`: the song is placed once, uncut, at 3.60s; `at(beat)` puts each shot on a song beat (132 BPM). New takes in `videos_480p/v08/`, stills in `stills/v08/` (`_rejected_*` are old versions).
+- **Locked Decisions (Robert's v07 notes):** never splice the song, choreograph to its words and hits; the control room never moves in the hangar; Cole must be lit by the room he is in; every alien shot is built from the official MOB sheet `cae4058f-81f3-48be-961b-c8d212bf41c8`.
+- **What works:** dance prompts need big separate moves (left, hold, right, hold), "shimmy" alone gave a static take. Shooting from behind the dancers fixes the pasted-in look. End Kling alien leaps early, it turns upright in the air.
+- **Takes used (Higgsfield):** S04p/S04r `7da161a1-8a87-451c-b502-32901c2615af`, S05s `5e97032f-02a8-4142-abd7-030ed0d42c69`, S07k/S07f `b4c7bb43-9ef8-4049-8637-348560261487`, S08 `99d6958e-8eec-4b00-8a78-2cfae4aff8b2`, S08b `5c14ca86-f6d4-4208-96c4-321b024f3469`, S09/S09f `35cefc89-c941-4c33-8177-a7611ae66959`, S10 `961e6367-7287-421e-9fbb-37635f6c8395`, S10b/S10c `59be862e-590b-43e7-9268-27af9715ee42`.
+- **Checks:** song offset 0.0s in all 17 windows (uncut), Cole's line word-accurate (faster-whisper), -13.7 LUFS, no silences or black frames, 958 frames. ElevenLabs STT and earshot NOT run. Not watched in playback.
+- **Credits:** balance went 6,993.28 to 6,934.53 = 58.75 of the 90 cap. 0 on 1080p.
+- **Exact Next Step:** read Robert's v08 notes (`py ops/edl_render.py map-notes <project> --cut v08 --markdown`), fix them in one pass. At about 8/10 build the rest of the film the same way. Contest closes Dec 28, 8:59 AM PST.
+
 ## 00000. v07 Proof Status (2026-12-23, read this first; supersedes the next steps below)
 
 - **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-23.
@@ -17,7 +28,10 @@
 - **Takes used (Higgsfield):** S09 `e8b222c8-3ee1-4879-aa54-ee841b056ca1`, S09b `d2bc43a3-39c7-4272-b973-3625ce68b4ab`, S10 `00eacdb9-66ed-417b-b90e-23e734bf9b1c`, S10b/S10c `30ec02db-1e25-442b-9a4f-76e8ea24f4b2`, S12a `5649da79-bf44-456f-b066-b905db410ed8`, S13 `7077a51e-96d4-4aad-8ae3-37ad497fcf23`.
 - **Checks:** Cole's line and one clean count found by faster-whisper, -13.7 LUFS, no black frames, only the planned 0.3s dropout before the kill. ElevenLabs STT NOT run. Not watched in playback.
 - **Credits:** 35.25 of the 60 cap spent; live balance 6,993.28. 0 on 1080p.
-- **Exact Next Step:** read Robert's v07 notes from the Review Board. At 8/10 or better, plan the rest of the film the same way.
+- **Robert's v07 notes (needs work, 4 notes, no score given):** (1) stop cutting the song up, design the dance around its beats and hits; (2) S08b: the control room slides along the wall, looks bad; (3) S09: Cole looks pasted into the room; (4) S10: alien looks cartoony, it must be realistic and scary like the official first episode in every shot.
+- **Diagnosis:** v04-v07 used three separate chunks of the song. The window shots (S09, S09b, S10, S10b) drifted off the official MOB sheet `stills/ref_mob.jpg` (`cae4058f-81f3-48be-961b-c8d212bf41c8`) into an upright purple humanoid with ribs; the real MOB is a low four-legged predator, bone-grey armour, tusks, many eyes, scythe forelegs, 2-2.5m.
+- **Song map (song seconds, play uncut from 0):** count 0-3.6 | bling-bling, BOOM 6.7 | sugar-sugar 7.5-10.8 | pop left 11.8, right 12.7 | shimmy 15.0-18.1 | spin 18.2, oh-oh 21.2 | kiss 23.1, monsters go 24.5 | strike the pose 26.8 | one-two-three 27.9-29.1 | fifth gear magic 29.7-32.4 | built-in hard stop about 32.5, then the soft breakdown.
+- **Exact Next Step:** v08 plan was put to Robert in chat (whole song uncut, moves on the lyrics, kill on the hard stop, 8 new shots); it needs a 90-credit cap approved before generating.
 
 ## 0000. v06 Proof Status (2026-12-23, read this first; supersedes the next step in section 000)
 

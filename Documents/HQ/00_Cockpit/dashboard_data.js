@@ -1,5 +1,5 @@
 window.HQ_DATA = {
-  "generated_at": "2026-12-23 22:39:40",
+  "generated_at": "2026-12-24 09:57:22",
   "hq_path": "C:\\Users\\Bots\\OneDrive\\HQ",
   "hq_junction": "C:\\Users\\Bots\\Documents\\HQ",
   "goals": [
@@ -993,6 +993,20 @@ window.HQ_DATA = {
   },
   "handoffs": [
     {
+      "project": "arena_zero",
+      "venture": "Content Factory",
+      "path": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\arena_zero\\HANDOFF.md",
+      "rel_path": "Content Factory\\productions\\standalone\\arena_zero\\HANDOFF.md",
+      "updated": "2026-12-23 22:52",
+      "preview": [
+        "# Arena Zero Contest: HANDOFF",
+        "- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-23",
+        "- **Completed:** Rules condensed (`CONTEST_RULES.md`), provisional canon (`CANON.md`), three directions with budget and schedule (`CONCEPTS.md`). 0 credits spent. No Contest Project exists yet.",
+        "- **Locked Decisions:** none by Robert yet. The rules in `CONTEST_RULES.md` override Content Factory defaults where they clash.",
+        "- **Exact Next Step:** 1) Robert creates the project from https://higgsfield.ai/contests/arena-zero (Create project) and picks a direction. 2) Read the bible and Asset Pack from it, correct `CANON.md`, record the project id in `STATE.md`. 3) Write the script. Generate nothing outside that project."
+      ]
+    },
+    {
       "project": "christmas_gift_test",
       "venture": "Content Factory",
       "path": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\christmas_gift_test\\HANDOFF.md",
@@ -1039,7 +1053,7 @@ window.HQ_DATA = {
       "venture": "Content Factory",
       "path": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\HANDOFF.md",
       "rel_path": "Content Factory\\productions\\standalone\\the_fifth_gear\\HANDOFF.md",
-      "updated": "2026-12-23 22:32",
+      "updated": "2026-12-23 22:57",
       "preview": [
         "# Project Handoff Baton (`HANDOFF.md`)",
         "> Read `Content Factory/AGENTS.md`, `Content Factory/DIRECTOR.md`, `Content Factory/lessons_learned.md`, plus `STATE.md`, `production_constraints.json`, and `script_v2.md` in this folder before touching any files.",
@@ -1047,12 +1061,12 @@ window.HQ_DATA = {
         "- **Last Model & Timestamp:** Claude · `2026-12-23 23:40 UTC`",
         "- **Active Venture / Folder:** `Content Factory` — `C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear`",
         "- **Phase / Gate:** `v04 proof cut (19.2s), waiting for Robert's score. v03 proof not cohesive (Robert). v02 stays REJECTED (2/10).`",
-        "## 0000. v06 Proof Status (2026-12-23, read this first; supersedes the next step in section 000)",
+        "## 00000. v07 Proof Status (2026-12-23, read this first; supersedes the next steps below)",
         "- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-23.",
-        "- **Completed:** 25.8s, 22-cut proof `review/cuts/proof_v06_t1.mp4`, on the Review Board as cut `v06`. Built by `previs/build_v06_proof.py`; new takes in `videos_480p/v06/`, stills in `stills/v06/` (`_rejected_*` are old versions). S05, S09, S10, S11, S13 kept from `v05/`, S06 from `v04/`.",
-        "- **Locked Decisions (Robert's v05 notes):** alien small and always actively destroying, never idling in a background; Haru lip-synced at normal speed; dance feminine, cheesy, embarrassing (no punches); Cole, Haru and mech must visibly do the same move together; no teleporting, show how the alien gets from place to place.",
-        "- **What works:** large foreground figures dance, tiny figures in the window stay still, so crop them out or shoot from inside the bay. Take Haru's own generated voice instead of matching her to the song. Penguin-hands hip wiggle and flower-under-chin are the funniest moves so far.",
-        "- **Takes used (Higgsfield):** S00 `ebf7a28f-4f43-4f0b-a3dc-6429b8836980`, S01 `1d280627-2f03-492b-8070-f3a633f116a1`, S02 `faffd250-dbbe-4b36-8358-a3a36dbb53a4`, S03a `2f229096-e3ea-40eb-a15c-65e8fb1fe653`, S03b `b9d400f3-46c7-4312-980c-0cba244e0b4d`, S04a `612486a7-de39-4a5d-ad97-963a8bb6104e`, S04b `82a6933b-537a-47a7-8441-6bf691a100c3`, S07 `154273bf-dc00-462a-bd2e-2903f0e107c2`, S08 `361418a2-dfcd-4858-96f5-29004ec029ba`, S08b `a5062324-1372-4475-8d5c-10f9f3176fe9`, S11b `b354667a-f38a-4c03-a203-4059a4d85936`, S12 `3abee2d3-9165-4eb4-9b2c-b61858b8f325`."
+        "- **Completed:** 27.6s, 26-segment proof `review/cuts/proof_v07_t1.mp4`, on the Review Board as cut `v07`. Built by `previs/build_v07_proof.py` (red light LUT, sync meter and sound are all in that script). New takes in `videos_480p/v07/`, stills in `stills/v07/`; the rest reuses v06/v05/v04 takes.",
+        "- **Locked Decisions (Robert's v06 notes):** red emergency light in every hangar scene; Cole never leaves the ring; the alien stays visible on the glass until it leaps; sync must be shown succeeding (meter 42 > 78 > 99.4%, SYNC LOCKED) before the kill; Cole makes the slash, then the mech makes the same slash.",
+        "- **What works:** monsters attack properly only when large in the foreground (shoot from outside the glass, dancers small behind it). Seedance refused the S10 arm cross with a copyright flag (not charged); Kling made it from the same still.",
+        "- **Takes used (Higgsfield):** S09 `e8b222c8-3ee1-4879-aa54-ee841b056ca1`, S09b `d2bc43a3-39c7-4272-b973-3625ce68b4ab`, S10 `00eacdb9-66ed-417b-b90e-23e734bf9b1c`, S10b/S10c `30ec02db-1e25-442b-9a4f-76e8ea24f4b2`, S12a `5649da79-bf44-456f-b066-b905db410ed8`, S13 `7077a51e-96d4-4aad-8ae3-37ad497fcf23`."
       ]
     }
   ],
@@ -1400,7 +1414,7 @@ window.HQ_DATA = {
       "status_preview": [
         "ads: (empty)",
         "series_01: (empty)",
-        "standalone: _trash, christmas_gift_test, gift_film_kit, gift_film_shop, mothers_day_rosa, red, the_fifth_gear, valentine_daniel_grace, valentine_theo_naomi"
+        "standalone: _trash, arena_zero, christmas_gift_test, gift_film_kit, gift_film_shop, mothers_day_rosa, red, the_fifth_gear, valentine_daniel_grace, valentine_theo_naomi"
       ]
     },
     {
@@ -1687,6 +1701,11 @@ window.HQ_DATA = {
   },
   "backups": [
     {
+      "name": "brain-backup-2026-12-24.zip",
+      "size_mb": 12.5,
+      "updated": "2026-12-24 09:57"
+    },
+    {
       "name": "brain-backup-2026-12-23.zip",
       "size_mb": 12.38,
       "updated": "2026-12-23 08:07"
@@ -1695,11 +1714,6 @@ window.HQ_DATA = {
       "name": "brain-backup-2026-12-22.zip",
       "size_mb": 12.38,
       "updated": "2026-12-22 10:20"
-    },
-    {
-      "name": "brain-backup-2026-12-21.zip",
-      "size_mb": 12.38,
-      "updated": "2026-12-21 13:12"
     }
   ],
   "training": {
