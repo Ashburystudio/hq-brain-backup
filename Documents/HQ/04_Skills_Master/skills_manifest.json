@@ -126,6 +126,13 @@
         "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\song-maker",
         "C:\\Users\\Bots\\.claude\\skills\\song-maker"
       ]
+    },
+    "visual-qa-ratchet": {
+      "seed_source": "C:\\Users\\Bots\\OneDrive\\HQ\\04_Skills_Master\\visual-qa-ratchet",
+      "targets": [
+        "C:\\Users\\Bots\\.gemini\\config\\plugins\\dev-and-media-tools\\skills\\visual-qa-ratchet",
+        "C:\\Users\\Bots\\.claude\\skills\\visual-qa-ratchet"
+      ]
     }
   },
   "global_skills": {

@@ -45,6 +45,11 @@ Using web search:
 - Hunt viral threads, native video demos, and high-bookmark/high-repost structures (`site:x.com`, viral thread archives, newsletter/creator teardowns, Track A & Track B keywords).
 - Record likes, reposts, bookmarks, replies, and views when publicly shown, with retrieval date.
 
+#### X posts (every hunt)
+Also find 5-10 recent high-performing **text posts** on X in two lanes: (a) business lessons, business stories, quotes and history; (b) AI and AI filmmaking. Use public pages and search results only; never log in.
+For each: link, author size, the public numbers with retrieval date, opener pattern, why it spread (labeled hypothesis) and a `[SLOT]` version. Never copy wording.
+Write the current set to `hunts/x-latest.md` (replace it each hunt). If X cannot be read, say so there instead of guessing.
+
 ## Step 3 — Outlier Qualification & Transferability Gate
 Do **not** pick hits just because a huge account got normal views. Qualify candidates on two filters:
 1. **Outlier Proof:**

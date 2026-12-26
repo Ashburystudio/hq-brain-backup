@@ -1,5 +1,5 @@
 window.HQ_DATA = {
-  "generated_at": "2026-12-24 09:57:22",
+  "generated_at": "2026-12-25 12:34:38",
   "hq_path": "C:\\Users\\Bots\\OneDrive\\HQ",
   "hq_junction": "C:\\Users\\Bots\\Documents\\HQ",
   "goals": [
@@ -988,7 +988,8 @@ window.HQ_DATA = {
       "`[2026-12-18] [Paid Ads]` Wiring official Meta Ads MCP directly to live ad-account mutations creates stability and account-ban risk, while broken checkout buttons or geo-leaks silently burn spend -> Never mutate live Meta ad accounts via official MCP (use an intermediate API connector + daily `Raise / Hold / Cut` human-approval tables with geo/country-leak checks) and require automated 10-viewport + button-click landing-page QA before paid traffic.",
       "`[2026-12-18] [Sales]` Unframed calls lose show rate, founder pitching kills discovery, and completed projects miss peak upsell windows -> Enforce a pre-call confirmation page (`\"Your call is not booked—watch to confirm\"` + email/SMS/personal reminders), `<10 min` talk diagnostic (`100 new customers` supply/demand test + 3 Magic Questions), BAMFAM on 2-call `\\$10K+` closes, 1 combined Proposal+Contract doc, and timed upsells (`24–48h` hyper-buying window, first quick win, halfway credit rollover).",
       "`[2026-12-18] [Content]` Every-post ICP callouts and product-first hooks trigger 3-second scrolls and ad blindness, while mega-creator outliers distort creative research -> Run a `40% TOF / 40% MOF / 20% BOF` mix, open with Means-End Chain Layer-3 identity & 2-second visual authority, discount cult mega-creators (Hormozi/Cody Sanchez), and cold-test re-sequenced cuts via `\"The TikTok Test\"` before porting winners to IG/YT.",
-      "`[2026-12-18] [Architecture]` Long-lived multi-asset chats suffer context bloat and agents without strict rules fall back to generic advice -> Split operations into Deterministic Code (rules/assembly) + Constrained AI (generation/extraction) + Human Judgment (approvals/taste), spin up fresh per-asset sub-instances, and encode explicit playbooks for every operational skill."
+      "`[2026-12-18] [Architecture]` Long-lived multi-asset chats suffer context bloat and agents without strict rules fall back to generic advice -> Split operations into Deterministic Code (rules/assembly) + Constrained AI (generation/extraction) + Human Judgment (approvals/taste), spin up fresh per-asset sub-instances, and encode explicit playbooks for every operational skill.",
+      "`[2026-12-25] [Harness]` Prose-only firewalls, bloated `AGENTS.md` files, and text-LLM binary QA waste quota and risk silent drift -> Enforce firewalls/secrets/no-delete/outreach locks via deterministic `HQ/.agents/hooks.json`, keep `AGENTS.md` lean (`<= 60–80` lines) with Verification Commands & Model Routing, route QA/photo screening through `gemini-decision-2` (`$0` output tokens in `critic.py`), and keep a 1-command `restore.ps1` backup before structural upgrades (`99_Backups/pre-antigravity-upgrade-2026-12-25/`)."
     ]
   },
   "handoffs": [
@@ -997,13 +998,14 @@ window.HQ_DATA = {
       "venture": "Content Factory",
       "path": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\arena_zero\\HANDOFF.md",
       "rel_path": "Content Factory\\productions\\standalone\\arena_zero\\HANDOFF.md",
-      "updated": "2026-12-23 22:52",
+      "updated": "2026-12-24 16:55",
       "preview": [
         "# Arena Zero Contest: HANDOFF",
         "- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-23",
         "- **Completed:** Rules condensed (`CONTEST_RULES.md`), provisional canon (`CANON.md`), three directions with budget and schedule (`CONCEPTS.md`). 0 credits spent. No Contest Project exists yet.",
         "- **Locked Decisions:** none by Robert yet. The rules in `CONTEST_RULES.md` override Content Factory defaults where they clash.",
-        "- **Exact Next Step:** 1) Robert creates the project from https://higgsfield.ai/contests/arena-zero (Create project) and picks a direction. 2) Read the bible and Asset Pack from it, correct `CANON.md`, record the project id in `STATE.md`. 3) Write the script. Generate nothing outside that project."
+        "- **Ideas:** ten scored ideas in `IDEAS.md` (2026-12-24), top pick THE WRONG GUY. Not approved yet.",
+        "- **Exact Next Step:** 1) Robert creates the project from https://higgsfield.ai/contests/arena-zero (Create project) and picks an idea from `IDEAS.md`. 2) Read the bible and Asset Pack from it, correct `CANON.md`, record the project id in `STATE.md`. 3) Write the script. Generate nothing outside that project."
       ]
     },
     {
@@ -1053,7 +1055,7 @@ window.HQ_DATA = {
       "venture": "Content Factory",
       "path": "C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear\\HANDOFF.md",
       "rel_path": "Content Factory\\productions\\standalone\\the_fifth_gear\\HANDOFF.md",
-      "updated": "2026-12-23 22:57",
+      "updated": "2026-12-24 17:51",
       "preview": [
         "# Project Handoff Baton (`HANDOFF.md`)",
         "> Read `Content Factory/AGENTS.md`, `Content Factory/DIRECTOR.md`, `Content Factory/lessons_learned.md`, plus `STATE.md`, `production_constraints.json`, and `script_v2.md` in this folder before touching any files.",
@@ -1061,17 +1063,17 @@ window.HQ_DATA = {
         "- **Last Model & Timestamp:** Claude · `2026-12-23 23:40 UTC`",
         "- **Active Venture / Folder:** `Content Factory` — `C:\\Users\\Bots\\Documents\\Content Factory\\productions\\standalone\\the_fifth_gear`",
         "- **Phase / Gate:** `v04 proof cut (19.2s), waiting for Robert's score. v03 proof not cohesive (Robert). v02 stays REJECTED (2/10).`",
-        "## 00000. v07 Proof Status (2026-12-23, read this first; supersedes the next steps below)",
-        "- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-23.",
-        "- **Completed:** 27.6s, 26-segment proof `review/cuts/proof_v07_t1.mp4`, on the Review Board as cut `v07`. Built by `previs/build_v07_proof.py` (red light LUT, sync meter and sound are all in that script). New takes in `videos_480p/v07/`, stills in `stills/v07/`; the rest reuses v06/v05/v04 takes.",
-        "- **Locked Decisions (Robert's v06 notes):** red emergency light in every hangar scene; Cole never leaves the ring; the alien stays visible on the glass until it leaps; sync must be shown succeeding (meter 42 > 78 > 99.4%, SYNC LOCKED) before the kill; Cole makes the slash, then the mech makes the same slash.",
-        "- **What works:** monsters attack properly only when large in the foreground (shoot from outside the glass, dancers small behind it). Seedance refused the S10 arm cross with a copyright flag (not charged); Kling made it from the same still.",
-        "- **Takes used (Higgsfield):** S09 `e8b222c8-3ee1-4879-aa54-ee841b056ca1`, S09b `d2bc43a3-39c7-4272-b973-3625ce68b4ab`, S10 `00eacdb9-66ed-417b-b90e-23e734bf9b1c`, S10b/S10c `30ec02db-1e25-442b-9a4f-76e8ea24f4b2`, S12a `5649da79-bf44-456f-b066-b905db410ed8`, S13 `7077a51e-96d4-4aad-8ae3-37ad497fcf23`."
+        "## 000000. v08 Proof Status (2026-12-24, read this first; supersedes the next steps below)",
+        "- **Last Model & Timestamp:** Claude Opus 5.6, 2026-12-24.",
+        "- **Completed:** 39.9s, 33-segment proof `review/cuts/proof_v08_t1.mp4`, on the Review Board as cut `v08`. Built by `previs/build_v08_proof.py`: the song is placed once, uncut, at 3.60s; `at(beat)` puts each shot on a song beat (132 BPM). New takes in `videos_480p/v08/`, stills in `stills/v08/` (`_rejected_*` are old versions).",
+        "- **Locked Decisions (Robert's v07 notes):** never splice the song, choreograph to its words and hits; the control room never moves in the hangar; Cole must be lit by the room he is in; every alien shot is built from the official MOB sheet `cae4058f-81f3-48be-961b-c8d212bf41c8`.",
+        "- **What works:** dance prompts need big separate moves (left, hold, right, hold), \"shimmy\" alone gave a static take. Shooting from behind the dancers fixes the pasted-in look. End Kling alien leaps early, it turns upright in the air.",
+        "- **Takes used (Higgsfield):** S04p/S04r `7da161a1-8a87-451c-b502-32901c2615af`, S05s `5e97032f-02a8-4142-abd7-030ed0d42c69`, S07k/S07f `b4c7bb43-9ef8-4049-8637-348560261487`, S08 `99d6958e-8eec-4b00-8a78-2cfae4aff8b2`, S08b `5c14ca86-f6d4-4208-96c4-321b024f3469`, S09/S09f `35cefc89-c941-4c33-8177-a7611ae66959`, S10 `961e6367-7287-421e-9fbb-37635f6c8395`, S10b/S10c `59be862e-590b-43e7-9268-27af9715ee42`."
       ]
     }
   ],
   "skills": {
-    "shared_count": 15,
+    "shared_count": 16,
     "global_count": 11,
     "excluded_relay": [
       "ashbury-brand",
@@ -1252,6 +1254,16 @@ window.HQ_DATA = {
           "C:\\Users\\Bots\\.gemini\\config\\plugins\\ashbury-studio-skills\\skills\\song-maker",
           "C:\\Users\\Bots\\Documents\\Ashbury Studios\\.claude\\skills\\song-maker",
           "C:\\Users\\Bots\\.claude\\skills\\song-maker"
+        ],
+        "master_ready": true
+      },
+      {
+        "name": "visual-qa-ratchet",
+        "tier": "Shared",
+        "targets_count": 2,
+        "targets": [
+          "C:\\Users\\Bots\\.gemini\\config\\plugins\\dev-and-media-tools\\skills\\visual-qa-ratchet",
+          "C:\\Users\\Bots\\.claude\\skills\\visual-qa-ratchet"
         ],
         "master_ready": true
       },
@@ -1701,6 +1713,11 @@ window.HQ_DATA = {
   },
   "backups": [
     {
+      "name": "brain-backup-2026-12-25.zip",
+      "size_mb": 12.66,
+      "updated": "2026-12-25 12:31"
+    },
+    {
       "name": "brain-backup-2026-12-24.zip",
       "size_mb": 12.5,
       "updated": "2026-12-24 09:57"
@@ -1709,11 +1726,6 @@ window.HQ_DATA = {
       "name": "brain-backup-2026-12-23.zip",
       "size_mb": 12.38,
       "updated": "2026-12-23 08:07"
-    },
-    {
-      "name": "brain-backup-2026-12-22.zip",
-      "size_mb": 12.38,
-      "updated": "2026-12-22 10:20"
     }
   ],
   "training": {
@@ -1789,24 +1801,6 @@ window.HQ_DATA = {
           "## 2. Top Concrete Actions Completable Today",
           "1. **#1 TOP PRIORITY (`Dec 18–20`) — Higgsfield Sakuga Contest Sprint (`G-FILM-02` / `NS-FILM`):**",
           "- Field-test the upgraded `Content Factory/DIRECTOR.md` pipeline (`Stage 0` limits/cost → `Gate 0` script/timing → `Gate R1` → `blender-previs` / `animatic.mp4` → `480p` Picture Lock on `review_board.py` → `1080p` keepers + `audio-master`/ElevenLabs score) to ship a standout Sakuga film while staying **under one 5-hour Antigravity quota window**."
-        ]
-      },
-      {
-        "name": "2026-12-17.md",
-        "title": "HQ Morning Brief — 2026-12-17",
-        "path": "C:\\Users\\Bots\\OneDrive\\HQ\\00_Cockpit\\morning_briefs\\2026-12-17.md",
-        "updated": "2026-12-17 18:00",
-        "preview": [
-          "# HQ Morning Brief — 2026-12-17",
-          "## 1. North Star Goals (Keep Front-of-Mind)",
-          "- **External North Star (`NS-EXT`):** **\\$10,000,000/month net revenue for 12 consecutive months** (end-state: **≤ 4 hours/day**; grinding long hours during build phase).",
-          "- **Filmmaker North Star (`NS-FILM`):** Become one of the world's top AI filmmakers/producers across **20–30s shorts (including 10–90 episode series), 1–7 min films, 10–20 min films, and 20+ min films**—blending creative joy with strong monetization while pivoting to even better monetary plays when warranted.",
-          "- **Internal North Star (`NS-INT`):** Become the man worthy of holding **\\$10M/month**—mastering offer craft, sales, leverage, and disciplined execution.",
-          "- **Scale Ladder:** **Valentine's Sprint (`G-001`, due `2027-02-14` — 59 days):** **\\$10,000** on **≤ \\$1,000 personal seed spend** (Dual-Track: **Jan B2B seed + Feb 14 seasonal spike** alongside **\\$5k/mo MRR (`G-002`)**) → `\\$10k → \\$25k → \\$100k → \\$250k → \\$500k → \\$1M → \\$10M/mo × 12 mos`.",
-          "---",
-          "## 2. Top Concrete Actions Completable Today",
-          "1. **Launch Option A — Ashbury Zero-Shoot 14-Day DTC Ad Refresh (`G-001a` / `G-001b`):**",
-          "- Package the 1-page offer (`\\$1,500` paid pilot → `\\$3,500–\\$5,500/mo` retainer), generate 1 zero-risk fictional concept-brand 20s reel (`Blender` label lock + `Higgsfield` + `Resolve` + `ElevenLabs`), and audit `25–30` Meta Ad Library / job-posting targets + complementary Meta media buyers (100% Peel-Off partner track)."
         ]
       }
     ]

@@ -1,5 +1,15 @@
 {
   "plugins": {
+    "chrome-devtools-plugin": {
+      "installProvenance": {
+        "installedAt": "2026-12-25T19:20:08.898647700Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.14.0"
+      }
+    },
     "gdrive": {
       "installProvenance": {
         "installedAt": "2026-12-18T22:48:10.696496500Z"
@@ -8,6 +18,26 @@
         "id": "antigravity-plugins-official/plugin/gdrive",
         "marketplace": "antigravity-plugins-official",
         "version": "0.0.13"
+      }
+    },
+    "gemini-api": {
+      "installProvenance": {
+        "installedAt": "2026-12-25T19:20:05.444307100Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gemini-api",
+        "marketplace": "antigravity-plugins-official",
+        "version": "2.16.0"
+      }
+    },
+    "gsheets": {
+      "installProvenance": {
+        "installedAt": "2026-12-25T19:21:06.543940100Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gsheets",
+        "marketplace": "antigravity-plugins-official",
+        "version": "0.0.10"
       }
     },
     "ponytail": {
@@ -182,10 +212,14 @@
         "mcp(higgsfield/generate_image)",
         "command(py ops/backup_brain.py)",
         "command(py ops/github_sync.py --remote https://github.com/Ashburystudio/hq-brain-backup.git)",
-        "command(py ops/github_sync.py --message \"Tighten secret scanner (exclude auth.json + Google OAuth patterns)\")"
+        "command(py ops/github_sync.py --message \"Tighten secret scanner (exclude auth.json + Google OAuth patterns)\")",
+        "mcp(gemini-api_gemini-api-docs/gemini_search_docs)",
+        "mcp(gemini-api_gemini-api-docs/gemini_get_doc)"
       ]
     },
     "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ASK",
+    "orchestratorExecutorModel": "MODEL_PLACEHOLDER_M526",
+    "orchestratorModel": "MODEL_UNSPECIFIED",
     "permissionGrantsV2Migrated": true,
     "permissionPreset": "AGENT_PERMISSION_PRESET_AUTO",
     "remoteControlHostname": "desktop-fp9g23i-noble-ion",

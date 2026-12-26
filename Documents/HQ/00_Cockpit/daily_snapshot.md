@@ -1,7 +1,7 @@
 # HQ Daily Snapshot
-- **Generated:** `2026-12-24 09:57:22`
+- **Generated:** `2026-12-25 12:34:38`
 - **Workspace:** `C:\Users\Bots\OneDrive\HQ` (junction: `C:\Users\Bots\Documents\HQ`)
-- **Today's Brief:** `00_Cockpit/TODAY.md` (4 archived brief(s))
+- **Today's Brief:** `00_Cockpit/TODAY.md` (3 archived brief(s))
 
 ## 1. Active Goals
 - **NS-EXT** [North Star] (High, 1%, due 2030-12-31): Reach $10M/month net revenue for 12 straight months (<= 4 hrs/day end-state)
@@ -28,10 +28,10 @@
 - Inbox is clear.
 
 ## 4. Active Project Batons (`HANDOFF.md`)
-- **arena_zero** (Content Factory, updated 2026-12-23 22:52): `C:\Users\Bots\Documents\Content Factory\productions\standalone\arena_zero\HANDOFF.md`
+- **arena_zero** (Content Factory, updated 2026-12-24 16:55): `C:\Users\Bots\Documents\Content Factory\productions\standalone\arena_zero\HANDOFF.md`
 - **christmas_gift_test** (Content Factory, updated 2026-12-23 13:44): `C:\Users\Bots\Documents\Content Factory\productions\standalone\christmas_gift_test\HANDOFF.md`
 - **red** (Content Factory, updated 2026-12-12 13:48): `C:\Users\Bots\Documents\Content Factory\productions\standalone\red\HANDOFF.md`
-- **the_fifth_gear** (Content Factory, updated 2026-12-23 22:57): `C:\Users\Bots\Documents\Content Factory\productions\standalone\the_fifth_gear\HANDOFF.md`
+- **the_fifth_gear** (Content Factory, updated 2026-12-24 17:51): `C:\Users\Bots\Documents\Content Factory\productions\standalone\the_fifth_gear\HANDOFF.md`
 
 ## 5. Latest Scout Outputs
 - **AI Radar (Digests):** `2026-12-09-pulse.md` (2026-12-09 20:10) — AI Radar Breaking & GitHub Pulse — 2026-12-09

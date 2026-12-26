@@ -61,3 +61,16 @@ Robert works out of **one** Antigravity project (`HQ`). You do **not** need sepa
 - **OpenMausBot Teams & Scouts** (`Ashbury Studios`, `Business Team`, `AI Faceless Youtube`, `AI Radar`, `Cinema Lab`, `Viral Lab`, `Game Theory`): Read `00_Cockpit/daily_snapshot.md` first for current status, or dispatch/coordinate directly via the `openmausbot` MCP (`list_bots`, `send_bot_message`, `send_channel_message`).
 - **`Content Factory` (No OpenMausBot Team):** When Robert works on an unaffiliated film (e.g., `RED`), load `C:\Users\Bots\Documents\Content Factory\AGENTS.md` and the active project's `HANDOFF.md` on demand—never blend its rules into `Ashbury Studios`.
 
+---
+
+## 7. Verification Commands & Model Routing
+- **Verify HQ Health:** `py ops/hq_digest.py` · `py ops/graphify_refresh.py` · `py ops/sync_shared_skills.py --check` · `py .agents/hooks/verify_hooks.py`
+- **Deterministic Hooks:** `.agents/hooks.json` enforces firewalls, zero-secrets, no-delete, and draft-only outreach gates automatically before tool calls.
+- **Model Routing:**
+  - Planning, architecture, story structure -> `Gemini 4 Neon (High)`
+  - Routine coding, edits, daily execution -> `Orchestrator (Neon)` or `Gemini 4 Neon (Medium)`
+  - Locked-SOP batch tasks -> `Gemini 4 Hydrogen`
+  - UI/copy taste (`gift_film_shop`, landing pages) -> `Claude Opus 5.6` + `hallmark` + `visual-qa-ratchet`
+  - Fresh-eyes audits -> opposite provider from the builder
+  - Binary/rubric QA & lead triage -> `gemini-decision-2` (Decisions API, `$0` output tokens)
+
